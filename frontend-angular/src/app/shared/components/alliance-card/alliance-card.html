@@ -1,0 +1,35 @@
+<div class="bg-white rounded-xl shadow-sm hover:shadow-md transition-all p-5 h-full relative overflow-hidden group"
+    [ngClass]="colorClass">
+    <div class="flex justify-between items-start mb-4">
+        <h3 class="font-black text-xl tracking-tight text-gray-800">{{ data.name }}</h3>
+        <div class="text-xs px-2 py-1 rounded-full bg-gray-50 text-gray-500 font-medium">Aliance</div>
+    </div>
+
+    <div class="grid grid-cols-2 gap-4">
+        <div>
+            <div class="text-4xl font-extrabold text-gray-900 leading-none mb-1">{{ data.seatsWon }}</div>
+            <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Seats</div>
+            <div class="text-xs font-medium mt-1" [class.text-green-600]="(data.seatsChange || 0) > 0"
+                [class.text-red-500]="(data.seatsChange || 0) < 0">
+                {{ (data.seatsChange || 0) > 0 ? '+' : ''}}{{ data.seatsChange }}
+            </div>
+        </div>
+
+        <div>
+            <div class="text-2xl font-bold text-gray-900 leading-snug mb-1">{{ data.voteShare }}%</div>
+            <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Vote Share</div>
+            <div class="text-xs font-medium mt-1" [class.text-green-600]="(data.voteShareChange || 0) > 0"
+                [class.text-red-500]="(data.voteShareChange || 0) < 0">
+                {{ (data.voteShareChange || 0) > 0 ? '+' : ''}}{{ data.voteShareChange }}%
+            </div>
+        </div>
+    </div>
+
+    <!-- Decorative background element -->
+    <div class="absolute -right-6 -bottom-6 w-24 h-24 rounded-full opacity-5" [ngClass]="{
+             'bg-red-600': data.name === 'LDF',
+             'bg-blue-600': data.name === 'UDF',
+             'bg-orange-500': data.name === 'NDA',
+             'bg-gray-400': data.name === 'OTH'
+         }"></div>
+</div>

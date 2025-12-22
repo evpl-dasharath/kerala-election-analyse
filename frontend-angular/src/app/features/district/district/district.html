@@ -1,0 +1,700 @@
+<div class="space-y-6" *ngIf="districtData$ | async as data; else loading">
+
+    <!-- Header with Tabs -->
+    <div class="flex flex-col gap-4">
+        <!-- Top Row: Title + Stats -->
+        <div class="flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <div
+                    class="w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg">
+                    <span class="text-xl font-black text-white">{{ data.code }}</span>
+                </div>
+                <div>
+                    <h1 class="text-2xl font-bold text-gray-800">{{ data.name }}</h1>
+                    <p class="text-sm text-gray-500">{{ data.declaredWards }} / {{ data.totalWards }} wards declared</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- View Tabs -->
+        <div class="flex flex-col gap-4">
+
+
+            <div class="flex items-center gap-1 border-b border-gray-200">
+                <button (click)="setView('overview')"
+                    class="px-5 py-2.5 text-sm font-bold border-b-2 transition-colors duration-200"
+                    [class.border-indigo-500]="currentView === 'overview'"
+                    [class.text-indigo-600]="currentView === 'overview'"
+                    [class.border-transparent]="currentView !== 'overview'"
+                    [class.text-gray-500]="currentView !== 'overview'"
+                    [class.hover:text-gray-700]="currentView !== 'overview'">
+                    Overview
+                </button>
+                <button (click)="setView('rural')"
+                    class="px-5 py-2.5 text-sm font-bold border-b-2 transition-colors duration-200"
+                    [class.border-green-500]="currentView === 'rural'" [class.text-green-600]="currentView === 'rural'"
+                    [class.border-transparent]="currentView !== 'rural'" [class.text-gray-500]="currentView !== 'rural'"
+                    [class.hover:text-gray-700]="currentView !== 'rural'">
+                    Rural Bodies
+                </button>
+                <button (click)="setView('urban')"
+                    class="px-5 py-2.5 text-sm font-bold border-b-2 transition-colors duration-200"
+                    [class.border-blue-500]="currentView === 'urban'" [class.text-blue-600]="currentView === 'urban'"
+                    [class.border-transparent]="currentView !== 'urban'" [class.text-gray-500]="currentView !== 'urban'"
+                    [class.hover:text-gray-700]="currentView !== 'urban'">
+                    Urban Bodies
+                </button>
+            </div>
+        </div>
+
+
+        <!-- VIEW 1: OVERVIEW -->
+        <div *ngIf="currentView === 'overview'" class="grid grid-cols-1 xl:grid-cols-2 gap-6" [@fadeIn]>
+
+            <!-- LEFT: Shared NDA Deep Dive Component (50% width) -->
+            <div>
+                <app-nda-deep-dive [data]="getDeepDiveData(data)"></app-nda-deep-dive>
+            </div>
+
+            <!-- RIGHT: Alliance Summary Vertical List (50% width) -->
+            <div>
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 h-full">
+
+                    <!-- Header (Styled like NDA Deep Dive) -->
+                    <div class="flex items-center gap-2 mb-6 border-b border-gray-100 pb-4">
+                        <span class="material-icons text-gray-400">group_work</span>
+                        <h2 class="text-lg font-black text-gray-800 uppercase tracking-wider">Alliance Performance</h2>
+                    </div>
+
+                    <!-- Alliance List as Cards Grid (Vertical Stack 1 Column) -->
+                    <div class="grid grid-cols-1 gap-4" [@staggerList]>
+                        <div *ngFor="let alliance of data.alliances"
+                            class="bg-white rounded-xl shadow-sm hover:shadow-md transition-all p-4 relative overflow-hidden group border border-gray-100 border-l-4"
+                            [style.border-left-color]="alliance.name === 'LDF' ? '#dc2626' : 
+                                                   alliance.name === 'UDF' ? '#2563eb' : 
+                                                   alliance.name === 'NDA' ? '#f97316' : '#9ca3af'">
+                            <div class="flex justify-between items-center mb-3">
+                                <h3 class="font-black text-lg tracking-tight text-gray-800">{{ alliance.name }}</h3>
+                                <div
+                                    class="text-[10px] px-1.5 py-0.5 rounded-full bg-gray-50 text-gray-500 font-medium">
+                                    Alliance
+                                </div>
+                            </div>
+
+                            <!-- Metrics Grid (Single Line) -->
+                            <div class="grid grid-cols-3 gap-2 border-t border-gray-50 pt-3">
+                                <!-- 1. Vote Share -->
+                                <div>
+                                    <div class="text-xl font-black text-gray-900 leading-none"
+                                        [appCountUp]="alliance.voteShare" suffix="%">0%
+                                    </div>
+                                    <div class="text-[9px] font-bold text-gray-400 uppercase tracking-wider mt-1">Vote
+                                        Share
+                                    </div>
+                                </div>
+
+                                <!-- 2. LBs Won -->
+                                <div class="border-l border-gray-100 pl-3">
+                                    <div class="text-xl font-black text-gray-900 leading-none"
+                                        [appCountUp]="alliance.lbsWon">0
+                                    </div>
+                                    <div class="text-[9px] font-bold text-gray-400 uppercase tracking-wider mt-1">LBs
+                                        Won
+                                    </div>
+                                </div>
+
+                                <!-- 3. Seats -->
+                                <div class="border-l border-gray-100 pl-3">
+                                    <div class="text-xl font-black text-gray-900 leading-none"
+                                        [appCountUp]="alliance.seatsWon">0</div>
+                                    <div class="text-[9px] font-bold text-gray-400 uppercase tracking-wider mt-1">Seats
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Decorative BG -->
+                            <div class="absolute -right-6 -bottom-6 w-20 h-20 rounded-full opacity-5 pointer-events-none"
+                                [ngClass]="alliance.color"></div>
+                        </div>
+                    </div>
+
+                    <!-- Footer Total -->
+                    <div class="mt-6 pt-4 border-t border-gray-100 flex items-center justify-between text-gray-400">
+                        <span class="text-xs font-bold uppercase">Total District Wards</span>
+                        <span class="text-sm font-black" [appCountUp]="data.totalWards">0</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+
+        <!-- VIEW 2: RURAL LIST -->
+        <div *ngIf="currentView === 'rural'" class="grid grid-cols-1 lg:grid-cols-2 gap-6 h-[calc(100vh-240px)]"
+            [@fadeIn]>
+
+            <!-- LEFT: List of Rural Bodies -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden flex flex-col h-full">
+                <div class="bg-green-50 px-4 py-3 border-b border-green-100 flex items-center justify-between">
+                    <h3 class="text-xs font-bold text-green-800 uppercase tracking-wider">Panchayats</h3>
+                    <span class="text-[10px] font-bold bg-white text-green-600 px-2 py-1 rounded-full shadow-sm">{{
+                        getFilteredLocalBodies(data).length }} Bodies</span>
+                </div>
+                <div class="flex-1 overflow-y-auto p-0" [@staggerList]>
+                    <div *ngFor="let lb of getFilteredLocalBodies(data)" (click)="selectLocalBody(lb)"
+                        class="px-4 py-3 border-b border-gray-50 hover:bg-green-50/30 cursor-pointer flex items-center justify-between group transition-colors"
+                        [class.bg-green-50]="selectedLocalBody === lb">
+                        <div>
+                            <div class="text-sm font-black group-hover:underline decoration-2 underline-offset-2"
+                                [ngClass]="lb.winnerColor">{{ lb.name }}</div>
+                            <div class="text-xs text-gray-400">{{ lb.totalWards }} Wards</div>
+                        </div>
+                        <div class="text-right">
+                            <ng-container *ngIf="getSelectedAllianceData(lb) as allianceData">
+                                <div class="text-xs font-bold text-gray-800">{{ allianceData.won }} <span
+                                        class="text-[10px] text-gray-400 uppercase font-bold">{{ selectedAlliance }}
+                                        Wards</span></div>
+                                <div class="text-[11px] font-bold text-gray-500">{{ allianceData.voteShare }}% <span
+                                        class="text-[9px] text-gray-400 font-normal">Vote Share</span></div>
+                            </ng-container>
+                        </div>
+                    </div>
+                    <!-- Empty State -->
+                    <div *ngIf="getFilteredLocalBodies(data).length === 0"
+                        class="p-8 text-center text-gray-400 text-sm">
+                        No rural bodies found in this district.
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: Details Panel -->
+            <ng-container *ngIf="selectedLocalBody; else detailsPlaceholder">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 h-full flex flex-col overflow-hidden">
+                    <!-- Header -->
+                    <div class="px-6 py-4 border-b border-gray-100 bg-gray-50/50 flex flex-col gap-1">
+                        <div class="flex items-center justify-between">
+                            <span
+                                class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-gray-200 text-gray-600">{{
+                                selectedLocalBody.type }}</span>
+                            <span class="text-xs font-bold px-2 py-1 rounded border"
+                                [ngClass]="'border-gray-200 ' + selectedLocalBody.winnerColor.replace('text-', 'bg-').replace('600', '50') + ' ' + selectedLocalBody.winnerColor">Winner:
+                                {{ selectedLocalBody.winner }}</span>
+                        </div>
+                        <h2 class="text-xl font-black text-gray-800">{{ selectedLocalBody.name }}</h2>
+                    </div>
+
+                    <!-- Tabs -->
+                    <div class="flex items-center gap-6 px-6 border-b border-gray-100 bg-white">
+                        <button (click)="setDetailsTab('overview')"
+                            class="py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors"
+                            [class.border-indigo-500]="detailsTab === 'overview'"
+                            [class.text-indigo-600]="detailsTab === 'overview'"
+                            [class.border-transparent]="detailsTab !== 'overview'"
+                            [class.text-gray-400]="detailsTab !== 'overview'">
+                            Overview
+                        </button>
+                        <button (click)="setDetailsTab('wards')"
+                            class="py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors"
+                            [class.border-indigo-500]="detailsTab === 'wards'"
+                            [class.text-indigo-600]="detailsTab === 'wards'"
+                            [class.border-transparent]="detailsTab !== 'wards'"
+                            [class.text-gray-400]="detailsTab !== 'wards'">
+                            Wards ({{ selectedLocalBody.totalWards }})
+                        </button>
+                        <button (click)="setDetailsTab('analysis')"
+                            class="py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors flex items-center gap-1"
+                            [class.border-indigo-500]="detailsTab === 'analysis'"
+                            [class.text-indigo-600]="detailsTab === 'analysis'"
+                            [class.border-transparent]="detailsTab !== 'analysis'"
+                            [class.text-gray-400]="detailsTab !== 'analysis'">
+                            <span class="material-icons text-[14px]">analytics</span>
+                            {{ selectedAlliance }} Deep Dive
+                        </button>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div class="flex-1 overflow-y-auto p-6 bg-gray-50/30">
+
+                        <!-- TAB 1: OVERVIEW -->
+                        <div *ngIf="detailsTab === 'overview'" class="space-y-6">
+
+                            <!-- 1. Vote Share (Gauge Charts) -->
+                            <div class="bg-white rounded-xl border border-gray-100 p-4 shadow-sm">
+                                <h3 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Vote Share
+                                </h3>
+                                <div class="grid grid-cols-4 gap-4">
+                                    <div *ngFor="let alliance of selectedLocalBody.alliances"
+                                        class="flex flex-col items-center">
+                                        <div class="relative w-24 h-14 overflow-hidden">
+                                            <svg viewBox="0 0 100 50"
+                                                class="w-full h-full transform transition-transform hover:scale-105 duration-300">
+                                                <circle cx="50" cy="50" r="40" fill="none" class="stroke-gray-100"
+                                                    stroke-width="10" stroke-dasharray="125.66 251.32"
+                                                    stroke-linecap="round" transform="rotate(180 50 50)" />
+                                                <circle cx="50" cy="50" r="40" fill="none"
+                                                    [class]="getStrokeColor(alliance.color)" stroke-width="10"
+                                                    [appAnimateDashOffset]="getGaugeStrokeDashArray(alliance.voteShare)"
+                                                    stroke-linecap="round" transform="rotate(180 50 50)" />
+                                            </svg>
+                                            <div class="absolute bottom-0 left-0 w-full text-center">
+                                                <span class="text-lg font-black text-gray-800">{{ alliance.voteShare
+                                                    }}<span class="text-xs font-bold text-gray-400">%</span></span>
+                                            </div>
+                                        </div>
+                                        <span class="text-xs font-bold text-gray-600 uppercase mt-1">{{ alliance.name
+                                            }}</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2. Seat Matrix (SEPARATE COLUMNS) -->
+                            <div class="bg-white rounded-xl border border-gray-100 p-4 shadow-sm">
+                                <div class="flex items-center justify-between mb-3">
+                                    <h3 class="text-xs font-bold text-gray-400 uppercase tracking-wider">Seat Matrix
+                                    </h3>
+                                    <span
+                                        class="text-[10px] font-bold bg-gray-100 text-gray-500 px-2 py-0.5 rounded-full">{{
+                                        selectedLocalBody.totalWards }} Seats</span>
+                                </div>
+
+                                <!-- Matrix Visual: Row of Alliance Columns -->
+                                <div class="flex gap-4 overflow-x-auto pb-2">
+                                    <div *ngFor="let alliance of getSortedAlliances(selectedLocalBody)"
+                                        class="flex flex-col min-w-[30px]">
+                                        <!-- Optional Header -->
+                                        <span
+                                            class="text-[9px] font-bold text-gray-400 uppercase mb-1 border-b border-gray-100 pb-0.5">{{
+                                            alliance.name }}</span>
+
+                                        <!-- Grid of dots for THIS alliance -->
+                                        <div class="flex flex-wrap gap-1 content-start w-auto max-w-[160px]">
+                                            <div *ngFor="let i of getSeatsArray(alliance.won)"
+                                                [ngClass]="alliance.color"
+                                                class="w-3.5 h-3.5 rounded-sm shadow-sm transition-transform hover:scale-125"
+                                                [title]="alliance.name + ' seat'">
+                                            </div>
+                                        </div>
+                                        <!-- Count -->
+                                        <div class="mt-1 text-[10px] font-bold text-gray-600">{{alliance.won}}</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- TAB 2: WARDS LIST -->
+                        <!-- ENHANCED LIST UI START (Urban Duplicate) -->
+                        <div *ngIf="detailsTab === 'wards'" class="space-y-3">
+                            <div *ngFor="let ward of getMockWards(selectedLocalBody.totalWards)"
+                                class="bg-white rounded-xl border border-gray-200 overflow-hidden transition-all duration-200"
+                                [class.shadow-md]="expandedWardId === ward.number"
+                                [class.border-indigo-100]="expandedWardId === ward.number">
+
+                                <!-- Header (Clickable) -->
+                                <div (click)="toggleWard(ward.number)"
+                                    class="p-4 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition-colors">
+                                    <!-- Left: Number & Main Info -->
+                                    <div class="flex items-center gap-4">
+                                        <div
+                                            class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-xs font-black text-gray-500">
+                                            {{ ward.number }}
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <span class="text-sm font-bold text-gray-800">{{ ward.name }}</span>
+                                            <!-- Winner Badge Small -->
+                                            <span
+                                                class="text-[10px] px-1.5 py-0.5 rounded font-bold uppercase w-fit mt-0.5"
+                                                [ngClass]="ward.winner === 'LDF' ? 'bg-red-50 text-red-600 border border-red-100' : 
+                                                          ward.winner === 'UDF' ? 'bg-blue-50 text-blue-600 border border-blue-100' : 
+                                                          ward.winner === 'NDA' ? 'bg-orange-50 text-orange-600 border border-orange-100' : 'bg-gray-100 text-gray-600'">
+                                                Winner: {{ ward.winner }}
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Right: NDA Perf & Toggle -->
+                                    <div class="flex items-center gap-6">
+                                        <div class="text-right flex flex-col items-end">
+                                            <span class="text-[10px] font-bold text-gray-400 uppercase">{{
+                                                selectedAlliance }} Party</span>
+                                            <div class="text-xs font-black" [ngClass]="ward.ndaPerf.color">
+                                                {{ ward.ndaPerf.percent }}% <span
+                                                    class="text-[9px] text-gray-400 font-normal">({{ward.ndaPerf.votes}})</span>
+                                            </div>
+                                        </div>
+                                        <span class="material-icons text-gray-400 transition-transform duration-200"
+                                            [class.rotate-180]="expandedWardId === ward.number">
+                                            expand_more
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Body (Dropdown) -->
+                                <div *ngIf="expandedWardId === ward.number"
+                                    class="border-t border-gray-100 bg-gray-50/50 p-4">
+                                    <h4 class="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-2">
+                                        Candidates
+                                    </h4>
+                                    <div class="space-y-1">
+                                        <div *ngFor="let cand of ward.candidates"
+                                            class="flex items-center justify-between p-2 rounded-lg text-sm"
+                                            [class.bg-white]="cand.party !== ward.winner"
+                                            [class.shadow-sm]="cand.party !== ward.winner" [ngClass]="cand.party === ward.winner ? (
+                                              cand.party === 'LDF' ? 'bg-red-50 border border-red-100' :
+                                              cand.party === 'UDF' ? 'bg-blue-50 border border-blue-100' :
+                                              cand.party === 'NDA' ? 'bg-orange-50 border border-orange-100' : 'bg-gray-100'
+                                          ) : ''">
+
+                                            <div class="flex flex-col">
+                                                <span class="font-bold text-gray-800"
+                                                    [class.text-red-700]="cand.party === 'LDF' && ward.winner === 'LDF'">{{
+                                                    cand.name }}</span>
+                                                <span class="text-[10px] font-bold text-gray-500 uppercase">{{
+                                                    cand.party
+                                                    }}</span>
+                                            </div>
+
+                                            <div class="text-right">
+                                                <span class="font-black" [ngClass]="cand.color">{{ cand.votes }}</span>
+                                                <span class="text-xs text-gray-400 ml-1">({{ cand.percent }}%)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="mt-3 pt-2 border-t border-gray-200 flex justify-between items-center text-xs">
+                                        <span class="text-gray-500 font-medium">Margin</span>
+                                        <span class="font-bold text-gray-800">+{{ ward.margin }} votes</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ENHANCED LIST UI END -->
+
+                        <!-- TAB 3: DEEP DIVE -->
+                        <div *ngIf="detailsTab === 'analysis'">
+                            <app-nda-deep-dive [data]="getLBDeepDiveData(selectedLocalBody)"></app-nda-deep-dive>
+                        </div>
+
+                    </div>
+                </div>
+            </ng-container>
+
+            <ng-template #detailsPlaceholder>
+                <div
+                    class="bg-gray-50 rounded-xl border-2 border-dashed border-gray-200 flex items-center justify-center h-full">
+                    <div class="text-center">
+                        <p class="text-sm font-bold text-gray-400 uppercase">Select a Panchayat to view details</p>
+                    </div>
+                </div>
+            </ng-template>
+        </div>
+
+
+        <!-- VIEW 3: URBAN LIST -->
+        <div *ngIf="currentView === 'urban'" class="grid grid-cols-1 lg:grid-cols-2 gap-6 h-[calc(100vh-240px)]"
+            [@fadeIn]>
+
+            <!-- LEFT: List of Urban Bodies -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-200 overflow-hidden flex flex-col h-full">
+                <div class="bg-blue-50 px-4 py-3 border-b border-blue-100 flex items-center justify-between">
+                    <h3 class="text-xs font-bold text-blue-800 uppercase tracking-wider">Municipalities & Corporations
+                    </h3>
+                    <span class="text-[10px] font-bold bg-white text-blue-600 px-2 py-1 rounded-full shadow-sm">{{
+                        getFilteredLocalBodies(data).length }} Bodies</span>
+                </div>
+                <div class="flex-1 overflow-y-auto p-0" [@staggerList]>
+                    <div *ngFor="let lb of getFilteredLocalBodies(data)" (click)="selectLocalBody(lb)"
+                        class="px-4 py-3 border-b border-gray-50 hover:bg-blue-50/30 cursor-pointer flex items-center justify-between group transition-colors"
+                        [class.bg-blue-50]="selectedLocalBody === lb">
+                        <div>
+                            <div class="text-sm font-black group-hover:underline decoration-2 underline-offset-2"
+                                [ngClass]="lb.winnerColor">{{ lb.name }}</div>
+                            <div class="text-xs text-gray-400 flex items-center gap-2">
+                                <span class="px-1.5 py-0.5 rounded text-[9px] font-bold uppercase"
+                                    [ngClass]="lb.type === 'Corporation' ? 'bg-purple-100 text-purple-700' : 'bg-blue-100 text-blue-700'">
+                                    {{ lb.type }}
+                                </span>
+                                <span>{{ lb.totalWards }} Wards</span>
+                            </div>
+                        </div>
+                        <div class="text-right">
+                            <ng-container *ngIf="getSelectedAllianceData(lb) as allianceData">
+                                <div class="text-xs font-bold text-gray-800">{{ allianceData.won }} <span
+                                        class="text-[10px] text-gray-400 uppercase font-bold">{{ selectedAlliance }}
+                                        Wards</span></div>
+                                <div class="text-[11px] font-bold text-gray-500">{{ allianceData.voteShare }}% <span
+                                        class="text-[9px] text-gray-400 font-normal">Vote Share</span></div>
+                            </ng-container>
+                        </div>
+                    </div>
+                    <!-- Empty State -->
+                    <div *ngIf="getFilteredLocalBodies(data).length === 0"
+                        class="p-8 text-center text-gray-400 text-sm">
+                        No urban bodies found in this district.
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: Details Panel (Duplicate Logic, updated visuals) -->
+            <ng-container *ngIf="selectedLocalBody; else detailsPlaceholderUrban">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 h-full flex flex-col overflow-hidden">
+                    <!-- Header -->
+                    <div class="px-6 py-4 border-b border-gray-100 bg-gray-50/50 flex flex-col gap-1">
+                        <div class="flex items-center justify-between">
+                            <span
+                                class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded bg-gray-200 text-gray-600">{{
+                                selectedLocalBody.type }}</span>
+                            <span class="text-xs font-bold px-2 py-1 rounded border"
+                                [ngClass]="'border-gray-200 ' + selectedLocalBody.winnerColor.replace('text-', 'bg-').replace('600', '50') + ' ' + selectedLocalBody.winnerColor">Winner:
+                                {{ selectedLocalBody.winner }}</span>
+                        </div>
+                        <h2 class="text-xl font-black text-gray-800">{{ selectedLocalBody.name }}</h2>
+                    </div>
+
+                    <!-- Tabs -->
+                    <div class="flex items-center gap-6 px-6 border-b border-gray-100 bg-white">
+                        <button (click)="setDetailsTab('overview')"
+                            class="py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors"
+                            [class.border-indigo-500]="detailsTab === 'overview'"
+                            [class.text-indigo-600]="detailsTab === 'overview'"
+                            [class.border-transparent]="detailsTab !== 'overview'"
+                            [class.text-gray-400]="detailsTab !== 'overview'">
+                            Overview
+                        </button>
+                        <button (click)="setDetailsTab('wards')"
+                            class="py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors"
+                            [class.border-indigo-500]="detailsTab === 'wards'"
+                            [class.text-indigo-600]="detailsTab === 'wards'"
+                            [class.border-transparent]="detailsTab !== 'wards'"
+                            [class.text-gray-400]="detailsTab !== 'wards'">
+                            Wards ({{ selectedLocalBody.totalWards }})
+                        </button>
+                        <button (click)="setDetailsTab('analysis')"
+                            class="py-3 text-xs font-bold uppercase tracking-wider border-b-2 transition-colors flex items-center gap-1"
+                            [class.border-indigo-500]="detailsTab === 'analysis'"
+                            [class.text-indigo-600]="detailsTab === 'analysis'"
+                            [class.border-transparent]="detailsTab !== 'analysis'"
+                            [class.text-gray-400]="detailsTab !== 'analysis'">
+                            <span class="material-icons text-[14px]">analytics</span>
+                            {{ selectedAlliance }} Deep Dive
+                        </button>
+                    </div>
+
+                    <!-- Content Area -->
+                    <div class="flex-1 overflow-y-auto p-6 bg-gray-50/30">
+
+                        <!-- TAB 1: OVERVIEW -->
+                        <div *ngIf="detailsTab === 'overview'" class="space-y-6">
+
+                            <!-- 1. Vote Share (Gauge Charts) -->
+                            <div class="bg-white rounded-xl border border-gray-100 p-4 shadow-sm">
+                                <h3 class="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Vote Share
+                                </h3>
+                                <div class="grid grid-cols-4 gap-4">
+                                    <div *ngFor="let alliance of selectedLocalBody.alliances"
+                                        class="flex flex-col items-center">
+                                        <div class="relative w-24 h-14 overflow-hidden">
+                                            <svg viewBox="0 0 100 50"
+                                                class="w-full h-full transform transition-transform hover:scale-105 duration-300">
+                                                <circle cx="50" cy="50" r="40" fill="none" class="stroke-gray-100"
+                                                    stroke-width="10" stroke-dasharray="125.66 251.32"
+                                                    stroke-linecap="round" transform="rotate(180 50 50)" />
+                                                <circle cx="50" cy="50" r="40" fill="none"
+                                                    [class]="getStrokeColor(alliance.color)" stroke-width="10"
+                                                    [appAnimateDashOffset]="getGaugeStrokeDashArray(alliance.voteShare)"
+                                                    stroke-linecap="round" transform="rotate(180 50 50)" />
+                                            </svg>
+                                            <div class="absolute bottom-0 left-0 w-full text-center">
+                                                <span class="text-lg font-black text-gray-800"
+                                                    [appCountUp]="alliance.voteShare" suffix="%">0%</span>
+                                            </div>
+                                        </div>
+                                        <span class="text-xs font-bold text-gray-600 uppercase mt-1">{{ alliance.name
+                                            }}</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 2. Seat Matrix (SEPARATE COLUMNS) -->
+                            <div class="bg-white rounded-xl border border-gray-100 p-4 shadow-sm">
+                                <div class="flex items-center justify-between mb-3">
+                                    <h3 class="text-xs font-bold text-gray-400 uppercase tracking-wider">Seat Matrix
+                                    </h3>
+                                    <span
+                                        class="text-[10px] font-bold bg-gray-100 text-gray-500 px-2 py-0.5 rounded-full">{{
+                                        selectedLocalBody.totalWards }} Seats</span>
+                                </div>
+
+                                <!-- Matrix Visual: Row of Alliance Columns -->
+                                <div class="flex gap-4 overflow-x-auto pb-2">
+                                    <div *ngFor="let alliance of getSortedAlliances(selectedLocalBody)"
+                                        class="flex flex-col min-w-[30px]">
+                                        <!-- Optional Header -->
+                                        <span
+                                            class="text-[9px] font-bold text-gray-400 uppercase mb-1 border-b border-gray-100 pb-0.5">{{
+                                            alliance.name }}</span>
+
+                                        <!-- Grid of dots for THIS alliance -->
+                                        <div class="flex flex-wrap gap-1 content-start w-auto max-w-[160px]">
+                                            <div *ngFor="let i of getSeatsArray(alliance.won)"
+                                                [ngClass]="alliance.color"
+                                                class="w-3.5 h-3.5 rounded-sm shadow-sm transition-transform hover:scale-125"
+                                                [title]="alliance.name + ' seat'">
+                                            </div>
+                                        </div>
+                                        <!-- Count -->
+                                        <div class="mt-1 text-[10px] font-bold text-gray-600">{{alliance.won}}</div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- TAB 2: WARDS LIST -->
+                        <!-- ENHANCED LIST UI START (Urban Duplicate) -->
+                        <div *ngIf="detailsTab === 'wards'" class="space-y-3">
+                            <div *ngFor="let ward of getMockWards(selectedLocalBody.totalWards)"
+                                class="bg-white rounded-xl border border-gray-200 overflow-hidden transition-all duration-200"
+                                [class.shadow-md]="expandedWardId === ward.number"
+                                [class.border-indigo-100]="expandedWardId === ward.number">
+
+                                <!-- Header (Clickable) -->
+                                <div (click)="toggleWard(ward.number)"
+                                    class="p-4 cursor-pointer flex items-center justify-between hover:bg-gray-50 transition-colors">
+                                    <!-- Left: Number & Main Info -->
+                                    <div class="flex items-center gap-4">
+                                        <div
+                                            class="w-8 h-8 rounded-full bg-gray-100 flex items-center justify-center text-xs font-black text-gray-500">
+                                            {{ ward.number }}
+                                        </div>
+                                        <div class="flex flex-col">
+                                            <span class="text-sm font-bold text-gray-800">{{ ward.name }}</span>
+                                            <!-- Winner Badge Small -->
+                                            <span
+                                                class="text-[10px] px-1.5 py-0.5 rounded font-bold uppercase w-fit mt-0.5"
+                                                [ngClass]="ward.winner === 'LDF' ? 'bg-red-50 text-red-600 border border-red-100' : 
+                                                          ward.winner === 'UDF' ? 'bg-blue-50 text-blue-600 border border-blue-100' : 
+                                                          ward.winner === 'NDA' ? 'bg-orange-50 text-orange-600 border border-orange-100' : 'bg-gray-100 text-gray-600'">
+                                                Winner: {{ ward.winner }}
+                                            </span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Right: NDA Perf & Toggle -->
+                                    <div class="flex items-center gap-6">
+                                        <div class="text-right flex flex-col items-end">
+                                            <span class="text-[10px] font-bold text-gray-400 uppercase">NDA Party</span>
+                                            <div class="text-xs font-black" [ngClass]="ward.ndaPerf.color">
+                                                {{ ward.ndaPerf.percent }}% <span
+                                                    class="text-[9px] text-gray-400 font-normal">({{ward.ndaPerf.votes}})</span>
+                                            </div>
+                                        </div>
+                                        <span class="material-icons text-gray-400 transition-transform duration-200"
+                                            [class.rotate-180]="expandedWardId === ward.number">
+                                            expand_more
+                                        </span>
+                                    </div>
+                                </div>
+
+                                <!-- Body (Dropdown) -->
+                                <div *ngIf="expandedWardId === ward.number"
+                                    class="border-t border-gray-100 bg-gray-50/50 p-4">
+                                    <h4 class="text-[10px] font-bold text-gray-400 uppercase tracking-wider mb-2">
+                                        Candidates
+                                    </h4>
+                                    <div class="space-y-1">
+                                        <div *ngFor="let cand of ward.candidates"
+                                            class="flex items-center justify-between p-2 rounded-lg text-sm"
+                                            [class.bg-white]="cand.party !== ward.winner"
+                                            [class.shadow-sm]="cand.party !== ward.winner" [ngClass]="cand.party === ward.winner ? (
+                                              cand.party === 'LDF' ? 'bg-red-50 border border-red-100' :
+                                              cand.party === 'UDF' ? 'bg-blue-50 border border-blue-100' :
+                                              cand.party === 'NDA' ? 'bg-orange-50 border border-orange-100' : 'bg-gray-100'
+                                          ) : ''">
+
+                                            <div class="flex flex-col">
+                                                <span class="font-bold text-gray-800"
+                                                    [class.text-red-700]="cand.party === 'LDF' && ward.winner === 'LDF'">{{
+                                                    cand.name }}</span>
+                                                <span class="text-[10px] font-bold text-gray-500 uppercase">{{
+                                                    cand.party
+                                                    }}</span>
+                                            </div>
+
+                                            <div class="text-right">
+                                                <span class="font-black" [ngClass]="cand.color">{{ cand.votes }}</span>
+                                                <span class="text-xs text-gray-400 ml-1">({{ cand.percent }}%)</span>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div
+                                        class="mt-3 pt-2 border-t border-gray-200 flex justify-between items-center text-xs">
+                                        <span class="text-gray-500 font-medium">Margin</span>
+                                        <span class="font-bold text-gray-800">+{{ ward.margin }} votes</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- ENHANCED LIST UI END -->
+
+                        <!-- TAB 3: DEEP DIVE -->
+                        <div *ngIf="detailsTab === 'analysis'">
+                            <app-nda-deep-dive [data]="getLBDeepDiveData(selectedLocalBody)"></app-nda-deep-dive>
+                        </div>
+
+                    </div>
+                </div>
+            </ng-container>
+
+            <ng-template #detailsPlaceholderUrban>
+                <div
+                    class="bg-gray-50 rounded-xl border-2 border-dashed border-gray-200 flex items-center justify-center h-full">
+                    <div class="text-center">
+                        <p class="text-sm font-bold text-gray-400 uppercase">Select an item to view details</p>
+                    </div>
+                </div>
+            </ng-template>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Loading State -->
+<ng-template #loading>
+    <div class="space-y-6">
+        <!-- Header Skeleton -->
+        <div class="flex items-center gap-4">
+            <app-skeleton-loader width="56px" height="56px" shape="rect"></app-skeleton-loader>
+            <div class="flex flex-col gap-2">
+                <app-skeleton-loader width="200px" height="32px"></app-skeleton-loader>
+                <app-skeleton-loader width="150px" height="20px"></app-skeleton-loader>
+            </div>
+        </div>
+
+        <!-- Tabs Skeleton -->
+        <div class="flex gap-4 border-b border-gray-200 pb-2">
+            <app-skeleton-loader width="100px" height="40px"></app-skeleton-loader>
+            <app-skeleton-loader width="120px" height="40px"></app-skeleton-loader>
+            <app-skeleton-loader width="120px" height="40px"></app-skeleton-loader>
+        </div>
+
+        <!-- Content Skeleton (2 Columns) -->
+        <div class="grid grid-cols-1 xl:grid-cols-2 gap-6">
+            <!-- Left Col -->
+            <div class="bg-white rounded-xl p-6 border border-gray-100 flex flex-col gap-4 h-96">
+                <app-skeleton-loader width="100%" height="40px"></app-skeleton-loader>
+                <app-skeleton-loader width="100%" height="200px"></app-skeleton-loader>
+            </div>
+            <!-- Right Col -->
+            <div class="bg-white rounded-xl p-6 border border-gray-100 flex flex-col gap-4 h-96">
+                <app-skeleton-loader width="100%" height="40px"></app-skeleton-loader>
+                <div class="flex flex-col gap-2">
+                    <app-skeleton-loader width="100%" height="80px" *ngFor="let i of [1,2,3]"></app-skeleton-loader>
+                </div>
+            </div>
+        </div>
+    </div>
+</ng-template>

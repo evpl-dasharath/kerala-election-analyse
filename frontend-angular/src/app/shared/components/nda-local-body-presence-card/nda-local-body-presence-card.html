@@ -1,0 +1,39 @@
+<div class="bg-gray-50 rounded-xl border border-gray-200 overflow-hidden flex flex-col h-full">
+    <div class="bg-gray-100 px-5 py-3 border-b border-gray-200 flex items-center gap-2">
+        <span class="material-icons text-sm text-gray-400">domain</span>
+        <h3 class="text-xs font-bold text-gray-700 uppercase tracking-wider">Local Body Presence</h3>
+    </div>
+
+    <div class="p-5 flex-1">
+        <div class="grid grid-cols-2 gap-4 h-full">
+            <div class="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-sm border"
+                [ngClass]="colors.borderLight">
+                <span class="text-3xl font-black" [ngClass]="colors.textMain" [appCountUp]="stats.leading">0</span>
+                <span class="text-[10px] uppercase font-bold text-gray-400 mt-1">Leading</span>
+            </div>
+            <div class="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-sm">
+                <span class="text-3xl font-black" [ngClass]="colors.textSecondary"
+                    [appCountUp]="stats.runnerUp">0</span>
+                <span class="text-[10px] uppercase font-bold text-gray-400 mt-1">Runner Up</span>
+            </div>
+            <div
+                class="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-sm border border-yellow-100">
+                <span class="text-3xl font-black text-yellow-600" [appCountUp]="stats.major">0</span>
+                <span class="text-[10px] uppercase font-bold text-gray-400 mt-1">Major</span>
+            </div>
+            <div class="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-sm">
+                <span class="text-3xl font-black text-gray-600" [appCountUp]="stats.minor">0</span>
+                <span class="text-[10px] uppercase font-bold text-gray-400 mt-1">Minor</span>
+            </div>
+            <div class="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-sm opacity-80">
+                <span class="text-3xl font-black text-gray-500" [appCountUp]="stats.hadRepresentation">0</span>
+                <span class="text-[10px] uppercase font-bold text-gray-400 mt-1 text-center leading-tight">Had
+                    Rep</span>
+            </div>
+            <div class="flex flex-col items-center justify-center p-4 bg-white rounded-lg shadow-sm opacity-60">
+                <span class="text-3xl font-black text-gray-400" [appCountUp]="stats.noRepresentation">0</span>
+                <span class="text-[10px] uppercase font-bold text-gray-400 mt-1 text-center leading-tight">No Rep</span>
+            </div>
+        </div>
+    </div>
+</div>

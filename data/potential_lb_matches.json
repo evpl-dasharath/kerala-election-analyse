@@ -1,0 +1,407 @@
+[
+  {
+    "db_lb_code": "G01040",
+    "db_lb_name": "Karakulam",
+    "db_lb_type": "P",
+    "district": "D01001",
+    "unmapped_wards": 24,
+    "matches": [
+      {
+        "ac_number": 130,
+        "ac_name": "Nedumangad",
+        "wikipedia_lb_name": "Karakulam",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G02005",
+    "db_lb_name": "Alappad",
+    "db_lb_type": "P",
+    "district": "D02001",
+    "unmapped_wards": 16,
+    "matches": [
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 116,
+        "ac_name": "Karunagapally",
+        "wikipedia_lb_name": "Alappad",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G05008",
+    "db_lb_name": "Kallara",
+    "db_lb_type": "P",
+    "district": "D05001",
+    "unmapped_wards": 14,
+    "matches": [
+      {
+        "ac_number": 4,
+        "ac_name": "Kanhangad",
+        "wikipedia_lb_name": "Kallar",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 95,
+        "ac_name": "Vaikom",
+        "wikipedia_lb_name": "Kallara",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 131,
+        "ac_name": "Vamanapuram",
+        "wikipedia_lb_name": "Kallara",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G07011",
+    "db_lb_name": "Thuravoor",
+    "db_lb_type": "P",
+    "district": "D07001",
+    "unmapped_wards": 16,
+    "matches": [
+      {
+        "ac_number": 75,
+        "ac_name": "Angamaly",
+        "wikipedia_lb_name": "Thuravoor",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 102,
+        "ac_name": "Aroor",
+        "wikipedia_lb_name": "Thuravoor",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G07019",
+    "db_lb_name": "Mudakkuzha",
+    "db_lb_type": "P",
+    "district": "D07001",
+    "unmapped_wards": 14,
+    "matches": [
+      {
+        "ac_number": 74,
+        "ac_name": "Perumbavoor",
+        "wikipedia_lb_name": "Mudakkuzha",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G07054",
+    "db_lb_name": "Paingottoor",
+    "db_lb_type": "P",
+    "district": "D07001",
+    "unmapped_wards": 14,
+    "matches": [
+      {
+        "ac_number": 128,
+        "ac_name": "Attingal",
+        "wikipedia_lb_name": "Ottoor",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G07068",
+    "db_lb_name": "Palakuzha",
+    "db_lb_type": "P",
+    "district": "D07001",
+    "unmapped_wards": 14,
+    "matches": [
+      {
+        "ac_number": 93,
+        "ac_name": "Pala",
+        "wikipedia_lb_name": "Pala",
+        "lb_type": "Municipality"
+      },
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G07083",
+    "db_lb_name": "Marady",
+    "db_lb_type": "P",
+    "district": "D07001",
+    "unmapped_wards": 14,
+    "matches": [
+      {
+        "ac_number": 85,
+        "ac_name": "Piravom",
+        "wikipedia_lb_name": "Thirumarady",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G07084",
+    "db_lb_name": "Valakom",
+    "db_lb_type": "P",
+    "district": "D07001",
+    "unmapped_wards": 15,
+    "matches": [
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G08060",
+    "db_lb_name": "Paralam  ",
+    "db_lb_type": "P",
+    "district": "D08001",
+    "unmapped_wards": 17,
+    "matches": [
+      {
+        "ac_number": 16,
+        "ac_name": "Peravoor",
+        "wikipedia_lb_name": "Aralam",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 68,
+        "ac_name": "Nattika",
+        "wikipedia_lb_name": "Paralam",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G08086",
+    "db_lb_name": "Meloor  ",
+    "db_lb_type": "P",
+    "district": "D08001",
+    "unmapped_wards": 19,
+    "matches": [
+      {
+        "ac_number": 77,
+        "ac_name": "Kalamassery",
+        "wikipedia_lb_name": "Eloor",
+        "lb_type": "Municipality"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G10009",
+    "db_lb_name": "Pallikkal",
+    "db_lb_type": "P",
+    "district": "D10001",
+    "unmapped_wards": 24,
+    "matches": [
+      {
+        "ac_number": 42,
+        "ac_name": "Vallikkunnu",
+        "wikipedia_lb_name": "Pallikkal",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G10026",
+    "db_lb_name": "Amarambalam",
+    "db_lb_type": "P",
+    "district": "D10001",
+    "unmapped_wards": 22,
+    "matches": [
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G10070",
+    "db_lb_name": "Valavannur",
+    "db_lb_type": "P",
+    "district": "D10001",
+    "unmapped_wards": 21,
+    "matches": [
+      {
+        "ac_number": 45,
+        "ac_name": "Tirur",
+        "wikipedia_lb_name": "Valavannur",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G10095",
+    "db_lb_name": "Kalady",
+    "db_lb_type": "P",
+    "district": "D10001",
+    "unmapped_wards": 18,
+    "matches": [
+      {
+        "ac_number": 47,
+        "ac_name": "Thavanur",
+        "wikipedia_lb_name": "Kalady",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 75,
+        "ac_name": "Angamaly",
+        "wikipedia_lb_name": "Kalady",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G11056",
+    "db_lb_name": "Madavoor",
+    "db_lb_type": "P",
+    "district": "D11001",
+    "unmapped_wards": 19,
+    "matches": [
+      {
+        "ac_number": 31,
+        "ac_name": "Koduvally",
+        "wikipedia_lb_name": "Madavoor",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 127,
+        "ac_name": "Varkala",
+        "wikipedia_lb_name": "Madavoor",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G13014",
+    "db_lb_name": "Kunhimangalam",
+    "db_lb_type": "P",
+    "district": "D13001",
+    "unmapped_wards": 15,
+    "matches": [
+      {
+        "ac_number": 47,
+        "ac_name": "Thavanur",
+        "wikipedia_lb_name": "Mangalam",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G13017",
+    "db_lb_name": "Alakode",
+    "db_lb_type": "P",
+    "district": "D13001",
+    "unmapped_wards": 21,
+    "matches": [
+      {
+        "ac_number": 9,
+        "ac_name": "Irikkur",
+        "wikipedia_lb_name": "Alakode",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G13022",
+    "db_lb_name": "Pariyaram",
+    "db_lb_type": "P",
+    "district": "D13001",
+    "unmapped_wards": 21,
+    "matches": [
+      {
+        "ac_number": 8,
+        "ac_name": "Taliparamba",
+        "wikipedia_lb_name": "Pariyaram",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 55,
+        "ac_name": "Malampuzha",
+        "wikipedia_lb_name": "Puthupariyaram",
+        "lb_type": "Grama panchayat"
+      },
+      {
+        "ac_number": 72,
+        "ac_name": "Chalakudy",
+        "wikipedia_lb_name": "Pariyaram",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G13047",
+    "db_lb_name": "Peralassery",
+    "db_lb_type": "P",
+    "district": "D13001",
+    "unmapped_wards": 19,
+    "matches": [
+      {
+        "ac_number": 110,
+        "ac_name": "Chengannur",
+        "wikipedia_lb_name": "Ala",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  },
+  {
+    "db_lb_code": "G14031",
+    "db_lb_name": "West Eleri",
+    "db_lb_type": "P",
+    "district": "D14001",
+    "unmapped_wards": 19,
+    "matches": [
+      {
+        "ac_number": 5,
+        "ac_name": "Thrikaripur",
+        "wikipedia_lb_name": "West Eleri",
+        "lb_type": "Grama panchayat"
+      }
+    ]
+  }
+]

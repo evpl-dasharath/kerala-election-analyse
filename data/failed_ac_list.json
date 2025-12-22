@@ -1,0 +1,254 @@
+[
+  {
+    "ac_number": 10,
+    "ac_name": "Azhikode",
+    "district": "Kannur",
+    "url": "https://en.wikipedia.org/wiki/Azhikode_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 11,
+    "ac_name": "Kannur",
+    "district": "Kannur",
+    "url": "https://en.wikipedia.org/wiki/Kannur_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 13,
+    "ac_name": "Thalassery",
+    "district": "Kannur",
+    "url": "https://en.wikipedia.org/wiki/Thalassery_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 16,
+    "ac_name": "Peravoor",
+    "district": "Kannur",
+    "url": "https://en.wikipedia.org/wiki/Peravoor_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 25,
+    "ac_name": "Balussery",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Balussery_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 26,
+    "ac_name": "Elathur",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Elathur_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 27,
+    "ac_name": "Kozhikode North",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Kozhikode_North_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 28,
+    "ac_name": "Kozhikode South",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Kozhikode_South_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 29,
+    "ac_name": "Beypore",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Beypore_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 36,
+    "ac_name": "Wandoor",
+    "district": "Malappuram",
+    "url": "https://en.wikipedia.org/wiki/Wandoor_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 55,
+    "ac_name": "Malampuzha",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Malampuzha_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 60,
+    "ac_name": "Alathur",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Alathur_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 65,
+    "ac_name": "Wadakkanchery",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Wadakkanchery_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 66,
+    "ac_name": "Ollur",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Ollur_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 67,
+    "ac_name": "Thrissur",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Thrissur_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 75,
+    "ac_name": "Angamaly",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Angamaly_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 76,
+    "ac_name": "Aluva",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Aluva_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 80,
+    "ac_name": "Kochi",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Kochi_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 81,
+    "ac_name": "Thrippunithura",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Thrippunithura_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 82,
+    "ac_name": "Ernakulam",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Ernakulam_(State_assembly_constituency)"
+  },
+  {
+    "ac_number": 83,
+    "ac_name": "Thrikkakara",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Thrikkakara_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 93,
+    "ac_name": "Pala",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Pala_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 102,
+    "ac_name": "Aroor",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Aroor_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 104,
+    "ac_name": "Alappuzha",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Alappuzha_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 105,
+    "ac_name": "Ambalappuzha",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Ambalappuzha_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 113,
+    "ac_name": "Aranmula",
+    "district": "Pathanamthitta",
+    "url": "https://en.wikipedia.org/wiki/Aranmula_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 115,
+    "ac_name": "Adoor",
+    "district": "Pathanamthitta",
+    "url": "https://en.wikipedia.org/wiki/Adoor_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 116,
+    "ac_name": "Karunagapally",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Karunagappally_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 117,
+    "ac_name": "Chavara",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Chavara_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 118,
+    "ac_name": "Kunnathur",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Kunnathur,_Kerala_Assembly_constituency"
+  },
+  {
+    "ac_number": 119,
+    "ac_name": "Kottarakkara",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Kottarakkara_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 121,
+    "ac_name": "Punalur",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Punalur_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 122,
+    "ac_name": "Chadayamangalam",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Chadayamangalam_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 123,
+    "ac_name": "Kundara",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Kundara_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 124,
+    "ac_name": "Kollam",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Kollam_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 125,
+    "ac_name": "Eravipuram",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Eravipuram_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 126,
+    "ac_name": "Chathannoor",
+    "district": "Kollam",
+    "url": "https://en.wikipedia.org/wiki/Chathannoor_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 128,
+    "ac_name": "Attingal",
+    "district": "Thiruvananthapuram",
+    "url": "https://en.wikipedia.org/wiki/Attingal_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 132,
+    "ac_name": "Kazhakootam",
+    "district": "Thiruvananthapuram",
+    "url": "https://en.wikipedia.org/wiki/Kazhakootam_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 135,
+    "ac_name": "Nemom",
+    "district": "Thiruvananthapuram",
+    "url": "https://en.wikipedia.org/wiki/Nemom_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 136,
+    "ac_name": "Aruvikkara",
+    "district": "Thiruvananthapuram",
+    "url": "https://en.wikipedia.org/wiki/Aruvikkara_(State_Assembly_constituency)"
+  },
+  {
+    "ac_number": 139,
+    "ac_name": "Kovalam",
+    "district": "Thiruvananthapuram",
+    "url": "https://en.wikipedia.org/wiki/Kovalam_(State_Assembly_constituency)"
+  }
+]

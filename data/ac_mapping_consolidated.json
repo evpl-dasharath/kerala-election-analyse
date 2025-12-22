@@ -1,0 +1,6402 @@
+[
+  {
+    "ac_number": 1,
+    "ac_name": "Manjeshwar",
+    "district": "Kasaragod",
+    "local_bodies": [
+      {
+        "name": "Enmakaje",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kumbla",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mangalpady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Manjeshwar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Meenja",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Paivalike",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Puthige",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vorkady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 2,
+    "ac_name": "Kasaragod",
+    "district": "Kasaragod",
+    "local_bodies": [
+      {
+        "name": "Kasaragod",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Mogral-Puthur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Madhur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chengala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karadka",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Badiyadka",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kumbadaje",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Bellur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 3,
+    "ac_name": "Udma",
+    "district": "Kasaragod",
+    "local_bodies": [
+      {
+        "name": "Bedadka",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chemnad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Delampady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuttikole",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Muliyar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pallikkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pullur-Periya",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Udma",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 4,
+    "ac_name": "Kanhangad",
+    "district": "Kasaragod",
+    "local_bodies": [
+      {
+        "name": "Kanhangad",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Ajanur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Madikai",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Balal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kallar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kinanoor-Karindalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodom-Bellur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Panathady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 5,
+    "ac_name": "Thrikaripur",
+    "district": "Kasaragod",
+    "local_bodies": [
+      {
+        "name": "Nileshwaram",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Cheruvathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Padne",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pilicode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thrikaripur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Valiyaparamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kayyur-Cheemeni",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "East Eleri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "West Eleri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 6,
+    "ac_name": "Payyannur",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Payyannur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Cheruthazham",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ramanthali",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Cherupuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Eramam-Kuttoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kankol-Alappadamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karivelloor-Peralam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Peringome-Vayakkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 7,
+    "ac_name": "Kalliasseri",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Kalliasseri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ezhome",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadannappally-Panapuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kannapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kunhimangalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mattool",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Madayi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pattuvam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 8,
+    "ac_name": "Thaliparamba",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Thaliparamba",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Anthoor",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Pariyaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chapparappadavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chengalai",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kolacheri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kurumathoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuttiattur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mayyil",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Naduvil",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Payyavoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Udayagiri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Malappattam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 9,
+    "ac_name": "Irikkur",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Sreekandapuram",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Alakode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Alakkode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Eruvessi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Irikkoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ulikkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 10,
+    "ac_name": "Azhikode",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Kannur Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-13,54-55"
+      },
+      {
+        "name": "Azhikode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chirakkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Narath",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pappinisseri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Valappattanam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 11,
+    "ac_name": "Kannur",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Kannur Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "14-56"
+      },
+      {
+        "name": "Munderi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 12,
+    "ac_name": "Dharmadom",
+    "district": "Kannur",
+    "url": "https://en.wikipedia.org/wiki/Dharmadom_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Anjarakkandy",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chembilode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadambur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muzhappilangad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peralasseri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Dharmadom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pinarayi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vengad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 13,
+    "ac_name": "Thalassery",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Thalassery",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Chokli",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Eranholi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadirur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "New Mahe",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Panniyannur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 14,
+    "ac_name": "Mattanur",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Malur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Keezhallur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kolayad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Koodali",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chittariparamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Padiyoor Kalliad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thillankeri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mangattidom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 15,
+    "ac_name": "Kuthuparamba",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Koothuparamba",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Panoor",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Kunnothuparamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mokeri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pattiam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thripangottoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kottayam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 16,
+    "ac_name": "Peravoor",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Iritty",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Aralam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ayyankunnu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kanichar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kelakam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kottiyoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Muzhakkunnu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Payam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Peravoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 17,
+    "ac_name": "Mananthavady",
+    "district": "Wayanad",
+    "url": "https://en.wikipedia.org/wiki/Mananthavady_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Mananthavady",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Edavaka",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Panamaram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thavinhal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thirunelly",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thondernad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vellamunda",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 18,
+    "ac_name": "Sulthan Bathery",
+    "district": "Wayanad",
+    "url": "https://en.wikipedia.org/wiki/Sulthan_Bathery_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Sulthan Bathery",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Ambalavayal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Meenangadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mullenkolly",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nenmeni",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Noolpuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Poothadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pulpally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 19,
+    "ac_name": "Kalpetta",
+    "district": "Wayanad",
+    "url": "https://en.wikipedia.org/wiki/Kalpetta_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kalpetta",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Kaniyambetta",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kottathara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Meppadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muppanad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muttil",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Padinharethara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pozhuthana",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thariode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vengappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vythiri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 20,
+    "ac_name": "Vadakara",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Vadakara_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Vatakara",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Azhiyur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chorode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Eramala",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Onchiam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 21,
+    "ac_name": "Kuttiady",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Kuttiady_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Ayancheri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kunnummal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuttiady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Purameri",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Maniyur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvallur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Velom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Villiappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 22,
+    "ac_name": "Nadapuram",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Nadapuram_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chekkiad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Edacheri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kavilumpara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kayakkodi",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Maruthonkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nadapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Narippatta",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thuneri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Valayam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vanimal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 23,
+    "ac_name": "Koyilandy",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Koyilandy_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Koyilandy",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Payyoli",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Chemancheri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chengottukavu",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Moodadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thikkodi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 24,
+    "ac_name": "Perambra",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Perambra_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Arikkulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chakkittapara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Changaroth",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Cheruvannur",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Keezhariyur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Koothali",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Meppayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nochad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Perambra",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thurayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 25,
+    "ac_name": "Balussery",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Atholi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Balussery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kayanna",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Koorachundu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kottur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Naduvannur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ulliyeri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Panangad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Unnikulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 26,
+    "ac_name": "Elathur",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Kozhikode Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-5,76"
+      },
+      {
+        "name": "Chelannur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kakkodi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kakkur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuruvattur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nanmanda",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thalakkulathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 27,
+    "ac_name": "Kozhikode North",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Kozhikode Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "6-21,24-26,62-75"
+      }
+    ]
+  },
+  {
+    "ac_number": 28,
+    "ac_name": "Kozhikode South",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Kozhikode Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "22-23,27-40,55-61"
+      }
+    ]
+  },
+  {
+    "ac_number": 29,
+    "ac_name": "Beypore",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Kozhikode Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "41-54"
+      },
+      {
+        "name": "Feroke",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Ramanattukara",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Kadalundi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 30,
+    "ac_name": "Kunnamangalam",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Kunnamangalam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chathamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kunnamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mavoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Olavanna",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Perumanna",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peruvayal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 31,
+    "ac_name": "Koduvally",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Koduvally_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Koduvally",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Kattippara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kizhakkoth",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Narikkuni",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Omassery",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thamarassery",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Madavoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 32,
+    "ac_name": "Thiruvambady",
+    "district": "Kozhikode",
+    "url": "https://en.wikipedia.org/wiki/Thiruvambady_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Thiruvambady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kodencheri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Koodaranji",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puthuppadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karassery",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kodiyathur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mukkam",
+        "type": "Municipality",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 33,
+    "ac_name": "Kondotty",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Vazhayoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vazhakkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Cheekode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pulikkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Cherukavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kondotty",
+        "type": "Municipality",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 34,
+    "ac_name": "Ernad",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Keezhuparamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Urungattiri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chaliyar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edavanna",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kavanur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Areacode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuzhimanna",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 35,
+    "ac_name": "Nilambur",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Nilambur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Vazhikkadavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Moothedam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edakkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pothukal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chungathara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karulai",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Amarambalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 36,
+    "ac_name": "Wandoor",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Wandoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mampad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thiruvali",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chokkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalikavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karuvarakundu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thuvvoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Porur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 37,
+    "ac_name": "Manjeri",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Manjeri",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Thrikkalangode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pandikkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Keezhattur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edappatta",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 38,
+    "ac_name": "Perinthalmanna",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Perinthalmanna",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Melattur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vettathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thazhekode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Aliparambu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pulamanthol",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Elamkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 39,
+    "ac_name": "Mankada",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Koottilangadi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mankada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Makkaraparamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuruva",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Puzhakkattiri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Angadipuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Moorkanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 40,
+    "ac_name": "Malappuram",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Malappuram",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Morayur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pulpatta",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pookkottur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Anakkayam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 41,
+    "ac_name": "Vengara",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Abdu Rahiman Nagar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kannamangalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Oorakam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vengara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Parappur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Othukkungal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 42,
+    "ac_name": "Vallikkunnu",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Chelembra",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pallikkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Peruvallur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thenhipalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vallikkunnu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Munniyur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 43,
+    "ac_name": "Tirurangadi",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Parappanangadi",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Tirurangadi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nannambra",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thennala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edarikkode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Perumanna Clari",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 44,
+    "ac_name": "Tanur",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Tanur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Thanoor",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Ozhur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ponmundam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thanalur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Niramaruthur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Cheriyamundam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Muthuvallur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 45,
+    "ac_name": "Tirur",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Tirur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Valavannur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalpakancheri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vettom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thalakkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thirunavaya",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Athavanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 46,
+    "ac_name": "Kottakkal",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Kottakkal",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Ponmala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Marakkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edayur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Valancheri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Irimbiliyam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuttippuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 47,
+    "ac_name": "Thavanur",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Mangalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Triprangode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thavanur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vattamkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edappal",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Purathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 48,
+    "ac_name": "Ponnani",
+    "district": "Malappuram",
+    "local_bodies": [
+      {
+        "name": "Ponnani",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Marancheri",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Alamcode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nannamukku",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Perumpadappu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Veliyamcode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 49,
+    "ac_name": "Thrithala",
+    "district": "Palakkad",
+    "local_bodies": [
+      {
+        "name": "Paruthur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thrithala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pattithara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kappoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thirumittakode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nagalassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Anakkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chalissery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 50,
+    "ac_name": "Pattambi",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Pattambi_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Pattambi",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Koppam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kulukkallur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muthuthala",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ongallur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvegappura",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vallapuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vilayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 51,
+    "ac_name": "Shornur",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Shornur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Shoranur",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Cherpulassery",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Ananganadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chalavara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nellaya",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thrikkadeeri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vaniyamkulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vellinezhi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 52,
+    "ac_name": "Ottapalam",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Ottapalam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Ottapalam",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Ambalappara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadampazhipuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karimpuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Lakkidi-Perur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pookkottukavu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Sreekrishnapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thachanattukara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 53,
+    "ac_name": "Kongad",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Kongad_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Keralassery",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kongad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mankara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mannur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Parali",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kanjirappuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karimba",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karakurissi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Tachampara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 54,
+    "ac_name": "Mannarkkad",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Mannarkkad_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Mannarkkad",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Agali",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Alanallur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kottoppadam",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kumaramputhur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thenkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pudur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Sholayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 55,
+    "ac_name": "Malampuzha",
+    "district": "Palakkad",
+    "local_bodies": [
+      {
+        "name": "Akathethara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Elappully",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodumba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Malampuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Marutharode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mundur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Puthupariyaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pudussery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 56,
+    "ac_name": "Palakkad",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Palakkad_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Palakkad",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Kannadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pirayiri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mathur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 57,
+    "ac_name": "Tarur",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Tarur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kannambra",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kavasseri",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kottayi",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuthannoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peringottukurissi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puducode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Tarur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadakkencherry",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 58,
+    "ac_name": "Chittur",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Chittur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chittur-Thathamangalam",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Eruthempathy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kozhinjampara",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nalleppilly",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pattanchery",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Perumatty",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadakarapathy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peruvemba",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Polpully",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 59,
+    "ac_name": "Nenmara",
+    "district": "Palakkad",
+    "url": "https://en.wikipedia.org/wiki/Nenmara_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Elavanchery",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Koduvayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kollengode",
+        "type": "Grama Panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muthalamada",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nelliampathi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nenmara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pallassana",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ayiloor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puthunagaram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadavannur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 60,
+    "ac_name": "Alathur",
+    "district": "Palakkad",
+    "local_bodies": [
+      {
+        "name": "Alathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Erimayur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kizhakkanchery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuzhalmannam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Melarcode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thenkurissi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vandazhi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 61,
+    "ac_name": "Chelakkara",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Chelakkara_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chelakkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Desamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kondazhy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mullurkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Panjal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pazhayannur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvilwamala",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vallathol Nagar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Varavoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 62,
+    "ac_name": "Kunnamkulam",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Kunnamkulam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kunnamkulam",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Chowannur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadangode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadavallur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kattakampal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Porkulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Velur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Erumapetty",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 63,
+    "ac_name": "Guruvayur",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Guruvayur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chavakkad",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Guruvayur",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Engandiyur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadappuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Orumanayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Punnayur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Punnayurkulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadakkekad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 64,
+    "ac_name": "Manalur",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Arimpur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Manalur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Guruvayur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Elavally",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mullassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vadanappally",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pavaratty",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Venkitangu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Choondal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kandanassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 65,
+    "ac_name": "Wadakkanchery",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Wadakkanchery",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Thekkumkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Adat",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Avanur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kaiparamba",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kolazhy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mulakunnathukavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Tholur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 66,
+    "ac_name": "Ollur",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Thrissur Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "17-18,24-26,28-32,41-44"
+      },
+      {
+        "name": "Madakkathara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nadathara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pananchery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Puthur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vallachira",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 67,
+    "ac_name": "Thrissur",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Thrissur Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-16,19-23,27,33-40,45-53"
+      }
+    ]
+  },
+  {
+    "ac_number": 68,
+    "ac_name": "Nattika",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Valappad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nattika",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thalikulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thanniam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Anthikkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chazhur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Cherpu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Paralam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Avinissery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 69,
+    "ac_name": "Kaipamangalam",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Kaipamangalam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Edavilangu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Edathiruthy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Eriyad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kaipamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mathilakam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Perinjanam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Sreenarayanapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 70,
+    "ac_name": "Irinjalakuda",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Irinjalakuda_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Irinjalakuda",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Karalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kattoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muriyad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Padiyur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Poomangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vellookkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Aloor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 71,
+    "ac_name": "Puthukkad",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Puthukkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodakara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Alagappanagar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mattathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nenmenikkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Parappukkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Trikkur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Varantarappilly",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 72,
+    "ac_name": "Chalakudy",
+    "district": "Thrissur",
+    "local_bodies": [
+      {
+        "name": "Chalakudy",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Meloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadukutty",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Koratty",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pariyaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Athirappilly",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 73,
+    "ac_name": "Kodungallur",
+    "district": "Thrissur",
+    "url": "https://en.wikipedia.org/wiki/Kodungallur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kodungallur",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Poyya",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Annamanada",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuzhur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mala",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puthenchira",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vellangallur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 74,
+    "ac_name": "Perumbavoor",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Perumbavoor_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Perumbavoor",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Asamannoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Koovappady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mudakkuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Okkal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Rayamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vengola",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vengoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 75,
+    "ac_name": "Angamaly",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Angamaly",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Ayyampuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karukutty",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Malayattoor-Neeleeswaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Manjapra",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mookkannoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Parakkadavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thuravoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 76,
+    "ac_name": "Aluva",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Aluva",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Chengamanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Choornikkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edathala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kanjoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Keezhmad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nedumbassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Sreemoolanagaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 77,
+    "ac_name": "Kalamassery",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Kalamassery_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kalamassery",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Eloor",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Alangad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadungalloor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karumalloor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kunnukara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 78,
+    "ac_name": "Paravur",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Paravur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "North Paravur",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Chendamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chittatukara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ezhikkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kottuvally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puthanvelikkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Varappuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadakkekara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 79,
+    "ac_name": "Vypin",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Vypin_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Edavanakkad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Elamkunnapuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuzhuppilly",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nayarambalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Njarackal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pallippuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadamakkudy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mulavukad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 80,
+    "ac_name": "Kochi",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Kochi Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-12,21-28"
+      },
+      {
+        "name": "Kumbalangi",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chellanam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 81,
+    "ac_name": "Thrippunithura",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Kochi Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "13-20"
+      },
+      {
+        "name": "Thrippunithura",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Maradu",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Kumbalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Udayamperoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 82,
+    "ac_name": "Ernakulam",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Kochi Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "29-34,36,58-74"
+      },
+      {
+        "name": "Cheranallur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 83,
+    "ac_name": "Thrikkakara",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Kochi Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "35,37-57"
+      },
+      {
+        "name": "Thrikkakkara",
+        "type": "Municipality",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 84,
+    "ac_name": "Kunnathunad",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Kunnathunad_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Aikaranad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kizhakkambalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kunnathunad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mazhuvannoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Poothrikka",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvaniyoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadavucode-Puthencruz",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vazhakulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 85,
+    "ac_name": "Piravom",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Piravom_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Elanji",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Maneed",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pampakuda",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ramamangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thirumarady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Amballur",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Edakkattuvayal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chottanikkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mulanthuruthy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvankulamregion ofThrippunithura",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Piravom",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Koothattukulam",
+        "type": "Municipality",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 86,
+    "ac_name": "Muvattupuzha",
+    "district": "Ernakulam",
+    "local_bodies": [
+      {
+        "name": "Muvattupuzha",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Arakuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Avoly",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ayavana",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalloorkkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Manjalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Marady",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Paipra",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Palakkuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Valakom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pothanikkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Paingottoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 87,
+    "ac_name": "Kothamangalam",
+    "district": "Ernakulam",
+    "url": "https://en.wikipedia.org/wiki/Kothamangalam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kothamangalam",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Kavalangad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Keerampara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kottappady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuttampuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nellikuzhi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pallarimangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pindimana",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Varappetty",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 88,
+    "ac_name": "Devikulam",
+    "district": "Idukki",
+    "local_bodies": [
+      {
+        "name": "Devikulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Marayoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Munnar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Adimali",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vellathooval",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Baisonvalley",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pallivasal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kanthalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vattavada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chinnakanal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mankulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edamalakudy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 89,
+    "ac_name": "Udumbanchola",
+    "district": "Idukki",
+    "url": "https://en.wikipedia.org/wiki/Udumbanchola_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Erattayar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karunapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nedumkandam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pampadumpara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Rajakkad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Rajakumari",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Santhanpara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Senapathy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Udumbanchola",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vandanmedu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 90,
+    "ac_name": "Thodupuzha",
+    "district": "Idukki",
+    "url": "https://en.wikipedia.org/wiki/Thodupuzha_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Thodupuzha",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Edavetty",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karimannoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karimkunnam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kodikulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kumaramangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Manakkad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muttom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Purapuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Udumbannoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vannappuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Velliyamattom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Alacode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 91,
+    "ac_name": "Idukki",
+    "district": "Idukki",
+    "url": "https://en.wikipedia.org/wiki/Idukki_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kattappana",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Idukki-Kanjikuzhy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vazhathope",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kamakshy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kanchiyar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Konnathady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mariapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vathikudy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Arakkulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kudayathoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 92,
+    "ac_name": "Peerumade",
+    "district": "Idukki",
+    "url": "https://en.wikipedia.org/wiki/Peerumade_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Elappara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kokkayar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kumily",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peermade",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peruvanthanam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Upputhara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vandiperiyar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ayyappancoil",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chakkupallam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 93,
+    "ac_name": "Pala",
+    "district": "Kottayam",
+    "local_bodies": [
+      {
+        "name": "Pala",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Bharananganam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kozhuvanal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Meenachil",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Melukavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Moonilavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mutholy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ramapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thalanadu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thalappalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Elikkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 94,
+    "ac_name": "Kaduthuruthy",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Kaduthuruthy_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kaduthuruthy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Manjoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mulakulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Njeezhoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadaplamattom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kanakkary",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kidangoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuravilangad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Marangattupilly",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Uzhavoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Veliyannoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 95,
+    "ac_name": "Vaikom",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Vaikom_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Vaikom",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Chempu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kallara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Maravanthuruthu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "T. V. Puram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thalayazham",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thalayolaparambu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Udayanapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vechoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Velloor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 96,
+    "ac_name": "Ettumanoor",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Ettumanoor_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Ettumanoor",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Aymanam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Arpookara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Athirampuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kumarakom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Neendoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvarpu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 97,
+    "ac_name": "Kottayam",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Kottayam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kottayam",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Panachikkad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vijayapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 98,
+    "ac_name": "Puthuppally",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Puthuppally_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Akalakunnam",
+        "type": "Grama Panchayath",
+        "taluk": ""
+      },
+      {
+        "name": "Ayarkunnam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kooroppada",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Manarcaud",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Meenadam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pampady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puthuppally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vakathanam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 99,
+    "ac_name": "Changanassery",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Changanassery_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Changanassery",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Kurichy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Madappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Paippad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thrikkodithanam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vazhappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 100,
+    "ac_name": "Kanjirappally",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Kanjirappally_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chirakkadavu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kanjirappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Manimala",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kangazha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karukachal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nedumkunnam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vazhoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vellavoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pallickathode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 101,
+    "ac_name": "Poonjar",
+    "district": "Kottayam",
+    "url": "https://en.wikipedia.org/wiki/Poonjar_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Erattupetta",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Poonjar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Poonjar Thekkekara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Teekoy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thidanad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Erumely",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Koottickal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Koruthodu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mundakayam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Parathodu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 102,
+    "ac_name": "Aroor",
+    "district": "Alappuzha",
+    "local_bodies": [
+      {
+        "name": "Arookutty",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Aroor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chennam-Pallippuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ezhupunna",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodamthuruth",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuthiathode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Panavally",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Perumbalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thycattussery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thuravoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 103,
+    "ac_name": "Cherthala",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Cherthala_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Cherthala",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Cherthala South",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kadakkarappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kanjikuzhy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muhamma",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pattanakkad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thanneermukkom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vayalar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 104,
+    "ac_name": "Alappuzha",
+    "district": "Alappuzha",
+    "local_bodies": [
+      {
+        "name": "Alappuzha",
+        "type": "Municipality",
+        "wards": "partial"
+      },
+      {
+        "name": "Aryad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mannancherry",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mararikulam North",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mararikulam South",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 105,
+    "ac_name": "Ambalappuzha",
+    "district": "Alappuzha",
+    "local_bodies": [
+      {
+        "name": "Alappuzha",
+        "type": "Municipality",
+        "wards": "20-44"
+      },
+      {
+        "name": "Ambalappuzha North",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ambalappuzha South",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Punnapra North",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Punnapra South",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Purakkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 106,
+    "ac_name": "Kuttanad",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Kuttanad_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Champakulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Edathua",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kainakary",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kavalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muttar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nedumudi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Neelamperoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pulinkunnoo",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ramankary",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thakazhy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thalavady",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Veliyanad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Veeyapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 107,
+    "ac_name": "Haripad",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Haripad_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Haripad",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Arattupuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Cheppad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Cheruthana",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chingoli",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karthikappally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Karuvatta",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kumarapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Muthukulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pallippad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thrikkunnapuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 108,
+    "ac_name": "Kayamkulam",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Kayamkulam_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kayamkulam",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Devikulangara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kandalloor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Krishnapuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pathiyoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Bharanikkavu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chettikulangara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 109,
+    "ac_name": "Mavelikara",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Mavelikara_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Mavelikkara",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Chunakkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mavelikkara-Thekkekara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mavelikara-Thamarakkulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nooranad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Palamel",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thazhakkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vallikunnam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 110,
+    "ac_name": "Chengannur",
+    "district": "Alappuzha",
+    "url": "https://en.wikipedia.org/wiki/Chengannur_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Chengannur",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Ala",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Budhanoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Cheriyanad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mannar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mulakuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pandanad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puliyoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thiruvanvandoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Venmony",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chennithala-Thriperumthura",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 111,
+    "ac_name": "Thiruvalla",
+    "district": "Pathanamthitta",
+    "url": "https://en.wikipedia.org/wiki/Thiruvalla_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Thiruvalla",
+        "type": "Municipality",
+        "taluk": ""
+      },
+      {
+        "name": "Kadapra",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kaviyoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kuttoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Nedumpuram",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Niranam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Peringara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Anicadu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kallooppara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mallapally",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Puramattam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kunnamthanam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 112,
+    "ac_name": "Ranni",
+    "district": "Pathanamthitta",
+    "url": "https://en.wikipedia.org/wiki/Ranni_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Kottangal",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vechoochira",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ranni-Perunad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Naranammoozhy",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ranni-Pazhavangadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ranni-Angadi",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kottanad",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ezhumattoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ayiroor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Ranni",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vadasserikkara",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Cherukole",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 113,
+    "ac_name": "Aranmula",
+    "district": "Pathanamthitta",
+    "local_bodies": [
+      {
+        "name": "Pathanamthitta",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Aranmula",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chenneerkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Elanthoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kozhencherry",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kulanada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mallappuzhassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mezhuveli",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Naranganam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Omalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Eraviperoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Koipuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thottapuzhassery",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 114,
+    "ac_name": "Konni",
+    "district": "Pathanamthitta",
+    "url": "https://en.wikipedia.org/wiki/Konni_(State_Assembly_constituency)",
+    "local_bodies": [
+      {
+        "name": "Aruvappulam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Konni",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Malayalapuzha",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Pramadom",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Mylapra",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Vallicode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Thannithode",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Seethathodu",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Kalanjoor",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Chittar",
+        "type": "Grama panchayat",
+        "taluk": ""
+      },
+      {
+        "name": "Enadimangalam",
+        "type": "Grama panchayat",
+        "taluk": ""
+      }
+    ],
+    "raw_text": null,
+    "success": true
+  },
+  {
+    "ac_number": 115,
+    "ac_name": "Adoor",
+    "district": "Pathanamthitta",
+    "local_bodies": [
+      {
+        "name": "Adoor",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Pandalam",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Pandalam Thekkekara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kodumon",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ezhamkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Erathu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pallickal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadampanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thumpamon",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 116,
+    "ac_name": "Karunagapally",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Karunagappally",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Alappad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Clappana",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kulasekharapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Oachira",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thazhava",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thodiyoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 117,
+    "ac_name": "Chavara",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Kollam Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-5,49-56"
+      },
+      {
+        "name": "Chavara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Neendakara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Panmana",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thekkumbhagom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thevalakkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 118,
+    "ac_name": "Kunnathur",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "East Kallada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mundrothuruth",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kunnathur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mynagappally",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Poruvazhy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Sasthamcotta",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Sooranad North",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Sooranad South",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "West Kallada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pavithreswaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 119,
+    "ac_name": "Kottarakkara",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Kottarakkara",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Ezhukone",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kareepra",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kulakkada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mylom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Neduvathoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ummannoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Veliyam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 120,
+    "ac_name": "Pathanapuram",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Melila",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vettikkavala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pathanapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pattazhy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pattazhy Vadakkekara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Piravanthoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vilakkudy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thalavoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 121,
+    "ac_name": "Punalur",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Punalur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Anchal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ariyankavu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edamulakkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Eroor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karavaloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kulathupuzha",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thenmala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 122,
+    "ac_name": "Chadayamangalam",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Alayamon",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chadayamangalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chithara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Elamad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ittiva",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadakkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nilamel",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Velinalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kummil",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 123,
+    "ac_name": "Kundara",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Elampalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kottamkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kundara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nedumpana",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Perayam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Perinad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thrikkovilvattom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 124,
+    "ac_name": "Kollam",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Kollam Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "6-14,17-20,43-48"
+      },
+      {
+        "name": "Panayam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thrikkaruva",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 125,
+    "ac_name": "Eravipuram",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Kollam Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "15-16,21-42"
+      },
+      {
+        "name": "Mayyanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 126,
+    "ac_name": "Chathannoor",
+    "district": "Kollam",
+    "local_bodies": [
+      {
+        "name": "Paravur",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Chathannoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Adichanalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chirakkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Poothakkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalluvathukkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pooyappally",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 127,
+    "ac_name": "Varkala",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Varkala",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Pallikkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chemmaruthy",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Edava",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Elakamon",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Madavoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Navaikulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pallickal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vettoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 128,
+    "ac_name": "Attingal",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Attingal",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Karavaram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kilimanoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nagaroor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pazhayakunnummel",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pulimath",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vakkom",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Cherunniyoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Manamboor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ottoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 129,
+    "ac_name": "Chirayinkeezhu",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Anjuthengu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Azhoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chirayinkeezhu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadakkavoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mudakkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kadinamkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Mangalapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kizhuvilam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 130,
+    "ac_name": "Nedumangad",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Nedumangad",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Manikkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karakulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Andoorkonam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pothencode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vembayam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 131,
+    "ac_name": "Vamanapuram",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Nellanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pullampara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vamanapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Anad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kallara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Nanniyode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Panavoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pangode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Peringamala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 132,
+    "ac_name": "Kazhakootam",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Thiruvananthapuram Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-13,30-33,91-101"
+      }
+    ]
+  },
+  {
+    "ac_number": 133,
+    "ac_name": "Vattiyoorkavu",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Thiruvananthapuram Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "14-29,34-38,41-42,44,87"
+      }
+    ]
+  },
+  {
+    "ac_number": 134,
+    "ac_name": "Thiruvananthapuram",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Thiruvananthapuram Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "39-40,48-51,70-71,76-86,88-90"
+      }
+    ]
+  },
+  {
+    "ac_number": 135,
+    "ac_name": "Nemom",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Thiruvananthapuram Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "43,45-47,52-63,68-69,72-75"
+      }
+    ]
+  },
+  {
+    "ac_number": 136,
+    "ac_name": "Aruvikkara",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Aruvikkara",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Aryanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Tholicode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vithura",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kuttichal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Poovachal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vellanad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Uzhamalackal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 137,
+    "ac_name": "Parassala",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Amboori",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Aryancode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kallikkad",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kollayil",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kunnathukal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Ottasekharamangalam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Parassala",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Perumkadavila",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vellarada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 138,
+    "ac_name": "Kattakkada",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Kattakkada",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Malayinkeezhu",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Maranalloor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Pallichal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vilappil",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Vilavoorkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 139,
+    "ac_name": "Kovalam",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Thiruvananthapuram Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "64-67"
+      },
+      {
+        "name": "Balaramapuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kalliyoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kanjiramkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karumkulam",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kottukal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Poovar",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  },
+  {
+    "ac_number": 140,
+    "ac_name": "Neyyattinkara",
+    "district": "Thiruvananthapuram",
+    "local_bodies": [
+      {
+        "name": "Neyyattinkara",
+        "type": "Municipality",
+        "wards": "all"
+      },
+      {
+        "name": "Athiyannur",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Chenkal",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Karode",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Kulathoor",
+        "type": "Grama panchayat",
+        "wards": "all"
+      },
+      {
+        "name": "Thirupuram",
+        "type": "Grama panchayat",
+        "wards": "all"
+      }
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+<div class="h-screen w-screen bg-gray-50 flex font-sans overflow-hidden">
+
+    <!-- Sidebar (Left Column) -->
+    <app-district-sidebar [isCollapsed]="isSidebarCollapsed" (toggle)="toggleSidebar()"
+        class="shrink-0 h-full transition-all duration-300 ease-in-out relative z-50 border-r border-gray-200"
+        [class.w-64]="!isSidebarCollapsed" [class.w-16]="isSidebarCollapsed">
+    </app-district-sidebar>
+
+    <!-- Main Content Area (Right Column) -->
+    <div class="flex flex-col flex-1 h-full w-full overflow-hidden">
+
+        <!-- Top Fixed Header -->
+        <header class="shrink-0 z-40 shadow-sm bg-white border-b border-gray-200">
+            <div class="px-4 h-12 flex items-center justify-between bg-white">
+                <span class="text-xs font-bold text-gray-400 tracking-widest uppercase">Kerala Election 2025</span>
+
+                <!-- Global Filters -->
+                <div class="flex items-center gap-8">
+                    <!-- Area Filter: All / Rural / Urban -->
+                    <div class="flex items-center gap-1 bg-gray-100 rounded-full p-1">
+                        <button (click)="setAreaFilter('all')"
+                            class="px-4 py-1.5 text-xs font-bold rounded-full transition-all"
+                            [class.bg-white]="areaFilter === 'all'" [class.text-gray-800]="areaFilter === 'all'"
+                            [class.shadow-sm]="areaFilter === 'all'"
+                            [class.text-gray-500]="areaFilter !== 'all'">All</button>
+                        <button (click)="setAreaFilter('rural')"
+                            class="px-4 py-1.5 text-xs font-bold rounded-full transition-all"
+                            [class.bg-white]="areaFilter === 'rural'" [class.text-green-700]="areaFilter === 'rural'"
+                            [class.shadow-sm]="areaFilter === 'rural'"
+                            [class.text-gray-500]="areaFilter !== 'rural'">Rural</button>
+                        <button (click)="setAreaFilter('urban')"
+                            class="px-4 py-1.5 text-xs font-bold rounded-full transition-all"
+                            [class.bg-white]="areaFilter === 'urban'" [class.text-blue-700]="areaFilter === 'urban'"
+                            [class.shadow-sm]="areaFilter === 'urban'"
+                            [class.text-gray-500]="areaFilter !== 'urban'">Urban</button>
+                    </div>
+                    <!-- Alliance Filter (Global) -->
+                    <div class="flex items-center gap-1 bg-gray-100 rounded-lg p-1"
+                        *ngIf="selectedAlliance$ | async as alliance">
+                        <button (click)="setAlliance('LDF')"
+                            class="px-3 py-1 text-xs font-bold rounded-md transition-all"
+                            [class.bg-white]="alliance === 'LDF'" [class.text-red-700]="alliance === 'LDF'"
+                            [class.shadow-sm]="alliance === 'LDF'"
+                            [class.text-gray-500]="alliance !== 'LDF'">LDF</button>
+                        <button (click)="setAlliance('UDF')"
+                            class="px-3 py-1 text-xs font-bold rounded-md transition-all"
+                            [class.bg-white]="alliance === 'UDF'" [class.text-blue-700]="alliance === 'UDF'"
+                            [class.shadow-sm]="alliance === 'UDF'"
+                            [class.text-gray-500]="alliance !== 'UDF'">UDF</button>
+                        <button (click)="setAlliance('NDA')"
+                            class="px-3 py-1 text-xs font-bold rounded-md transition-all"
+                            [class.bg-white]="alliance === 'NDA'" [class.text-orange-700]="alliance === 'NDA'"
+                            [class.shadow-sm]="alliance === 'NDA'"
+                            [class.text-gray-500]="alliance !== 'NDA'">NDA</button>
+                    </div>
+
+                    <!-- IND Attributed Toggle -->
+                    <div class="flex items-center gap-3">
+                        <span class="text-xs font-bold text-gray-500">IND→Alliance</span>
+                        <button (click)="toggleIndAttributed()"
+                            class="w-12 h-6 rounded-full relative transition-colors duration-300"
+                            [class.bg-orange-500]="indAttributed" [class.bg-gray-300]="!indAttributed">
+                            <span
+                                class="absolute top-0.5 w-5 h-5 bg-white rounded-full shadow-sm transition-all duration-300"
+                                [class.left-0.5]="!indAttributed" [class.left-6]="indAttributed"></span>
+                        </button>
+                    </div>
+
+                    <!-- Live Indicator -->
+                    <div class="flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+                        <span class="text-xs font-bold text-gray-500">LIVE</span>
+                    </div>
+                </div>
+            </div>
+            <app-persistent-kpi-bar class="block relative z-10"></app-persistent-kpi-bar>
+        </header>
+
+        <!-- Main Scrollable Body -->
+        <main class="flex-1 overflow-y-auto overflow-x-hidden p-4 relative bg-gray-50/50">
+            <div [@routeAnimations]="prepareRoute(outlet)">
+                <router-outlet #outlet="outlet"></router-outlet>
+            </div>
+        </main>
+
+    </div>
+</div>

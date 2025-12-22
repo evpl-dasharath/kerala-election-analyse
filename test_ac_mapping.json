@@ -1,0 +1,262 @@
+{
+  "scraped_at": "2025-12-18 14:41:25",
+  "total_constituencies": 5,
+  "successful": 5,
+  "constituencies": [
+    {
+      "ac_number": 1,
+      "ac_name": "Manjeshwaram",
+      "district": "Kasaragod",
+      "url": "https://en.wikipedia.org/wiki/Manjeshwaram_(State_Assembly_constituency)",
+      "local_bodies": [
+        {
+          "name": "Enmakaje",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kumbla",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Mangalpady",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Manjeshwar",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Meenja",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Paivalike",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Puthige",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Vorkady",
+          "type": "Grama panchayat",
+          "taluk": ""
+        }
+      ],
+      "raw_text": null,
+      "success": true
+    },
+    {
+      "ac_number": 2,
+      "ac_name": "Kasaragod",
+      "district": "Kasaragod",
+      "url": "https://en.wikipedia.org/wiki/Kasaragod_(State_Assembly_constituency)",
+      "local_bodies": [
+        {
+          "name": "Kasaragod",
+          "type": "Municipality",
+          "taluk": ""
+        },
+        {
+          "name": "Badiyadka",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Bellur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Chengala",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Karadka",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kumbadaje",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Madhur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Mogral Puthur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        }
+      ],
+      "raw_text": null,
+      "success": true
+    },
+    {
+      "ac_number": 3,
+      "ac_name": "Udma",
+      "district": "Kasaragod",
+      "url": "https://en.wikipedia.org/wiki/Udma_(State_Assembly_constituency)",
+      "local_bodies": [
+        {
+          "name": "Bedadka",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Chemnad",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Delampady",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kuttikole",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Muliyar",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Pallikkara",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Pullur-Periya",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Udma",
+          "type": "Grama panchayat",
+          "taluk": ""
+        }
+      ],
+      "raw_text": null,
+      "success": true
+    },
+    {
+      "ac_number": 4,
+      "ac_name": "Kanhangad",
+      "district": "Kasaragod",
+      "url": "https://en.wikipedia.org/wiki/Kanhangad_(State_Assembly_constituency)",
+      "local_bodies": [
+        {
+          "name": "Kanhangad",
+          "type": "Municipality",
+          "taluk": ""
+        },
+        {
+          "name": "Ajanur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Madikai",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Balal",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kallar",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kinanoor-Karindalam",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kodom-Bellur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Panathady",
+          "type": "Grama panchayat",
+          "taluk": ""
+        }
+      ],
+      "raw_text": null,
+      "success": true
+    },
+    {
+      "ac_number": 5,
+      "ac_name": "Thrikaripur",
+      "district": "Kasaragod",
+      "url": "https://en.wikipedia.org/wiki/Thrikaripur_(State_Assembly_constituency)",
+      "local_bodies": [
+        {
+          "name": "Nileshwaram",
+          "type": "Municipality",
+          "taluk": ""
+        },
+        {
+          "name": "Cheruvathur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Padne",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Pilicode",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Thrikaripur",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Valiyaparamba",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "Kayyur-Cheemeni",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "East Eleri",
+          "type": "Grama panchayat",
+          "taluk": ""
+        },
+        {
+          "name": "West Eleri",
+          "type": "Grama panchayat",
+          "taluk": ""
+        }
+      ],
+      "raw_text": null,
+      "success": true
+    }
+  ]
+}

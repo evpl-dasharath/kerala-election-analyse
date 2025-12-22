@@ -1,0 +1,1052 @@
+﻿ac_number,ac_name,district,wikipedia_name,wikipedia_type,wards,lb_code,db_name,db_type,match_score,matched
+1,Manjeshwar,Kasaragod,Enmakaje,Grama panchayat,all,G14014,Enmakaje,P,1.0,True
+1,Manjeshwar,Kasaragod,Kumbla,Grama panchayat,all,G14015,Kumbla,P,1.0,True
+1,Manjeshwar,Kasaragod,Mangalpady,Grama panchayat,all,G14011,Mangalpady,P,1.0,True
+1,Manjeshwar,Kasaragod,Manjeshwar,Grama panchayat,all,G14008,Manjeshwar,P,1.0,True
+1,Manjeshwar,Kasaragod,Meenja,Grama panchayat,all,G14010,Meenja,P,1.0,True
+1,Manjeshwar,Kasaragod,Paivalike,Grama panchayat,all,G14012,Paivalike,P,1.0,True
+1,Manjeshwar,Kasaragod,Puthige,Grama panchayat,all,G14013,Puthige,P,1.0,True
+1,Manjeshwar,Kasaragod,Vorkady,Grama panchayat,all,G14009,Vorkady,P,1.0,True
+2,Kasaragod,Kasaragod,Kasaragod,Municipality,all,M14059,Kasaragod  ,C,1.0,True
+2,Kasaragod,Kasaragod,Mogral-Puthur,Grama panchayat,all,G14017,Mogralputhur,P,1.0,True
+2,Kasaragod,Kasaragod,Madhur,Grama panchayat,all,G14018,Madhur,P,1.0,True
+2,Kasaragod,Kasaragod,Chengala,Grama panchayat,all,G14020,Chengala,P,1.0,True
+2,Kasaragod,Kasaragod,Karadka,Grama panchayat,all,G14003,Karadka,P,1.0,True
+2,Kasaragod,Kasaragod,Badiyadka,Grama panchayat,all,G14016,Badiadka,P,1.0,True
+2,Kasaragod,Kasaragod,Kumbadaje,Grama panchayat,all,G14001,Kumbadaje,P,1.0,True
+2,Kasaragod,Kasaragod,Bellur,Grama panchayat,all,G14002,Bellur,P,1.0,True
+3,Udma,Kasaragod,Bedadka,Grama panchayat,all,G14006,Bedadka,P,1.0,True
+3,Udma,Kasaragod,Chemnad,Grama panchayat,all,G14019,Chemnad,P,1.0,True
+3,Udma,Kasaragod,Delampady,Grama panchayat,all,G14005,Delampady,P,1.0,True
+3,Udma,Kasaragod,Kuttikole,Grama panchayat,all,G14007,Kuttikkol,P,1.0,True
+3,Udma,Kasaragod,Muliyar,Grama panchayat,all,G14004,Muliyar,P,1.0,True
+3,Udma,Kasaragod,Pallikkara,Grama panchayat,all,G14022,Pallikkara,P,1.0,True
+3,Udma,Kasaragod,Pullur-Periya,Grama panchayat,all,G14024,Pullur-Periya,P,1.0,True
+3,Udma,Kasaragod,Udma,Grama panchayat,all,G14021,Udma,P,1.0,True
+4,Kanhangad,Kasaragod,Kanhangad,Municipality,all,M14058,Kanhangad   ,C,1.0,True
+4,Kanhangad,Kasaragod,Ajanur,Grama panchayat,all,G14023,Ajanur,P,1.0,True
+4,Kanhangad,Kasaragod,Madikai,Grama panchayat,all,G14025,Madikai,P,1.0,True
+4,Kanhangad,Kasaragod,Balal,Grama panchayat,all,G14029,Balal,P,1.0,True
+4,Kanhangad,Kasaragod,Kallar,Grama panchayat,all,G14027,Kallar,P,1.0,True
+4,Kanhangad,Kasaragod,Kinanoor-Karindalam,Grama panchayat,all,G14030,Kinanoor - Karindalam,P,1.0,True
+4,Kanhangad,Kasaragod,Kodom-Bellur,Grama panchayat,all,G14026,Kodom -Belur,P,1.0,True
+4,Kanhangad,Kasaragod,Panathady,Grama panchayat,all,G14028,Panathady,P,1.0,True
+5,Thrikaripur,Kasaragod,Nileshwaram,Municipality,all,M14060,Nileshwar,C,1.0,True
+5,Thrikaripur,Kasaragod,Cheruvathur,Grama panchayat,all,G14034,Cheruvathur,P,1.0,True
+5,Thrikaripur,Kasaragod,Padne,Grama panchayat,all,G14036,Padne,P,1.0,True
+5,Thrikaripur,Kasaragod,Pilicode,Grama panchayat,all,G14037,Pilicode,P,1.0,True
+5,Thrikaripur,Kasaragod,Thrikaripur,Grama panchayat,all,G14038,Trikaripur,P,1.0,True
+5,Thrikaripur,Kasaragod,Valiyaparamba,Grama panchayat,all,G14035,Valiyaparamba,P,1.0,True
+5,Thrikaripur,Kasaragod,Kayyur-Cheemeni,Grama panchayat,all,G14033,Kayyur -  Cheemeni,P,1.0,True
+5,Thrikaripur,Kasaragod,East Eleri,Grama panchayat,all,G14032,East Eleri,P,1.0,True
+5,Thrikaripur,Kasaragod,West Eleri,Grama panchayat,all,G14031,West Eleri,P,1.0,True
+6,Payyannur,Kannur,Payyannur,Municipality,all,M13056,Payyannur  ,C,1.0,True
+6,Payyannur,Kannur,Cheruthazham,Grama panchayat,all,G13001,Cheruthazham,P,1.0,True
+6,Payyannur,Kannur,Ramanthali,Grama panchayat,all,G13015,Ramanthali,P,1.0,True
+6,Payyannur,Kannur,Cherupuzha,Grama panchayat,all,G13009,Cherupuzha,P,1.0,True
+6,Payyannur,Kannur,Eramam-Kuttoor,Grama panchayat,all,G13011,Eramam- Kuttoor,P,1.0,True
+6,Payyannur,Kannur,Kankol-Alappadamba,Grama panchayat,all,G13012,Kankole- Alapadamba,P,1.0,True
+6,Payyannur,Kannur,Karivelloor-Peralam,Grama panchayat,all,G13013,Karivellur- Peralam,P,1.0,True
+6,Payyannur,Kannur,Peringome-Vayakkara,Grama panchayat,all,G13010,Peringome Vayakkara,P,1.0,True
+7,Kalliasseri,Kannur,Kalliasseri,Grama panchayat,all,G13007,Kalliassery,P,1.0,True
+7,Kalliasseri,Kannur,Ezhome,Grama panchayat,all,G13003,Ezhome,P,1.0,True
+7,Kalliasseri,Kannur,Kadannappally-Panapuzha,Grama panchayat,all,G13024,Kadannappalli- Panappuzha,P,1.0,True
+7,Kalliasseri,Kannur,Kannapuram,Grama panchayat,all,G13006,Kannapuram,P,1.0,True
+7,Kalliasseri,Kannur,Kunhimangalam,Grama panchayat,all,G13014,Kunhimangalam,P,1.0,True
+7,Kalliasseri,Kannur,Mattool,Grama panchayat,all,G13005,Mattool,P,1.0,True
+7,Kalliasseri,Kannur,Madayi,Grama panchayat,all,G13002,Madayi,P,1.0,True
+7,Kalliasseri,Kannur,Pattuvam,Grama panchayat,all,G13023,Pattuvam,P,1.0,True
+8,Thaliparamba,Kannur,Thaliparamba,Municipality,all,M13053,Taliparamba ,C,1.0,True
+8,Thaliparamba,Kannur,Anthoor,Municipality,all,M13086,Anthoor,C,1.0,True
+8,Thaliparamba,Kannur,Pariyaram,Grama panchayat,all,G13022,Pariyaram,P,1.0,True
+8,Thaliparamba,Kannur,Chapparappadavu,Grama panchayat,all,G13019,Chapparapadavu,P,1.0,True
+8,Thaliparamba,Kannur,Chengalai,Grama panchayat,all,G13020,Chengalayi,P,1.0,True
+8,Thaliparamba,Kannur,Kolacheri,Grama panchayat,all,G13040,Kolachery,P,1.0,True
+8,Thaliparamba,Kannur,Kurumathoor,Grama panchayat,all,G13021,Kurumathoor,P,1.0,True
+8,Thaliparamba,Kannur,Kuttiattur,Grama panchayat,all,G13033,Kuttiattoor,P,1.0,True
+8,Thaliparamba,Kannur,Mayyil,Grama panchayat,all,G13029,Mayyil,P,1.0,True
+8,Thaliparamba,Kannur,Naduvil,Grama panchayat,all,G13018,Naduvil,P,1.0,True
+8,Thaliparamba,Kannur,Payyavoor,Grama panchayat,all,G13028,Payyavoor,P,1.0,True
+8,Thaliparamba,Kannur,Udayagiri,Grama panchayat,all,G13016,Udayagiri,P,1.0,True
+8,Thaliparamba,Kannur,Malappattam,Grama panchayat,all,G13027,Malappattam,P,1.0,True
+9,Irikkur,Kannur,Sreekandapuram,Municipality,all,M13085,Sreekandapuram,C,1.0,True
+9,Irikkur,Kannur,Alakode,Grama panchayat,all,G13017,Alakode,P,1.0,True
+9,Irikkur,Kannur,Alakkode,Grama panchayat,all,G13017,Alakode,P,1.0,True
+9,Irikkur,Kannur,Eruvessi,Grama panchayat,all,G13026,Eruvessy,P,1.0,True
+9,Irikkur,Kannur,Irikkoor,Grama panchayat,all,G13025,Irikkur,P,1.0,True
+9,Irikkur,Kannur,Ulikkal,Grama panchayat,all,G13032,Ulikkal,P,1.0,True
+10,Azhikode,Kannur,Kannur Municipal Corporation,Municipal Corporation,"1-13,54-55",C13006,Kannur,C,1.0,True
+10,Azhikode,Kannur,Azhikode,Grama panchayat,all,G13038,Azheekode,P,1.0,True
+10,Azhikode,Kannur,Chirakkal,Grama panchayat,all,G13034,Chirakkal,P,1.0,True
+10,Azhikode,Kannur,Narath,Grama panchayat,all,G13008,Narath,P,1.0,True
+10,Azhikode,Kannur,Pappinisseri,Grama panchayat,all,G13039,Pappinissery,P,1.0,True
+10,Azhikode,Kannur,Valappattanam,Grama panchayat,all,G13037,Valapattanam,P,1.0,True
+11,Kannur,Kannur,Kannur Municipal Corporation,Municipal Corporation,14-56,C13006,Kannur,C,1.0,True
+11,Kannur,Kannur,Munderi,Grama panchayat,all,G13041,Munderi,P,1.0,True
+12,Dharmadom,Kannur,Anjarakkandy,Grama Panchayat,all,G13054,Ancharakandy,P,1.0,True
+12,Dharmadom,Kannur,Chembilode,Grama panchayat,all,G13045,Chembilode,P,1.0,True
+12,Dharmadom,Kannur,Kadambur,Grama panchayat,all,G13046,Kadambur,P,1.0,True
+12,Dharmadom,Kannur,Muzhappilangad,Grama panchayat,all,G13048,Muzhappilangad,P,1.0,True
+12,Dharmadom,Kannur,Peralasseri,Grama panchayat,all,G13047,Peralassery,P,1.0,True
+12,Dharmadom,Kannur,Dharmadom,Grama panchayat,all,G13050,Dharmadam,P,1.0,True
+12,Dharmadom,Kannur,Pinarayi,Grama panchayat,all,G13052,Pinarayi,P,1.0,True
+12,Dharmadom,Kannur,Vengad,Grama panchayat,all,G13049,Vengad,P,1.0,True
+13,Thalassery,Kannur,Thalassery,Municipality,all,M13055,Thalassery   ,C,1.0,True
+13,Thalassery,Kannur,Chokli,Grama panchayat,all,G13061,chockli,P,1.0,True
+13,Thalassery,Kannur,Eranholi,Grama panchayat,all,G13051,Eranholi,P,1.0,True
+13,Thalassery,Kannur,Kadirur,Grama panchayat,all,G13067,Kadirur,P,1.0,True
+13,Thalassery,Kannur,New Mahe,Grama panchayat,all,G13053,New Mahe,P,1.0,True
+13,Thalassery,Kannur,Panniyannur,Grama panchayat,all,G13065,Panniyannur,P,1.0,True
+14,Mattanur,Kannur,Malur,Grama panchayat,all,G13080,Malur,P,1.0,True
+14,Mattanur,Kannur,Keezhallur,Grama panchayat,all,G13070,Keezhallur,P,1.0,True
+14,Mattanur,Kannur,Kolayad,Grama panchayat,all,G13079,Kolayad,P,1.0,True
+14,Mattanur,Kannur,Koodali,Grama panchayat,all,G13072,Koodali,P,1.0,True
+14,Mattanur,Kannur,Chittariparamba,Grama panchayat,all,G13056,Chittariparamba,P,1.0,True
+14,Mattanur,Kannur,Padiyoor Kalliad,Grama panchayat,all,G13031,Padiyoor Kalliad,P,1.0,True
+14,Mattanur,Kannur,Thillankeri,Grama panchayat,all,G13071,Thillankeri,P,1.0,True
+14,Mattanur,Kannur,Mangattidom,Grama panchayat,all,G13059,Mangattidam,P,1.0,True
+15,Kuthuparamba,Kannur,Koothuparamba,Municipality,all,M13054,Koothuparamba  ,C,1.0,True
+15,Kuthuparamba,Kannur,Panoor,Municipality,all,M13084,Panoor,C,1.0,True
+15,Kuthuparamba,Kannur,Kunnothuparamba,Grama panchayat,all,G13058,Kunnothuparamba,P,1.0,True
+15,Kuthuparamba,Kannur,Mokeri,Grama panchayat,all,G13066,Mokeri,P,1.0,True
+15,Kuthuparamba,Kannur,Pattiam,Grama panchayat,all,G13057,Pattiam,P,1.0,True
+15,Kuthuparamba,Kannur,Thripangottoor,Grama panchayat,all,G13055,Thripangottoor,P,1.0,True
+15,Kuthuparamba,Kannur,Kottayam,Grama panchayat,all,G13060,Kottayam,P,1.0,True
+16,Peravoor,Kannur,Iritty,Municipality,all,M13083,Iritty,C,1.0,True
+16,Peravoor,Kannur,Aralam,Grama panchayat,all,G13068,Aralam,P,1.0,True
+16,Peravoor,Kannur,Ayyankunnu,Grama panchayat,all,G13069,Ayyankunnu,P,1.0,True
+16,Peravoor,Kannur,Kanichar,Grama panchayat,all,G13075,Kanichar,P,1.0,True
+16,Peravoor,Kannur,Kelakam,Grama panchayat,all,G13076,Kelakam,P,1.0,True
+16,Peravoor,Kannur,Kottiyoor,Grama panchayat,all,G13077,Kottiyoor,P,1.0,True
+16,Peravoor,Kannur,Muzhakkunnu,Grama panchayat,all,G13078,Muzhakkunnu,P,1.0,True
+16,Peravoor,Kannur,Payam,Grama panchayat,all,G13073,Payam,P,1.0,True
+16,Peravoor,Kannur,Peravoor,Grama panchayat,all,G13081,Peravoor,P,1.0,True
+17,Mananthavady,Wayanad,Mananthavady,Municipality,all,M12081,Mananthavadi,C,1.0,True
+17,Mananthavady,Wayanad,Edavaka,Grama panchayat,all,G12005,Edavaka,P,1.0,True
+17,Mananthavady,Wayanad,Panamaram,Grama panchayat,all,G12021,Panamaram,P,1.0,True
+17,Mananthavady,Wayanad,Thavinhal,Grama panchayat,all,G12006,Thavinhal,P,1.0,True
+17,Mananthavady,Wayanad,Thirunelly,Grama panchayat,all,G12003,Thirunelly,P,1.0,True
+17,Mananthavady,Wayanad,Thondernad,Grama panchayat,all,G12004,Thondernadu,P,1.0,True
+17,Mananthavady,Wayanad,Vellamunda,Grama panchayat,all,G12002,Vellamunda,P,1.0,True
+18,Sulthan Bathery,Wayanad,Sulthan Bathery,Municipality,all,M12082,Sulthanbethery,C,1.0,True
+18,Sulthan Bathery,Wayanad,Ambalavayal,Grama panchayat,all,G12010,Ambalavayal,P,1.0,True
+18,Sulthan Bathery,Wayanad,Meenangadi,Grama panchayat,all,G12011,Meenangadi,P,1.0,True
+18,Sulthan Bathery,Wayanad,Mullenkolly,Grama panchayat,all,G12025,Mullankolly,P,1.0,True
+18,Sulthan Bathery,Wayanad,Nenmeni,Grama panchayat,all,G12009,Nenmeni,P,1.0,True
+18,Sulthan Bathery,Wayanad,Noolpuzha,Grama panchayat,all,G12008,Noolpuzha,P,1.0,True
+18,Sulthan Bathery,Wayanad,Poothadi,Grama panchayat,all,G12023,Poothady,P,1.0,True
+18,Sulthan Bathery,Wayanad,Pulpally,Grama panchayat,all,G12024,Pulpally,P,1.0,True
+19,Kalpetta,Wayanad,Kalpetta,Municipality,all,M12051,Kalpetta  ,C,1.0,True
+19,Kalpetta,Wayanad,Kaniyambetta,Grama panchayat,all,G12022,Kaniyambetta,P,1.0,True
+19,Kalpetta,Wayanad,Kottathara,Grama panchayat,all,G12018,Kottathara,P,1.0,True
+19,Kalpetta,Wayanad,Meppadi,Grama panchayat,all,G12016,Meppadi,P,1.0,True
+19,Kalpetta,Wayanad,Muppanad,Grama panchayat,all,G12017,Muppainadu,P,1.0,True
+19,Kalpetta,Wayanad,Muttil,Grama panchayat,all,G12019,Muttil,P,1.0,True
+19,Kalpetta,Wayanad,Padinharethara,Grama panchayat,all,G12020,Padinjarathara,P,1.0,True
+19,Kalpetta,Wayanad,Pozhuthana,Grama panchayat,all,G12014,Pozhuthana,P,1.0,True
+19,Kalpetta,Wayanad,Thariode,Grama panchayat,all,G12015,Thariode,P,1.0,True
+19,Kalpetta,Wayanad,Vengappally,Grama panchayat,all,G12012,Vengappally,P,1.0,True
+19,Kalpetta,Wayanad,Vythiri,Grama panchayat,all,G12013,Vythiri,P,1.0,True
+20,Vadakara,Kozhikode,Vatakara,Municipality,all,M11050,Vadakara   ,C,1.0,True
+20,Vadakara,Kozhikode,Azhiyur,Grama panchayat,all,G11001,Azhiyur,P,1.0,True
+20,Vadakara,Kozhikode,Chorode,Grama panchayat,all,G11002,Chorode,P,1.0,True
+20,Vadakara,Kozhikode,Eramala,Grama Panchayat,all,G11003,Eramala,P,1.0,True
+20,Vadakara,Kozhikode,Onchiam,Grama panchayat,all,G11004,Onchiyam,P,1.0,True
+21,Kuttiady,Kozhikode,Ayancheri,Grama panchayat,all,G11019,Ayancheri,P,1.0,True
+21,Kuttiady,Kozhikode,Kunnummal,Grama panchayat,all,G11012,Kunnummal,P,1.0,True
+21,Kuttiady,Kozhikode,Kuttiady,Grama panchayat,all,G11016,Kuttiady,P,1.0,True
+21,Kuttiady,Kozhikode,Purameri,Grama Panchayat,all,G11006,Purameri,P,1.0,True
+21,Kuttiady,Kozhikode,Maniyur,Grama panchayat,all,G11021,Maniyur,P,1.0,True
+21,Kuttiady,Kozhikode,Thiruvallur,Grama panchayat,all,G11022,Thiruvallur,P,1.0,True
+21,Kuttiady,Kozhikode,Velom,Grama panchayat,all,G11013,Velom,P,1.0,True
+21,Kuttiady,Kozhikode,Villiappally,Grama panchayat,all,G11020,Villiappally,P,1.0,True
+22,Nadapuram,Kozhikode,Chekkiad,Grama panchayat,all,G11005,Chekkiad,P,1.0,True
+22,Nadapuram,Kozhikode,Edacheri,Grama panchayat,all,G11010,Edacheri,P,1.0,True
+22,Nadapuram,Kozhikode,Kavilumpara,Grama panchayat,all,G11015,Kavilumpara,P,1.0,True
+22,Nadapuram,Kozhikode,Kayakkodi,Grama Panchayat,all,G11014,Kayakkodi,P,1.0,True
+22,Nadapuram,Kozhikode,Maruthonkara,Grama panchayat,all,G11017,Maruthonkara,P,1.0,True
+22,Nadapuram,Kozhikode,Nadapuram,Grama panchayat,all,G11011,Nadapuram,P,1.0,True
+22,Nadapuram,Kozhikode,Narippatta,Grama panchayat,all,G11018,Naripatta,P,1.0,True
+22,Nadapuram,Kozhikode,Thuneri,Grama panchayat,all,G11007,Thuneri,P,1.0,True
+22,Nadapuram,Kozhikode,Valayam,Grama panchayat,all,G11008,Valayam,P,1.0,True
+22,Nadapuram,Kozhikode,Vanimal,Grama panchayat,all,G11009,Vanimel,P,1.0,True
+23,Koyilandy,Kozhikode,Koyilandy,Municipality,all,M11049,Koilandy   ,C,1.0,True
+23,Koyilandy,Kozhikode,Payyoli,Municipality,all,M11076,Payyoli,C,1.0,True
+23,Koyilandy,Kozhikode,Chemancheri,Grama panchayat,all,G11042,Chemanchery,P,1.0,True
+23,Koyilandy,Kozhikode,Chengottukavu,Grama Panchayat,all,G11045,Chengottukave,P,1.0,True
+23,Koyilandy,Kozhikode,Moodadi,Grama panchayat,all,G11044,Moodadi,P,1.0,True
+23,Koyilandy,Kozhikode,Thikkodi,Grama panchayat,all,G11025,Thikkodi,P,1.0,True
+24,Perambra,Kozhikode,Arikkulam,Grama panchayat,all,G11043,Arikkulam,P,1.0,True
+24,Perambra,Kozhikode,Chakkittapara,Grama panchayat,all,G11034,Chakkittappara,P,1.0,True
+24,Perambra,Kozhikode,Changaroth,Grama panchayat,all,G11030,Changaroth,P,1.0,True
+24,Perambra,Kozhikode,Cheruvannur,Grama Panchayat,all,G11028,Cheruvannur,P,1.0,True
+24,Perambra,Kozhikode,Keezhariyur,Grama panchayat,all,G11024,Keezhariyur,P,1.0,True
+24,Perambra,Kozhikode,Koothali,Grama panchayat,all,G11032,Koothali,P,1.0,True
+24,Perambra,Kozhikode,Meppayur,Grama panchayat,all,G11027,Meppayur,P,1.0,True
+24,Perambra,Kozhikode,Nochad,Grama panchayat,all,G11029,Nochad,P,1.0,True
+24,Perambra,Kozhikode,Perambra,Grama panchayat,all,G11033,Perambra,P,1.0,True
+24,Perambra,Kozhikode,Thurayur,Grama panchayat,all,G11023,Thurayur,P,1.0,True
+25,Balussery,Kozhikode,Atholi,Grama panchayat,all,G11046,Atholi,P,1.0,True
+25,Balussery,Kozhikode,Balussery,Grama panchayat,all,G11035,Balussery,P,1.0,True
+25,Balussery,Kozhikode,Kayanna,Grama panchayat,all,G11031,Kayanna,P,1.0,True
+25,Balussery,Kozhikode,Koorachundu,Grama panchayat,all,G11041,Koorachundu,P,1.0,True
+25,Balussery,Kozhikode,Kottur,Grama panchayat,all,G11037,Kottur,P,1.0,True
+25,Balussery,Kozhikode,Naduvannur,Grama panchayat,all,G11036,Naduvannur,P,1.0,True
+25,Balussery,Kozhikode,Ulliyeri,Grama panchayat,all,G11038,Ulliyeri,P,1.0,True
+25,Balussery,Kozhikode,Panangad,Grama panchayat,all,G11040,Panangad,P,1.0,True
+25,Balussery,Kozhikode,Unnikulam,Grama panchayat,all,G11039,Unnikulam,P,1.0,True
+26,Elathur,Kozhikode,Kozhikode Municipal Corporation,Municipal Corporation,"1-5,76",C11005,Kozhikkode,C,1.0,True
+26,Elathur,Kozhikode,Chelannur,Grama panchayat,all,G11048,Chelannur,P,1.0,True
+26,Elathur,Kozhikode,Kakkodi,Grama panchayat,all,G11047,Kakkodi,P,1.0,True
+26,Elathur,Kozhikode,Kakkur,Grama panchayat,all,G11049,Kakkur,P,1.0,True
+26,Elathur,Kozhikode,Kuruvattur,Grama panchayat,all,G11064,Kuruvattur,P,1.0,True
+26,Elathur,Kozhikode,Nanmanda,Grama panchayat,all,G11050,Nanmanda,P,1.0,True
+26,Elathur,Kozhikode,Thalakkulathur,Grama panchayat,all,G11052,Thalakkulathur,P,1.0,True
+27,Kozhikode North,Kozhikode,Kozhikode Municipal Corporation,Municipal Corporation,"6-21,24-26,62-75",C11005,Kozhikkode,C,1.0,True
+28,Kozhikode South,Kozhikode,Kozhikode Municipal Corporation,Municipal Corporation,"22-23,27-40,55-61",C11005,Kozhikkode,C,1.0,True
+29,Beypore,Kozhikode,Kozhikode Municipal Corporation,Municipal Corporation,41-54,C11005,Kozhikkode,C,1.0,True
+29,Beypore,Kozhikode,Feroke,Municipality,all,M11080,Faroke,C,0.983,True
+29,Beypore,Kozhikode,Ramanattukara,Municipality,all,M11077,Ramanattukara,C,1.0,True
+29,Beypore,Kozhikode,Kadalundi,Grama panchayat,all,G11072,KADALUNDI,P,1.0,True
+30,Kunnamangalam,Kozhikode,Chathamangalam,Grama panchayat,all,G11068,Chathamangalam,P,1.0,True
+30,Kunnamangalam,Kozhikode,Kunnamangalam,Grama panchayat,all,G11067,Kunnamangalam,P,1.0,True
+30,Kunnamangalam,Kozhikode,Mavoor,Grama panchayat,all,G11065,Mavoor,P,1.0,True
+30,Kunnamangalam,Kozhikode,Olavanna,Grama panchayat,all,G11075,Olavanna,P,1.0,True
+30,Kunnamangalam,Kozhikode,Perumanna,Grama panchayat,all,G11071,Perumanna,P,1.0,True
+30,Kunnamangalam,Kozhikode,Peruvayal,Grama panchayat,all,G11070,Peruvayal,P,1.0,True
+31,Koduvally,Kozhikode,Koduvally,Municipality,all,M11078,Koduvally,C,1.0,True
+31,Koduvally,Kozhikode,Kattippara,Grama panchayat,all,G11061,Kattippara,P,1.0,True
+31,Koduvally,Kozhikode,Kizhakkoth,Grama panchayat,all,G11055,Kizhakkoth,P,1.0,True
+31,Koduvally,Kozhikode,Narikkuni,Grama panchayat,all,G11051,Narikkuni,P,1.0,True
+31,Koduvally,Kozhikode,Omassery,Grama panchayat,all,G11060,Omasery,P,1.0,True
+31,Koduvally,Kozhikode,Thamarassery,Grama panchayat,all,G11059,Thamarassery,P,1.0,True
+31,Koduvally,Kozhikode,Madavoor,Grama panchayat,all,G11056,Madavoor,P,1.0,True
+32,Thiruvambady,Kozhikode,Thiruvambady,Grama panchayat,all,G11053,Thiruvambady,P,1.0,True
+32,Thiruvambady,Kozhikode,Kodencheri,Grama panchayat,all,G11062,Kodenchery,P,1.0,True
+32,Thiruvambady,Kozhikode,Koodaranji,Grama panchayat,all,G11054,Koodaranhi,P,1.0,True
+32,Thiruvambady,Kozhikode,Puthuppadi,Grama panchayat,all,G11058,Puthuppadi,P,1.0,True
+32,Thiruvambady,Kozhikode,Karassery,Grama panchayat,all,G11066,Karasseri,P,1.0,True
+32,Thiruvambady,Kozhikode,Kodiyathur,Grama panchayat,all,G11063,Kodiyathur,P,1.0,True
+32,Thiruvambady,Kozhikode,Mukkam,Municipality,all,M11079,Mukkam,C,1.0,True
+33,Kondotty,Malappuram,Vazhayoor,Grama panchayat,all,G10010,Vazhayur,P,1.0,True
+33,Kondotty,Malappuram,Vazhakkad,Grama panchayat,all,G10011,Vazhakkad,P,1.0,True
+33,Kondotty,Malappuram,Cheekode,Grama panchayat,all,G10034,Cheacode,P,0.95,True
+33,Kondotty,Malappuram,Pulikkal,Grama panchayat,all,G10012,Pulikkal,P,1.0,True
+33,Kondotty,Malappuram,Cherukavu,Grama panchayat,all,G10008,Cherukavu,P,1.0,True
+33,Kondotty,Malappuram,Kondotty,Municipality,all,M10088,Kondotty,C,1.0,True
+34,Ernad,Malappuram,Keezhuparamba,Grama panchayat,all,G10032,Keezhuparamba,P,1.0,True
+34,Ernad,Malappuram,Urungattiri,Grama panchayat,all,G10030,Urangattiri,P,1.0,True
+34,Ernad,Malappuram,Chaliyar,Grama panchayat,all,G10006,Chaliyar,P,1.0,True
+34,Ernad,Malappuram,Edavanna,Grama panchayat,all,G10036,Edavanna,P,1.0,True
+34,Ernad,Malappuram,Kavanur,Grama panchayat,all,G10031,Kavannur,P,1.0,True
+34,Ernad,Malappuram,Areacode,Grama panchayat,all,G10029,Areacode,P,1.0,True
+34,Ernad,Malappuram,Kuzhimanna,Grama panchayat,all,G10033,Kuzhimanna,P,1.0,True
+35,Nilambur,Malappuram,Nilambur,Municipality,all,M10048,Nilambur,C,1.0,True
+35,Nilambur,Malappuram,Vazhikkadavu,Grama panchayat,all,G10001,Vazhikkadavu,P,1.0,True
+35,Nilambur,Malappuram,Moothedam,Grama panchayat,all,G10004,Moothedam,P,1.0,True
+35,Nilambur,Malappuram,Edakkara,Grama panchayat,all,G10003,Edakkara,P,1.0,True
+35,Nilambur,Malappuram,Pothukal,Grama panchayat,all,G10002,Pothukal,P,1.0,True
+35,Nilambur,Malappuram,Chungathara,Grama panchayat,all,G10005,Chungathara,P,1.0,True
+35,Nilambur,Malappuram,Karulai,Grama panchayat,all,G10027,Karulai,P,1.0,True
+35,Nilambur,Malappuram,Amarambalam,Grama panchayat,all,G10026,Amarambalam,P,1.0,True
+36,Wandoor,Malappuram,Wandoor,Grama panchayat,all,G10016,Wandoor,P,1.0,True
+36,Wandoor,Malappuram,Mampad,Grama panchayat,all,G10018,Mampad,P,1.0,True
+36,Wandoor,Malappuram,Thiruvali,Grama panchayat,all,G10017,Thiruvali,P,1.0,True
+36,Wandoor,Malappuram,Chokkad,Grama panchayat,all,G10023,Chokkad,P,1.0,True
+36,Wandoor,Malappuram,Kalikavu,Grama panchayat,all,G10022,Kalikavu,P,1.0,True
+36,Wandoor,Malappuram,Karuvarakundu,Grama panchayat,all,G10024,Karuvarakundu,P,1.0,True
+36,Wandoor,Malappuram,Thuvvoor,Grama panchayat,all,G10025,Thuvvur,P,1.0,True
+36,Wandoor,Malappuram,Porur,Grama panchayat,all,G10019,Porur,P,1.0,True
+37,Manjeri,Malappuram,Manjeri,Municipality,all,M10046,Manjeri,C,1.0,True
+37,Manjeri,Malappuram,Thrikkalangode,Grama panchayat,all,G10021,Thrikkalangode,P,1.0,True
+37,Manjeri,Malappuram,Pandikkad,Grama panchayat,all,G10020,Pandikkad,P,1.0,True
+37,Manjeri,Malappuram,Keezhattur,Grama panchayat,all,G10046,Keezhattur,P,1.0,True
+37,Manjeri,Malappuram,Edappatta,Grama panchayat,all,G10028,Edapatta,P,1.0,True
+38,Perinthalmanna,Malappuram,Perinthalmanna,Municipality,all,M10044,Perinthalmanna,C,1.0,True
+38,Perinthalmanna,Malappuram,Melattur,Grama panchayat,all,G10045,Melattur,P,1.0,True
+38,Perinthalmanna,Malappuram,Vettathur,Grama panchayat,all,G10048,Vettathur,P,1.0,True
+38,Perinthalmanna,Malappuram,Thazhekode,Grama panchayat,all,G10047,Thazhekkode,P,1.0,True
+38,Perinthalmanna,Malappuram,Aliparambu,Grama panchayat,all,G10043,Aliparamba,P,1.0,True
+38,Perinthalmanna,Malappuram,Pulamanthol,Grama panchayat,all,G10049,Pulamanthole,P,1.0,True
+38,Perinthalmanna,Malappuram,Elamkulam,Grama panchayat,all,G10044,Elamkulam,P,1.0,True
+39,Mankada,Malappuram,Koottilangadi,Grama panchayat,all,G10052,Koottilangadi,P,1.0,True
+39,Mankada,Malappuram,Mankada,Grama panchayat,all,G10056,Mankada,P,1.0,True
+39,Mankada,Malappuram,Makkaraparamba,Grama panchayat,all,G10055,Makkaraparamba,P,1.0,True
+39,Mankada,Malappuram,Kuruva,Grama panchayat,all,G10051,Kuruva,P,1.0,True
+39,Mankada,Malappuram,Puzhakkattiri,Grama panchayat,all,G10053,Puzhakkatiri,P,1.0,True
+39,Mankada,Malappuram,Angadipuram,Grama panchayat,all,G10050,Angadippuram,P,1.0,True
+39,Mankada,Malappuram,Moorkanad,Grama panchayat,all,G10054,Moorkanad,P,1.0,True
+40,Malappuram,Malappuram,Malappuram,Municipality,all,M10045,Malappuram,C,1.0,True
+40,Malappuram,Malappuram,Morayur,Grama panchayat,all,G10038,Morayur,P,1.0,True
+40,Malappuram,Malappuram,Pulpatta,Grama panchayat,all,G10035,Pulpetta,P,1.0,True
+40,Malappuram,Malappuram,Pookkottur,Grama panchayat,all,G10040,Pookkottur,P,1.0,True
+40,Malappuram,Malappuram,Anakkayam,Grama panchayat,all,G10037,Anakayam,P,1.0,True
+40,Malappuram,Malappuram,Kodur,Grama panchayat,all,G10042,Kodur,P,1.0,True
+41,Vengara,Malappuram,Abdu Rahiman Nagar,Grama panchayat,all,G10072,Abdurehman Nagar,P,1.0,True
+41,Vengara,Malappuram,Kannamangalam,Grama panchayat,all,G10076,Kannamangalam,P,1.0,True
+41,Vengara,Malappuram,Oorakam,Grama panchayat,all,G10077,Oorakam,P,1.0,True
+41,Vengara,Malappuram,Vengara,Grama panchayat,all,G10075,Vengara,P,1.0,True
+41,Vengara,Malappuram,Parappur,Grama panchayat,all,G10073,Parappur,P,1.0,True
+41,Vengara,Malappuram,Othukkungal,Grama panchayat,all,G10041,Othukkungal,P,1.0,True
+42,Vallikkunnu,Malappuram,Chelembra,Grama panchayat,all,G10015,Chelembra,P,1.0,True
+42,Vallikkunnu,Malappuram,Pallikkal,Grama panchayat,all,G10009,Pallikkal,P,1.0,True
+42,Vallikkunnu,Malappuram,Peruvallur,Grama panchayat,all,G10085,Peruvallur,P,1.0,True
+42,Vallikkunnu,Malappuram,Thenhipalam,Grama panchayat,all,G10082,Thenhippalam,P,1.0,True
+42,Vallikkunnu,Malappuram,Vallikkunnu,Grama panchayat,all,G10084,Vallikkunnu,P,1.0,True
+42,Vallikkunnu,Malappuram,Munniyur,Grama panchayat,all,G10081,Moonniyur,P,1.0,True
+43,Tirurangadi,Malappuram,Parappanangadi,Municipality,all,M10073,Parappanangadi,C,1.0,True
+43,Tirurangadi,Malappuram,Tirurangadi,Grama panchayat,all,M10075,Tirurangadi,C,1.0,True
+43,Tirurangadi,Malappuram,Nannambra,Grama panchayat,all,G10080,Nannambra,P,1.0,True
+43,Tirurangadi,Malappuram,Thennala,Grama panchayat,all,G10074,Thennela,P,1.0,True
+43,Tirurangadi,Malappuram,Edarikkode,Grama panchayat,all,G10078,Edarikkode,P,1.0,True
+43,Tirurangadi,Malappuram,Perumanna Clari,Grama panchayat,all,G10071,Perumanna Clari,P,1.0,True
+44,Tanur,Malappuram,Tanur,Municipality,all,G10069,Thanalur,P,0.919,True
+44,Tanur,Malappuram,Thanoor,Municipality,all,M10072,Thanoor,C,1.0,True
+44,Tanur,Malappuram,Ozhur,Grama panchayat,all,G10067,Ozhoor,P,0.927,True
+44,Tanur,Malappuram,Ponmundam,Grama panchayat,all,G10065,Ponmundam,P,1.0,True
+44,Tanur,Malappuram,Thanalur,Grama panchayat,all,G10069,Thanalur,P,1.0,True
+44,Tanur,Malappuram,Niramaruthur,Grama panchayat,all,G10068,Niramaruthoor,P,1.0,True
+44,Tanur,Malappuram,Cheriyamundam,Grama panchayat,all,G10066,Cheriyamundam,P,1.0,True
+44,Tanur,Malappuram,Muthuvallur,Grama panchayat,all,G10014,Muthuvallur,P,1.0,True
+45,Tirur,Malappuram,Tirur,Municipality,all,M10043,Tirur,C,1.0,True
+45,Tirur,Malappuram,Valavannur,Grama panchayat,all,G10070,Valavannur,P,1.0,True
+45,Tirur,Malappuram,Kalpakancheri,Grama panchayat,all,G10063,Kalpakancheri,P,1.0,True
+45,Tirur,Malappuram,Vettom,Grama panchayat,all,G10089,Vettom,P,1.0,True
+45,Tirur,Malappuram,Thalakkad,Grama panchayat,all,G10090,Thalakkad,P,1.0,True
+45,Tirur,Malappuram,Thirunavaya,Grama panchayat,all,G10091,Thirunavaya,P,1.0,True
+45,Tirur,Malappuram,Athavanad,Grama panchayat,all,G10057,Athavanad,P,1.0,True
+46,Kottakkal,Malappuram,Kottakkal,Municipality,all,M10047,Kottakkal,C,1.0,True
+46,Kottakkal,Malappuram,Ponmala,Grama panchayat,all,G10039,Ponmala,P,1.0,True
+46,Kottakkal,Malappuram,Marakkara,Grama panchayat,all,G10060,Marakkara,P,1.0,True
+46,Kottakkal,Malappuram,Edayur,Grama panchayat,all,G10058,Edayur,P,1.0,True
+46,Kottakkal,Malappuram,Valancheri,Grama panchayat,all,M10074,Valanchery,C,1.0,True
+46,Kottakkal,Malappuram,Irimbiliyam,Grama panchayat,all,G10059,Irumbiliyum,P,1.0,True
+46,Kottakkal,Malappuram,Kuttippuram,Grama panchayat,all,G10061,Kuttippuram,P,1.0,True
+47,Thavanur,Malappuram,Mangalam,Grama panchayat,all,G10087,Mangalam,P,1.0,True
+47,Thavanur,Malappuram,Triprangode,Grama panchayat,all,G10088,Thriprangode,P,1.0,True
+47,Thavanur,Malappuram,Thavanur,Grama panchayat,all,G10092,Thavanur,P,1.0,True
+47,Thavanur,Malappuram,Kalady,Grama panchayat,all,G10095,Kalady,P,1.0,True
+47,Thavanur,Malappuram,Vattamkulam,Grama panchayat,all,G10093,Vattamkulam,P,1.0,True
+47,Thavanur,Malappuram,Edappal,Municipality,all,G10094,Edappal,P,1.0,True
+47,Thavanur,Malappuram,Purathur,Grama panchayat,all,G10086,Purathur,P,1.0,True
+48,Ponnani,Malappuram,Ponnani,Municipality,all,M10042,Ponnani,C,1.0,True
+48,Ponnani,Malappuram,Marancheri,Grama panchayat,all,G10097,Maranchery,P,1.0,True
+48,Ponnani,Malappuram,Alamcode,Grama panchayat,all,G10096,Alamkode,P,1.0,True
+48,Ponnani,Malappuram,Nannamukku,Grama panchayat,all,G10098,Nannamukku,P,1.0,True
+48,Ponnani,Malappuram,Perumpadappu,Grama panchayat,all,G10099,Perumbadappu,P,1.0,True
+48,Ponnani,Malappuram,Veliyamcode,Grama panchayat,all,G10100,Veliyancode,P,1.0,True
+49,Thrithala,Palakkad,Paruthur,Grama panchayat,all,G09015,Paruthur,P,1.0,True
+49,Thrithala,Palakkad,Thrithala,Grama panchayat,all,G09007,Thrithala,P,1.0,True
+49,Thrithala,Palakkad,Pattithara,Grama panchayat,all,G09005,Pattithara,P,1.0,True
+49,Thrithala,Palakkad,Kappoor,Grama panchayat,all,G09003,Kappoor,P,1.0,True
+49,Thrithala,Palakkad,Thirumittakode,Grama panchayat,all,G09006,Thirumittakode,P,1.0,True
+49,Thrithala,Palakkad,Nagalassery,Grama panchayat,all,G09004,Nagalassery,P,1.0,True
+49,Thrithala,Palakkad,Anakkara,Grama panchayat,all,G09001,Anakkara,P,1.0,True
+49,Thrithala,Palakkad,Chalissery,Grama panchayat,all,G09002,Chalissery,P,1.0,True
+50,Pattambi,Palakkad,Pattambi,Municipality,all,M09069,Pattambi,C,1.0,True
+50,Pattambi,Palakkad,Koppam,Grama panchayat,all,G09008,Koppam,P,1.0,True
+50,Pattambi,Palakkad,Kulukkallur,Grama panchayat,all,G09009,Kulukkallur,P,1.0,True
+50,Pattambi,Palakkad,Muthuthala,Grama panchayat,all,G09010,Muthuthala,P,1.0,True
+50,Pattambi,Palakkad,Ongallur,Grama panchayat,all,G09011,Ongallur,P,1.0,True
+50,Pattambi,Palakkad,Thiruvegappura,Grama panchayat,all,G09013,Thiruvegappura,P,1.0,True
+50,Pattambi,Palakkad,Vallapuzha,Grama panchayat,all,G09022,Vallapuzha,P,1.0,True
+50,Pattambi,Palakkad,Vilayur,Grama panchayat,all,G09014,Vilayur,P,1.0,True
+51,Shornur,Palakkad,Shoranur,Municipality,all,M09038,Shornur    ,C,1.0,True
+51,Shornur,Palakkad,Cherpulassery,Municipality,all,M09070,Cherupulassery,C,1.0,True
+51,Shornur,Palakkad,Ananganadi,Grama panchayat,all,G09017,Ananganadi,P,1.0,True
+51,Shornur,Palakkad,Chalavara,Grama panchayat,all,G09018,Chalavara,P,1.0,True
+51,Shornur,Palakkad,Nellaya,Grama panchayat,all,G09023,Nellaya,P,1.0,True
+51,Shornur,Palakkad,Thrikkadeeri,Grama panchayat,all,G09021,Thrikkadeiri,P,1.0,True
+51,Shornur,Palakkad,Vaniyamkulam,Grama panchayat,all,G09020,Vaniyamkulam,P,1.0,True
+51,Shornur,Palakkad,Vellinezhi,Grama panchayat,all,G09028,Vellinezhi,P,1.0,True
+52,Ottapalam,Palakkad,Ottapalam,Municipality,all,M09039,Ottappalam   ,C,1.0,True
+52,Ottapalam,Palakkad,Ambalappara,Grama panchayat,all,G09016,Ambalapara,P,1.0,True
+52,Ottapalam,Palakkad,Kadampazhipuram,Grama panchayat,all,G09025,Kadampazhipuram,P,1.0,True
+52,Ottapalam,Palakkad,Karimpuzha,Grama panchayat,all,G09026,Karimpuzha,P,1.0,True
+52,Ottapalam,Palakkad,Lakkidi-Perur,Grama panchayat,all,G09019,Lekkidi-Perur,P,1.0,True
+52,Ottapalam,Palakkad,Pookkottukavu,Grama panchayat,all,G09031,Pookkottukavu,P,1.0,True
+52,Ottapalam,Palakkad,Sreekrishnapuram,Grama panchayat,all,G09027,Sreekrishnapuram,P,1.0,True
+52,Ottapalam,Palakkad,Thachanattukara,Grama panchayat,all,G09030,Thachanattukara,P,1.0,True
+53,Kongad,Palakkad,Keralassery,Grama panchayat,all,G09046,Keralasseri,P,1.0,True
+53,Kongad,Palakkad,Kongad,Grama panchayat,all,G09045,Kongad,P,1.0,True
+53,Kongad,Palakkad,Mankara,Grama panchayat,all,G09048,Mankara,P,1.0,True
+53,Kongad,Palakkad,Mannur,Grama panchayat,all,G09047,Mannur,P,1.0,True
+53,Kongad,Palakkad,Parali,Grama panchayat,all,G09049,Parli,P,1.0,True
+53,Kongad,Palakkad,Kanjirappuzha,Grama panchayat,all,G09036,Kanjirapuzha,P,1.0,True
+53,Kongad,Palakkad,Karimba,Grama panchayat,all,G09033,Karimba ,P,1.0,True
+53,Kongad,Palakkad,Karakurissi,Grama panchayat,all,G09029,Karakurissi,P,1.0,True
+53,Kongad,Palakkad,Tachampara,Grama panchayat,all,G09038,Thachampara,P,1.0,True
+54,Mannarkkad,Palakkad,Mannarkkad,Municipality,all,M09071,Mannarkkad,C,1.0,True
+54,Mannarkkad,Palakkad,Agali,Grama panchayat,all,G09040,Agali,P,1.0,True
+54,Mannarkkad,Palakkad,Alanallur,Grama panchayat,all,G09032,Alanallur,P,1.0,True
+54,Mannarkkad,Palakkad,Kottoppadam,Grama Panchayat,all,G09034,Kottoppadam,P,1.0,True
+54,Mannarkkad,Palakkad,Kumaramputhur,Grama panchayat,all,G09035,Kumaramputhur,P,1.0,True
+54,Mannarkkad,Palakkad,Thenkara,Grama panchayat,all,G09039,Thenkara,P,1.0,True
+54,Mannarkkad,Palakkad,Pudur,Grama panchayat,all,G09041,Pudur,P,1.0,True
+54,Mannarkkad,Palakkad,Sholayur,Grama panchayat,all,G09042,Sholayur,P,1.0,True
+55,Malampuzha,Palakkad,Akathethara,Grama panchayat,all,G09078,Akathethara,P,1.0,True
+55,Malampuzha,Palakkad,Elappully,Grama panchayat,all,G09062,Elappully,P,1.0,True
+55,Malampuzha,Palakkad,Kodumba,Grama panchayat,all,G09083,Kodumba,P,1.0,True
+55,Malampuzha,Palakkad,Malampuzha,Grama panchayat,all,G09079,Malampuzha,P,1.0,True
+55,Malampuzha,Palakkad,Marutharode,Grama panchayat,all,G09080,Marutha Road,P,1.0,True
+55,Malampuzha,Palakkad,Mundur,Grama panchayat,all,G09044,Mundur,P,1.0,True
+55,Malampuzha,Palakkad,Puthupariyaram,Grama panchayat,all,G09081,Puduppariyaram,P,1.0,True
+55,Malampuzha,Palakkad,Pudussery,Grama panchayat,all,G09082,Pudusserri,P,1.0,True
+56,Palakkad,Palakkad,Palakkad,Municipality,all,M09040,Palakkad   ,C,1.0,True
+56,Palakkad,Palakkad,Kannadi,Grama panchayat,all,G09056,Kannadi,P,1.0,True
+56,Palakkad,Palakkad,Pirayiri,Grama panchayat,all,G09043,Pirayiri,P,1.0,True
+56,Palakkad,Palakkad,Mathur,Grama panchayat,all,G09053,Mathur,P,1.0,True
+57,Tarur,Palakkad,Kannambra,Grama panchayat,all,G09091,Kannambra,P,1.0,True
+57,Tarur,Palakkad,Kavasseri,Grama panchayat,all,G09086,Kavassery,P,1.0,True
+57,Tarur,Palakkad,Kottayi,Grama Panchayat,all,G09050,Kottayi,P,1.0,True
+57,Tarur,Palakkad,Kuthannoor,Grama panchayat,all,G09051,Kuthanur,P,0.978,True
+57,Tarur,Palakkad,Peringottukurissi,Grama panchayat,all,G09054,Peringottukurissi,P,1.0,True
+57,Tarur,Palakkad,Puducode,Grama panchayat,all,G09088,Puthukode,P,0.906,True
+57,Tarur,Palakkad,Tarur,Grama panchayat,all,G09089,Tarur,P,1.0,True
+57,Tarur,Palakkad,Vadakkencherry,Grama panchayat,all,G09090,Vadakkenchery,P,1.0,True
+58,Chittur,Palakkad,Chittur-Thathamangalam,Municipality,all,M09041,Chittur-Thathamangalam   ,C,1.0,True
+58,Chittur,Palakkad,Eruthempathy,Grama panchayat,all,G09057,Eruthempathy,P,1.0,True
+58,Chittur,Palakkad,Kozhinjampara,Grama Panchayat,all,G09058,Kozhinjampara,P,1.0,True
+58,Chittur,Palakkad,Nalleppilly,Grama panchayat,all,G09059,Nalleppilly,P,1.0,True
+58,Chittur,Palakkad,Pattanchery,Grama panchayat,all,G09070,Pattanchery,P,1.0,True
+58,Chittur,Palakkad,Perumatty,Grama panchayat,all,G09060,Perumatty ,P,1.0,True
+58,Chittur,Palakkad,Vadakarapathy,Grama panchayat,all,G09061,Vadakarapathy,P,1.0,True
+58,Chittur,Palakkad,Peruvemba,Grama panchayat,all,G09069,Peruvemba,P,1.0,True
+58,Chittur,Palakkad,Polpully,Grama panchayat,all,G09063,Polpully,P,1.0,True
+59,Nenmara,Palakkad,Elavanchery,Grama panchayat,all,G09073,Elavanchery,P,1.0,True
+59,Nenmara,Palakkad,Koduvayur,Grama panchayat,all,G09065,Koduvayur,P,1.0,True
+59,Nenmara,Palakkad,Kollengode,Grama Panchayat,all,G09064,Kollengode,P,1.0,True
+59,Nenmara,Palakkad,Muthalamada,Grama panchayat,all,G09066,Muthalamada,P,1.0,True
+59,Nenmara,Palakkad,Nelliampathi,Grama panchayat,all,G09072,Nelliyampathy,P,1.0,True
+59,Nenmara,Palakkad,Nenmara,Grama panchayat,all,G09076,Nemmara,P,1.0,True
+59,Nenmara,Palakkad,Pallassana,Grama panchayat,all,G09074,Pallassana,P,1.0,True
+59,Nenmara,Palakkad,Ayiloor,Grama panchayat,all,G09071,Ayiloor,P,1.0,True
+59,Nenmara,Palakkad,Puthunagaram,Grama panchayat,all,G09067,Pudunagaram,P,1.0,True
+59,Nenmara,Palakkad,Vadavannur,Grama panchayat,all,G09068,Vadavannur,P,1.0,True
+60,Alathur,Palakkad,Alathur,Grama panchayat,all,G09084,Alathur,P,1.0,True
+60,Alathur,Palakkad,Erimayur,Grama panchayat,all,G09085,Erimayoor,P,1.0,True
+60,Alathur,Palakkad,Kizhakkanchery,Grama panchayat,all,G09087,Kizhakkanchery,P,1.0,True
+60,Alathur,Palakkad,Kuzhalmannam,Grama panchayat,all,G09052,Kuzhalmannam,P,1.0,True
+60,Alathur,Palakkad,Melarcode,Grama panchayat,all,G09075,Melarcode,P,1.0,True
+60,Alathur,Palakkad,Thenkurissi,Grama panchayat,all,G09055,Thenkurissi,P,1.0,True
+60,Alathur,Palakkad,Vandazhi,Grama panchayat,all,G09077,Vandazhi,P,1.0,True
+61,Chelakkara,Thrissur,Chelakkara,Grama panchayat,all,G08021,Chelakkara,P,1.0,True
+61,Chelakkara,Thrissur,Desamangalam,Grama panchayat,all,G08014,Desamangalam,P,1.0,True
+61,Chelakkara,Thrissur,Kondazhy,Grama panchayat,all,G08023,Kondazhy,P,1.0,True
+61,Chelakkara,Thrissur,Mullurkara,Grama panchayat,all,G08017,Mullurkkara,P,1.0,True
+61,Chelakkara,Thrissur,Panjal,Grama panchayat,all,G08024,Panjal,P,1.0,True
+61,Chelakkara,Thrissur,Pazhayannur,Grama panchayat,all,G08025,Pazhayannur,P,1.0,True
+61,Chelakkara,Thrissur,Thiruvilwamala,Grama panchayat,all,G08026,Thiruvilwamala ,P,1.0,True
+61,Chelakkara,Thrissur,Vallathol Nagar,Grama panchayat,all,G08022,Vallathole Nagar,P,1.0,True
+61,Chelakkara,Thrissur,Varavoor,Grama panchayat,all,G08019,Varavoor,P,1.0,True
+62,Kunnamkulam,Thrissur,Kunnamkulam,Municipality,all,M08037,Kunnamkulam   ,C,1.0,True
+62,Kunnamkulam,Thrissur,Chowannur,Grama panchayat,all,G08007,Chowannur,P,1.0,True
+62,Kunnamkulam,Thrissur,Kadangode,Grama panchayat,all,G08012,Kadangode,P,1.0,True
+62,Kunnamkulam,Thrissur,Kadavallur,Grama panchayat,all,G08008,Kadavalloor,P,1.0,True
+62,Kunnamkulam,Thrissur,Kattakampal,Grama panchayat,all,G08010,Kattakampal,P,1.0,True
+62,Kunnamkulam,Thrissur,Porkulam,Grama panchayat,all,G08011,Porkulam,P,1.0,True
+62,Kunnamkulam,Thrissur,Velur,Grama panchayat,all,G08013,Velur,P,1.0,True
+62,Kunnamkulam,Thrissur,Erumapetty,Grama panchayat,all,G08015,Erumapetty,P,1.0,True
+63,Guruvayur,Thrissur,Chavakkad,Municipality,all,M08035,Chavakkad   ,C,1.0,True
+63,Guruvayur,Thrissur,Guruvayur,Municipality,all,M08036,Guruvayoor   ,C,0.992,True
+63,Guruvayur,Thrissur,Engandiyur,Grama panchayat,all,G08041,Engandiyoor ,P,1.0,True
+63,Guruvayur,Thrissur,Kadappuram,Grama panchayat,all,G08001,Kadappuram ,P,1.0,True
+63,Guruvayur,Thrissur,Orumanayur,Grama panchayat,all,G08002,Orumanayoor,P,1.0,True
+63,Guruvayur,Thrissur,Punnayur,Grama panchayat,all,G08003,Punnayoor,P,1.0,True
+63,Guruvayur,Thrissur,Punnayurkulam,Grama panchayat,all,G08004,Punnayoorkulam,P,1.0,True
+63,Guruvayur,Thrissur,Vadakkekad,Grama panchayat,all,G08005,Vadakkekkad ,P,1.0,True
+64,Manalur,Thrissur,Arimpur,Grama panchayat,all,G08057,Arimbur ,P,1.0,True
+64,Manalur,Thrissur,Manalur,Grama panchayat,all,G08056,Manalur ,P,1.0,True
+64,Manalur,Thrissur,Guruvayur,Municipality,all,M08036,Guruvayoor   ,C,0.992,True
+64,Manalur,Thrissur,Elavally,Grama panchayat,all,G08037,Elavally ,P,1.0,True
+64,Manalur,Thrissur,Mullassery,Grama panchayat,all,G08038,Mullassery  ,P,1.0,True
+64,Manalur,Thrissur,Vadanappally,Grama panchayat,all,G08042,Vadanappilly ,P,1.0,True
+64,Manalur,Thrissur,Pavaratty,Grama panchayat,all,G08039,Pavaratty ,P,1.0,True
+64,Manalur,Thrissur,Venkitangu,Grama panchayat,all,G08040,Venkitangu ,P,1.0,True
+64,Manalur,Thrissur,Choondal,Grama panchayat,all,G08006,Choondal,P,1.0,True
+64,Manalur,Thrissur,Kandanassery,Grama panchayat,all,G08009,Kandanassery,P,1.0,True
+65,Wadakkanchery,Thrissur,Wadakkanchery,Municipality,all,M08068,Vadakkancherry,C,1.0,True
+65,Wadakkanchery,Thrissur,Thekkumkara,Grama panchayat,all,G08018,Thekkumkara,P,1.0,True
+65,Wadakkanchery,Thrissur,Adat,Grama panchayat,all,G08031,Adat ,P,1.0,True
+65,Wadakkanchery,Thrissur,Avanur,Grama panchayat,all,G08032,Avanur  ,P,1.0,True
+65,Wadakkanchery,Thrissur,Kaiparamba,Grama panchayat,all,G08033,Kaiparambu ,P,1.0,True
+65,Wadakkanchery,Thrissur,Kolazhy,Grama panchayat,all,G08036,Kolazhy  ,P,1.0,True
+65,Wadakkanchery,Thrissur,Mulakunnathukavu,Grama panchayat,all,G08034,Mulamkunnathukavu ,P,1.0,True
+65,Wadakkanchery,Thrissur,Tholur,Grama panchayat,all,G08035,Tholur  ,P,1.0,True
+66,Ollur,Thrissur,Thrissur Municipal Corporation,Municipal Corporation,"17-18,24-26,28-32,41-44",C08004,Thrissur,C,1.0,True
+66,Ollur,Thrissur,Madakkathara,Grama panchayat,all,G08027,Madakkathara ,P,1.0,True
+66,Ollur,Thrissur,Nadathara,Grama panchayat,all,G08028,Nadathara  ,P,1.0,True
+66,Ollur,Thrissur,Pananchery,Grama panchayat,all,G08029,Pananchery  ,P,1.0,True
+66,Ollur,Thrissur,Puthur,Grama panchayat,all,G08030,Puthur ,P,1.0,True
+66,Ollur,Thrissur,Vallachira,Grama panchayat,all,G08061,Vallachira ,P,1.0,True
+67,Thrissur,Thrissur,Thrissur Municipal Corporation,Municipal Corporation,"1-16,19-23,27,33-40,45-53",C08004,Thrissur,C,1.0,True
+68,Nattika,Thrissur,Valappad,Grama panchayat,all,G08045,Valappad ,P,1.0,True
+68,Nattika,Thrissur,Nattika,Grama panchayat,all,G08044,Nattika ,P,1.0,True
+68,Nattika,Thrissur,Thalikulam,Grama panchayat,all,G08043,Thalikulam ,P,1.0,True
+68,Nattika,Thrissur,Thanniam,Grama panchayat,all,G08054,Thanniam  ,P,1.0,True
+68,Nattika,Thrissur,Anthikkad,Grama panchayat,all,G08053,Anthikkad ,P,1.0,True
+68,Nattika,Thrissur,Chazhur,Grama panchayat,all,G08055,Chazhur ,P,1.0,True
+68,Nattika,Thrissur,Cherpu,Grama panchayat,all,G08059,Cherpu  ,P,1.0,True
+68,Nattika,Thrissur,Paralam,Grama panchayat,all,G08060,Paralam  ,P,1.0,True
+68,Nattika,Thrissur,Avinissery,Grama panchayat,all,G08058,Avinissery ,P,1.0,True
+69,Kaipamangalam,Thrissur,Edavilangu,Grama panchayat,all,G08051,Edavilangu  ,P,1.0,True
+69,Kaipamangalam,Thrissur,Edathiruthy,Grama panchayat,all,G08046,Edathiruthy ,P,1.0,True
+69,Kaipamangalam,Thrissur,Eriyad,Grama panchayat,all,G08052,Eriyad ,P,1.0,True
+69,Kaipamangalam,Thrissur,Kaipamangalam,Grama panchayat,all,G08047,Kaipamangalam  ,P,1.0,True
+69,Kaipamangalam,Thrissur,Mathilakam,Grama panchayat,all,G08048,Mathilakam ,P,1.0,True
+69,Kaipamangalam,Thrissur,Perinjanam,Grama panchayat,all,G08049,Perinjanam  ,P,1.0,True
+69,Kaipamangalam,Thrissur,Sreenarayanapuram,Grama panchayat,all,G08050,Sree Narayanapuram  ,P,1.0,True
+70,Irinjalakuda,Thrissur,Irinjalakuda,Municipality,all,M08033,Irinjalakuda   ,C,1.0,True
+70,Irinjalakuda,Thrissur,Karalam,Grama panchayat,all,G08069,Karalam ,P,1.0,True
+70,Irinjalakuda,Thrissur,Kattoor,Grama panchayat,all,G08070,Kattoor ,P,1.0,True
+70,Irinjalakuda,Thrissur,Muriyad,Grama panchayat,all,G08071,Muriyad ,P,1.0,True
+70,Irinjalakuda,Thrissur,Padiyur,Grama panchayat,all,G08073,Padiyoor ,P,1.0,True
+70,Irinjalakuda,Thrissur,Poomangalam,Grama panchayat,all,G08074,Poomangalam ,P,1.0,True
+70,Irinjalakuda,Thrissur,Vellookkara,Grama panchayat,all,G08077,Velookkara ,P,1.0,True
+70,Irinjalakuda,Thrissur,Aloor,Grama panchayat,all,G08078,Aloor  ,P,1.0,True
+71,Puthukkad,Thrissur,Puthukkad,Grama panchayat,all,G08066,Pudukkad ,P,1.0,True
+71,Puthukkad,Thrissur,Kodakara,Grama panchayat,all,G08063,Kodakara ,P,1.0,True
+71,Puthukkad,Thrissur,Alagappanagar,Grama panchayat,all,G08062,Alagappanagar  ,P,1.0,True
+71,Puthukkad,Thrissur,Mattathur,Grama panchayat,all,G08064,Mattathur  ,P,1.0,True
+71,Puthukkad,Thrissur,Nenmenikkara,Grama panchayat,all,G08065,Nenmanikkara ,P,1.0,True
+71,Puthukkad,Thrissur,Parappukkara,Grama panchayat,all,G08072,Parappookkara  ,P,1.0,True
+71,Puthukkad,Thrissur,Trikkur,Grama panchayat,all,G08067,Thrikkur ,P,1.0,True
+71,Puthukkad,Thrissur,Varantarappilly,Grama panchayat,all,G08068,Varantharappilly ,P,1.0,True
+72,Chalakudy,Thrissur,Chalakudy,Municipality,all,M08032,Chalakudy   ,C,1.0,True
+72,Chalakudy,Thrissur,Meloor,Grama panchayat,all,G08086,Meloor  ,P,1.0,True
+72,Chalakudy,Thrissur,Kadukutty,Grama panchayat,all,G08083,Kadukutty ,P,1.0,True
+72,Chalakudy,Thrissur,Koratty,Grama panchayat,all,G08085,Koratty ,P,1.0,True
+72,Chalakudy,Thrissur,Pariyaram,Grama panchayat,all,G08087,Pariyaram ,P,1.0,True
+72,Chalakudy,Thrissur,Kodassery,Grama panchayat,all,G08084,Kodassery ,P,1.0,True
+72,Chalakudy,Thrissur,Athirappilly,Grama panchayat,all,G08088,Athirappilly ,P,1.0,True
+73,Kodungallur,Thrissur,Kodungallur,Municipality,all,M08034,Kodungallur  ,C,1.0,True
+73,Kodungallur,Thrissur,Poyya,Grama panchayat,all,G08082,Poyya ,P,1.0,True
+73,Kodungallur,Thrissur,Annamanada,Grama panchayat,all,G08079,Annamanada ,P,1.0,True
+73,Kodungallur,Thrissur,Kuzhur,Grama panchayat,all,G08080,Kuzhur ,P,1.0,True
+73,Kodungallur,Thrissur,Mala,Grama panchayat,all,G08081,Mala ,P,1.0,True
+73,Kodungallur,Thrissur,Puthenchira,Grama panchayat,all,G08075,Puthenchira ,P,1.0,True
+73,Kodungallur,Thrissur,Vellangallur,Grama panchayat,all,G08076,Vellangalur ,P,1.0,True
+74,Perumbavoor,Ernakulam,Perumbavoor,Municipality,all,M07024,Perumbavoor  ,C,1.0,True
+74,Perumbavoor,Ernakulam,Asamannoor,Grama panchayat,all,G07018,Asamannur,P,1.0,True
+74,Perumbavoor,Ernakulam,Koovappady,Grama panchayat,all,G07022,Koovappady,P,1.0,True
+74,Perumbavoor,Ernakulam,Mudakkuzha,Grama panchayat,all,G07019,Mudakkuzha,P,1.0,True
+74,Perumbavoor,Ernakulam,Okkal,Grama panchayat,all,G07023,Okkal,P,1.0,True
+74,Perumbavoor,Ernakulam,Rayamangalam,Grama panchayat,all,G07021,Rayamangalam,P,1.0,True
+74,Perumbavoor,Ernakulam,Vengola,Grama panchayat,all,G07024,Vengola,P,1.0,True
+74,Perumbavoor,Ernakulam,Vengoor,Grama panchayat,all,G07020,Vengoor,P,1.0,True
+75,Angamaly,Ernakulam,Angamaly,Municipality,all,M07028,Angamaly  ,C,1.0,True
+75,Angamaly,Ernakulam,Ayyampuzha,Grama panchayat,all,G07014,Ayyampuzha,P,1.0,True
+75,Angamaly,Ernakulam,Kalady,Grama panchayat,all,G07016,Kalady,P,1.0,True
+75,Angamaly,Ernakulam,Karukutty,Grama panchayat,all,G07013,Karukutty,P,1.0,True
+75,Angamaly,Ernakulam,Malayattoor-Neeleeswaram,Grama panchayat,all,G07017,Malayattoor- Neeleeswaram,P,1.0,True
+75,Angamaly,Ernakulam,Manjapra,Grama panchayat,all,G07012,Manjapra,P,1.0,True
+75,Angamaly,Ernakulam,Mookkannoor,Grama panchayat,all,G07010,Mookkanoor,P,1.0,True
+75,Angamaly,Ernakulam,Parakkadavu,Grama panchayat,all,G07073,Parakkadavu,P,1.0,True
+75,Angamaly,Ernakulam,Thuravoor,Grama panchayat,all,G07011,Thuravoor,P,1.0,True
+76,Aluva,Ernakulam,Aluva,Municipality,all,M07025,Aluva  ,C,1.0,True
+76,Aluva,Ernakulam,Chengamanad,Grama panchayat,all,G07071,Chengamanadu,P,1.0,True
+76,Aluva,Ernakulam,Choornikkara,Grama panchayat,all,G07027,Choornikkara,P,1.0,True
+76,Aluva,Ernakulam,Edathala,Grama panchayat,all,G07028,Edathala,P,1.0,True
+76,Aluva,Ernakulam,Kanjoor,Grama panchayat,all,G07015,Kanjoor,P,1.0,True
+76,Aluva,Ernakulam,Keezhmad,Grama panchayat,all,G07029,Keezhmadu,P,1.0,True
+76,Aluva,Ernakulam,Nedumbassery,Grama panchayat,all,G07072,Nedumbassery,P,1.0,True
+76,Aluva,Ernakulam,Sreemoolanagaram,Grama panchayat,all,G07075,Sreemoolanagaram,P,1.0,True
+77,Kalamassery,Ernakulam,Kalamassery,Municipality,all,M07026,Kalamassery  ,C,1.0,True
+77,Kalamassery,Ernakulam,Eloor,Municipality,all,M07029,Eloor  ,C,1.0,True
+77,Kalamassery,Ernakulam,Alangad,Grama panchayat,all,G07008,Alangad,P,1.0,True
+77,Kalamassery,Ernakulam,Kadungalloor,Grama panchayat,all,G07009,Kadungalloor,P,1.0,True
+77,Kalamassery,Ernakulam,Karumalloor,Grama panchayat,all,G07006,Karumalloor,P,1.0,True
+77,Kalamassery,Ernakulam,Kunnukara,Grama panchayat,all,G07074,Kunnukara,P,1.0,True
+78,Paravur,Ernakulam,North Paravur,Municipality,all,M07027,North Paravur    ,C,1.0,True
+78,Paravur,Ernakulam,Chendamangalam,Grama panchayat,all,G07001,Chendamangalam,P,1.0,True
+78,Paravur,Ernakulam,Chittatukara,Grama panchayat,all,G07005,Chittattukara,P,1.0,True
+78,Paravur,Ernakulam,Ezhikkara,Grama panchayat,all,G07003,Ezhikkara,P,1.0,True
+78,Paravur,Ernakulam,Kottuvally,Grama panchayat,all,G07002,Kottuvally,P,1.0,True
+78,Paravur,Ernakulam,Puthanvelikkara,Grama panchayat,all,G07076,Puthenvelikara,P,1.0,True
+78,Paravur,Ernakulam,Varappuzha,Grama panchayat,all,G07007,Varapuzha,P,1.0,True
+78,Paravur,Ernakulam,Vadakkekara,Grama panchayat,all,G07004,Vadakkekara,P,1.0,True
+79,Vypin,Ernakulam,Edavanakkad,Grama panchayat,all,G07036,Edavanakad,P,1.0,True
+79,Vypin,Ernakulam,Elamkunnapuzha,Grama panchayat,all,G07033,Elamkunnapuzha,P,1.0,True
+79,Vypin,Ernakulam,Kuzhuppilly,Grama panchayat,all,G07038,Kuzhuppilly,P,1.0,True
+79,Vypin,Ernakulam,Nayarambalam,Grama panchayat,all,G07035,Nayarambalam,P,1.0,True
+79,Vypin,Ernakulam,Njarackal,Grama panchayat,all,G07034,Njarakkal,P,1.0,True
+79,Vypin,Ernakulam,Pallippuram,Grama panchayat,all,G07037,Pallippuram,P,1.0,True
+79,Vypin,Ernakulam,Kadamakkudy,Grama panchayat,all,G07030,Kadamakkudy,P,1.0,True
+79,Vypin,Ernakulam,Mulavukad,Grama panchayat,all,G07032,Mulavukadu,P,1.0,True
+80,Kochi,Ernakulam,Kochi Municipal Corporation,Municipal Corporation,"1-12,21-28",C07003,Kochi,C,1.0,True
+80,Kochi,Ernakulam,Kumbalangi,Grama panchayat,all,G07040,Kumbalanghy,P,1.0,True
+80,Kochi,Ernakulam,Chellanam,Grama panchayat,all,G07039,Chellanam,P,1.0,True
+81,Thrippunithura,Ernakulam,Kochi Municipal Corporation,Municipal Corporation,13-20,C07003,Kochi,C,1.0,True
+81,Thrippunithura,Ernakulam,Thrippunithura,Municipality,all,M07021,Thrippunithura    ,C,1.0,True
+81,Thrippunithura,Ernakulam,Maradu,Municipality,all,M07031,Maradu,C,1.0,True
+81,Thrippunithura,Ernakulam,Kumbalam,Grama panchayat,all,G07041,Kumbalam,P,1.0,True
+81,Thrippunithura,Ernakulam,Udayamperoor,Grama panchayat,all,G07042,Udayamperoor,P,1.0,True
+82,Ernakulam,Ernakulam,Kochi Municipal Corporation,Municipal Corporation,"29-34,36,58-74",C07003,Kochi,C,1.0,True
+82,Ernakulam,Ernakulam,Cheranallur,Grama panchayat,all,G07031,Cheranallur,P,1.0,True
+83,Thrikkakara,Ernakulam,Kochi Municipal Corporation,Municipal Corporation,"35,37-57",C07003,Kochi,C,1.0,True
+83,Thrikkakara,Ernakulam,Thrikkakkara,Municipality,all,M07030,Thrikkakara ,C,1.0,True
+84,Kunnathunad,Ernakulam,Aikaranad,Grama panchayat,all,G07052,Aikkaranadu,P,1.0,True
+84,Kunnathunad,Ernakulam,Kizhakkambalam,Grama panchayat,all,G07026,Kizhakkambalam,P,1.0,True
+84,Kunnathunad,Ernakulam,Kunnathunad,Grama panchayat,all,G07053,Kunnathunad,P,1.0,True
+84,Kunnathunad,Ernakulam,Mazhuvannoor,Grama panchayat,all,G07051,Mazhuvannur,P,1.0,True
+84,Kunnathunad,Ernakulam,Poothrikka,Grama panchayat,all,G07048,Poothrikka,P,1.0,True
+84,Kunnathunad,Ernakulam,Thiruvaniyoor,Grama panchayat,all,G07049,Thiruvaniyoor,P,1.0,True
+84,Kunnathunad,Ernakulam,Vadavucode-Puthencruz,Grama panchayat,all,G07050,Vadavucode-Puthencruz,P,1.0,True
+84,Kunnathunad,Ernakulam,Vazhakulam,Grama panchayat,all,G07025,Vazhakkulam,P,1.0,True
+85,Piravom,Ernakulam,Elanji,Grama panchayat,all,G07064,Elanji,P,1.0,True
+85,Piravom,Ernakulam,Maneed,Grama panchayat,all,G07047,Maneedu,P,1.0,True
+85,Piravom,Ernakulam,Pampakuda,Grama panchayat,all,G07069,Pampakuda,P,1.0,True
+85,Piravom,Ernakulam,Ramamangalam,Grama panchayat,all,G07070,Ramamangalam,P,1.0,True
+85,Piravom,Ernakulam,Thirumarady,Grama panchayat,all,G07066,Thirumaradi,P,1.0,True
+85,Piravom,Ernakulam,Amballur,Grama panchayat,all,G07046,Amballur,P,1.0,True
+85,Piravom,Ernakulam,Edakkattuvayal,Grama panchayat,all,G07045,Edakkattuvayal,P,1.0,True
+85,Piravom,Ernakulam,Chottanikkara,Grama panchayat,all,G07044,Chottanikara,P,1.0,True
+85,Piravom,Ernakulam,Mulanthuruthy,Grama panchayat,all,G07043,Mulamthuruthy,P,1.0,True
+85,Piravom,Ernakulam,Thiruvankulamregion ofThrippunithura,Municipality,all,,,,0.71,False
+85,Piravom,Ernakulam,Piravom,Municipality,all,M07066,Piravom,C,1.0,True
+85,Piravom,Ernakulam,Koothattukulam,Municipality,all,M07067,Koothattukulam,C,1.0,True
+86,Muvattupuzha,Ernakulam,Muvattupuzha,Municipality,all,M07022,Muvattupuzha  ,C,1.0,True
+86,Muvattupuzha,Ernakulam,Arakuzha,Grama panchayat,all,G07078,Arakkuzha,P,1.0,True
+86,Muvattupuzha,Ernakulam,Avoly,Grama panchayat,all,G07077,Avoly,P,1.0,True
+86,Muvattupuzha,Ernakulam,Ayavana,Grama panchayat,all,G07081,Ayavana,P,1.0,True
+86,Muvattupuzha,Ernakulam,Kalloorkkad,Grama panchayat,all,G07080,Kalloorkad,P,1.0,True
+86,Muvattupuzha,Ernakulam,Manjalloor,Grama panchayat,all,G07082,Manjallur,P,1.0,True
+86,Muvattupuzha,Ernakulam,Marady,Grama panchayat,all,G07083,Marady,P,1.0,True
+86,Muvattupuzha,Ernakulam,Paipra,Grama panchayat,all,G07079,Paipra,P,1.0,True
+86,Muvattupuzha,Ernakulam,Palakkuzha,Grama panchayat,all,G07068,Palakuzha,P,1.0,True
+86,Muvattupuzha,Ernakulam,Valakom,Grama panchayat,all,G07084,Valakom,P,1.0,True
+86,Muvattupuzha,Ernakulam,Pothanikkad,Grama panchayat,all,G07060,Pothanikkad,P,1.0,True
+86,Muvattupuzha,Ernakulam,Paingottoor,Grama panchayat,all,G07054,Paingottoor,P,1.0,True
+87,Kothamangalam,Ernakulam,Kothamangalam,Municipality,all,M07023,Kothamangalam  ,C,1.0,True
+87,Kothamangalam,Ernakulam,Kavalangad,Grama panchayat,all,G07057,Kavalangad,P,1.0,True
+87,Kothamangalam,Ernakulam,Keerampara,Grama panchayat,all,G07059,Keerampara,P,1.0,True
+87,Kothamangalam,Ernakulam,Kottappady,Grama panchayat,all,G07063,Kottapady,P,1.0,True
+87,Kothamangalam,Ernakulam,Kuttampuzha,Grama panchayat,all,G07062,Kuttampuzha,P,1.0,True
+87,Kothamangalam,Ernakulam,Nellikuzhi,Grama panchayat,all,G07055,Nellikuzhy,P,1.0,True
+87,Kothamangalam,Ernakulam,Pallarimangalam,Grama panchayat,all,G07061,Pallarimangalam,P,1.0,True
+87,Kothamangalam,Ernakulam,Pindimana,Grama panchayat,all,G07056,Pindimana,P,1.0,True
+87,Kothamangalam,Ernakulam,Varappetty,Grama panchayat,all,G07058,Varapetty,P,1.0,True
+88,Devikulam,Idukki,Devikulam,Grama panchayat,all,G06013,Devikulam,P,1.0,True
+88,Devikulam,Idukki,Marayoor,Grama panchayat,all,G06006,Marayoor,P,1.0,True
+88,Devikulam,Idukki,Munnar,Grama panchayat,all,G06007,Munnar,P,1.0,True
+88,Devikulam,Idukki,Adimali,Grama panchayat,all,G06001,Adimali,P,1.0,True
+88,Devikulam,Idukki,Vellathooval,Grama panchayat,all,G06004,Vellathooval,P,1.0,True
+88,Devikulam,Idukki,Baisonvalley,Grama panchayat,all,G06003,Baisonvalley,P,1.0,True
+88,Devikulam,Idukki,Pallivasal,Grama panchayat,all,G06005,Pallivasal,P,1.0,True
+88,Devikulam,Idukki,Kanthalloor,Grama panchayat,all,G06008,Kanthalloor,P,1.0,True
+88,Devikulam,Idukki,Vattavada,Grama panchayat,all,G06009,Vattavada,P,1.0,True
+88,Devikulam,Idukki,Chinnakanal,Grama panchayat,all,G06011,Chinnakanal,P,1.0,True
+88,Devikulam,Idukki,Mankulam,Grama panchayat,all,G06012,Mankulam,P,1.0,True
+88,Devikulam,Idukki,Edamalakudy,Grama panchayat,all,G06014,Edamalakudy,P,1.0,True
+89,Udumbanchola,Idukki,Erattayar,Grama panchayat,all,G06039,Erattayar,P,1.0,True
+89,Udumbanchola,Idukki,Karunapuram,Grama panchayat,all,G06017,Karunapuram,P,1.0,True
+89,Udumbanchola,Idukki,Nedumkandam,Grama panchayat,all,G06019,Nedumkandom,P,1.0,True
+89,Udumbanchola,Idukki,Pampadumpara,Grama panchayat,all,G06015,Pampadumpara,P,1.0,True
+89,Udumbanchola,Idukki,Rajakkad,Grama panchayat,all,G06018,Rajakkad,P,1.0,True
+89,Udumbanchola,Idukki,Rajakumari,Grama panchayat,all,G06021,Rajakumary,P,1.0,True
+89,Udumbanchola,Idukki,Santhanpara,Grama panchayat,all,G06010,Santhanpara,P,1.0,True
+89,Udumbanchola,Idukki,Senapathy,Grama panchayat,all,G06016,Senapathy,P,1.0,True
+89,Udumbanchola,Idukki,Udumbanchola,Grama panchayat,all,G06020,Udumbanchola,P,1.0,True
+89,Udumbanchola,Idukki,Vandanmedu,Grama panchayat,all,G06037,Vandanmedu,P,1.0,True
+90,Thodupuzha,Idukki,Thodupuzha,Municipality,all,M06020,Thodupuzha ,C,1.0,True
+90,Thodupuzha,Idukki,Edavetty,Grama panchayat,all,G06044,Edavetty,P,1.0,True
+90,Thodupuzha,Idukki,Karimannoor,Grama panchayat,all,G06027,Karimannoor,P,1.0,True
+90,Thodupuzha,Idukki,Karimkunnam,Grama panchayat,all,G06045,Karimkunnam,P,1.0,True
+90,Thodupuzha,Idukki,Kodikulam,Grama panchayat,all,G06024,Kodikulam,P,1.0,True
+90,Thodupuzha,Idukki,Kumaramangalam,Grama panchayat,all,G06042,Kumaramangalam,P,1.0,True
+90,Thodupuzha,Idukki,Manakkad,Grama panchayat,all,G06046,Manakkad,P,1.0,True
+90,Thodupuzha,Idukki,Muttom,Grama panchayat,all,G06043,Muttom,P,1.0,True
+90,Thodupuzha,Idukki,Purapuzha,Grama panchayat,all,G06047,Purapuzha,P,1.0,True
+90,Thodupuzha,Idukki,Udumbannoor,Grama panchayat,all,G06023,Udumbannoor,P,1.0,True
+90,Thodupuzha,Idukki,Vannappuram,Grama panchayat,all,G06022,Vannappuram,P,1.0,True
+90,Thodupuzha,Idukki,Velliyamattom,Grama panchayat,all,G06026,Velliyamattom,P,1.0,True
+90,Thodupuzha,Idukki,Alacode,Grama panchayat,all,G06025,Alakode,P,1.0,True
+91,Idukki,Idukki,Kattappana,Municipality,all,M06065,Kattappana,C,1.0,True
+91,Idukki,Idukki,Idukki-Kanjikuzhy,Grama panchayat,all,G06029,Idukki-Kanjikuzhy,P,1.0,True
+91,Idukki,Idukki,Vazhathope,Grama panchayat,all,G06033,Vazhathope,P,1.0,True
+91,Idukki,Idukki,Kamakshy,Grama panchayat,all,G06032,Kamakshy,P,1.0,True
+91,Idukki,Idukki,Kanchiyar,Grama panchayat,all,G06038,Kanchiyar,P,1.0,True
+91,Idukki,Idukki,Konnathady,Grama panchayat,all,G06002,Konnathady,P,1.0,True
+91,Idukki,Idukki,Mariapuram,Grama panchayat,all,G06034,Mariyapuram,P,1.0,True
+91,Idukki,Idukki,Vathikudy,Grama panchayat,all,G06030,Vathikudy,P,1.0,True
+91,Idukki,Idukki,Arakkulam,Grama panchayat,all,G06031,Arakulam,P,1.0,True
+91,Idukki,Idukki,Kudayathoor,Grama panchayat,all,G06028,Kudayathoor,P,1.0,True
+92,Peerumade,Idukki,Elappara,Grama panchayat,all,G06052,Elappara,P,1.0,True
+92,Peerumade,Idukki,Kokkayar,Grama panchayat,all,G06050,Kokkayar,P,1.0,True
+92,Peerumade,Idukki,Kumily,Grama panchayat,all,G06049,Kumily,P,1.0,True
+92,Peerumade,Idukki,Peermade,Grama panchayat,all,G06051,Peermade,P,1.0,True
+92,Peerumade,Idukki,Peruvanthanam,Grama panchayat,all,G06048,Peruvanthanam,P,1.0,True
+92,Peerumade,Idukki,Upputhara,Grama panchayat,all,G06036,Upputhara,P,1.0,True
+92,Peerumade,Idukki,Vandiperiyar,Grama panchayat,all,G06053,Vandiperiyar,P,1.0,True
+92,Peerumade,Idukki,Ayyappancoil,Grama panchayat,all,G06040,Ayyappancoil,P,1.0,True
+92,Peerumade,Idukki,Chakkupallam,Grama panchayat,all,G06041,Chakkupallam,P,1.0,True
+93,Pala,Kottayam,Pala,Municipality,all,M05019,Palai  ,C,1.0,True
+93,Pala,Kottayam,Bharananganam,Grama panchayat,all,G05028,Bharananganam,P,1.0,True
+93,Pala,Kottayam,Kadanad,Grama panchayat,all,G05031,Kadanadu,P,1.0,True
+93,Pala,Kottayam,Karoor,Grama panchayat,all,G05029,Karoor,P,1.0,True
+93,Pala,Kottayam,Kozhuvanal,Grama panchayat,all,G05030,Kozhuvanal,P,1.0,True
+93,Pala,Kottayam,Meenachil,Grama panchayat,all,G05032,Meenachil,P,1.0,True
+93,Pala,Kottayam,Melukavu,Grama panchayat,all,G05034,Melukavu,P,1.0,True
+93,Pala,Kottayam,Moonilavu,Grama panchayat,all,G05035,Moonnilavu,P,1.0,True
+93,Pala,Kottayam,Mutholy,Grama panchayat,all,G05033,Mutholy,P,1.0,True
+93,Pala,Kottayam,Ramapuram,Grama panchayat,all,G05026,Ramapuram,P,1.0,True
+93,Pala,Kottayam,Thalanadu,Grama panchayat,all,G05040,Thalanadu,P,1.0,True
+93,Pala,Kottayam,Thalappalam,Grama panchayat,all,G05041,Thalappalam,P,1.0,True
+93,Pala,Kottayam,Elikkulam,Grama panchayat,all,G05044,Elikkulam,P,1.0,True
+94,Kaduthuruthy,Kottayam,Kaduthuruthy,Grama panchayat,all,G05007,Kaduthuruthy,P,1.0,True
+94,Kaduthuruthy,Kottayam,Manjoor,Grama panchayat,all,G05027,Manjoor,P,1.0,True
+94,Kaduthuruthy,Kottayam,Mulakulam,Grama panchayat,all,G05009,Mulakkulam,P,1.0,True
+94,Kaduthuruthy,Kottayam,Njeezhoor,Grama panchayat,all,G05010,Njeezhoor,P,1.0,True
+94,Kaduthuruthy,Kottayam,Kadaplamattom,Grama panchayat,all,G05020,Kadaplamattom,P,1.0,True
+94,Kaduthuruthy,Kottayam,Kanakkary,Grama panchayat,all,G05022,Kanakkary,P,1.0,True
+94,Kaduthuruthy,Kottayam,Kidangoor,Grama panchayat,all,G05049,Kidangoor,P,1.0,True
+94,Kaduthuruthy,Kottayam,Kuravilangad,Grama panchayat,all,G05024,Kuravilangadu,P,1.0,True
+94,Kaduthuruthy,Kottayam,Marangattupilly,Grama panchayat,all,G05021,Marangattupally,P,1.0,True
+94,Kaduthuruthy,Kottayam,Uzhavoor,Grama panchayat,all,G05025,Uzhavoor,P,1.0,True
+94,Kaduthuruthy,Kottayam,Veliyannoor,Grama panchayat,all,G05023,Veliyannoor,P,1.0,True
+95,Vaikom,Kottayam,Vaikom,Municipality,all,M05018,Vaikom   ,C,1.0,True
+95,Vaikom,Kottayam,Chempu,Grama panchayat,all,G05002,Chempu,P,1.0,True
+95,Vaikom,Kottayam,Kallara,Grama panchayat,all,G05008,Kallara,P,1.0,True
+95,Vaikom,Kottayam,Maravanthuruthu,Grama panchayat,all,G05003,Maravanthuruthu,P,1.0,True
+95,Vaikom,Kottayam,T. V. Puram,Grama panchayat,all,G05004,T V Puram,P,1.0,True
+95,Vaikom,Kottayam,Thalayazham,Grama panchayat,all,G05001,Thalayazham,P,1.0,True
+95,Vaikom,Kottayam,Thalayolaparambu,Grama panchayat,all,G05011,Thalayolaparambu,P,1.0,True
+95,Vaikom,Kottayam,Udayanapuram,Grama panchayat,all,G05006,Udayanapuram,P,1.0,True
+95,Vaikom,Kottayam,Vechoor,Grama panchayat,all,G05005,Vechoor,P,1.0,True
+95,Vaikom,Kottayam,Velloor,Grama panchayat,all,G05012,Velloor,P,1.0,True
+96,Ettumanoor,Kottayam,Ettumanoor,Municipality,all,M05063,Ettumanoor,C,1.0,True
+96,Ettumanoor,Kottayam,Aymanam,Grama panchayat,all,G05019,Aymanam,P,1.0,True
+96,Ettumanoor,Kottayam,Arpookara,Grama panchayat,all,G05016,Arpookkara,P,1.0,True
+96,Ettumanoor,Kottayam,Athirampuzha,Grama panchayat,all,G05017,Athirampuzha,P,1.0,True
+96,Ettumanoor,Kottayam,Kumarakom,Grama panchayat,all,G05014,Kumarakom,P,1.0,True
+96,Ettumanoor,Kottayam,Neendoor,Grama panchayat,all,G05013,Neendoor,P,1.0,True
+96,Ettumanoor,Kottayam,Thiruvarpu,Grama panchayat,all,G05015,Thiruvarppu,P,1.0,True
+97,Kottayam,Kottayam,Kottayam,Municipality,all,M05017,Kottayam  ,C,1.0,True
+97,Kottayam,Kottayam,Panachikkad,Grama panchayat,all,G05070,Panachikadu,P,1.0,True
+97,Kottayam,Kottayam,Vijayapuram,Grama panchayat,all,G05072,Vijayapuram,P,1.0,True
+98,Puthuppally,Kottayam,Akalakunnam,Grama Panchayath,all,G05043,Akalakkunnam,P,1.0,True
+98,Puthuppally,Kottayam,Ayarkunnam,Grama panchayat,all,G05073,Ayarkunnam,P,1.0,True
+98,Puthuppally,Kottayam,Kooroppada,Grama panchayat,all,G05045,Kooroppada,P,1.0,True
+98,Puthuppally,Kottayam,Manarcaud,Grama panchayat,all,G05048,Manarcadu,P,1.0,True
+98,Puthuppally,Kottayam,Meenadam,Grama panchayat,all,G05050,Meenadom,P,1.0,True
+98,Puthuppally,Kottayam,Pampady,Grama panchayat,all,G05046,Pampady,P,1.0,True
+98,Puthuppally,Kottayam,Puthuppally,Grama panchayat,all,G05071,Puthuppally,P,1.0,True
+98,Puthuppally,Kottayam,Vakathanam,Grama panchayat,all,G05054,Vakathanam,P,1.0,True
+99,Changanassery,Kottayam,Changanassery,Municipality,all,M05016,Changanassery  ,C,1.0,True
+99,Changanassery,Kottayam,Kurichy,Grama panchayat,all,G05069,Kurichy,P,1.0,True
+99,Changanassery,Kottayam,Madappally,Grama panchayat,all,G05051,Madappally,P,1.0,True
+99,Changanassery,Kottayam,Paippad,Grama panchayat,all,G05052,Paippadu,P,1.0,True
+99,Changanassery,Kottayam,Thrikkodithanam,Grama panchayat,all,G05053,Thrikkodithanam,P,1.0,True
+99,Changanassery,Kottayam,Vazhappally,Grama panchayat,all,G05055,Vazhappally,P,1.0,True
+100,Kanjirappally,Kottayam,Chirakkadavu,Grama panchayat,all,G05056,Chirakkadavu,P,1.0,True
+100,Kanjirappally,Kottayam,Kanjirappally,Grama panchayat,all,G05064,Kanjirappally,P,1.0,True
+100,Kanjirappally,Kottayam,Manimala,Grama panchayat,all,G05062,Manimala,P,1.0,True
+100,Kanjirappally,Kottayam,Kangazha,Grama panchayat,all,G05057,Kangazha,P,1.0,True
+100,Kanjirappally,Kottayam,Karukachal,Grama panchayat,all,G05061,Karukachal,P,1.0,True
+100,Kanjirappally,Kottayam,Nedumkunnam,Grama panchayat,all,G05058,Nedumkunnam,P,1.0,True
+100,Kanjirappally,Kottayam,Vazhoor,Grama panchayat,all,G05060,Vazhoor,P,1.0,True
+100,Kanjirappally,Kottayam,Vellavoor,Grama panchayat,all,G05059,Vellavoor,P,1.0,True
+100,Kanjirappally,Kottayam,Pallickathode,Grama panchayat,all,G05047,Pallickathodu,P,1.0,True
+101,Poonjar,Kottayam,Erattupetta,Municipality,all,M05064,Erattupetta,C,1.0,True
+101,Poonjar,Kottayam,Poonjar,Grama panchayat,all,G05036,Poonjar,P,1.0,True
+101,Poonjar,Kottayam,Poonjar Thekkekara,Grama panchayat,all,G05037,Poonjar Thekkekkara,P,1.0,True
+101,Poonjar,Kottayam,Teekoy,Grama panchayat,all,G05039,Teekoy,P,1.0,True
+101,Poonjar,Kottayam,Thidanad,Grama panchayat,all,G05042,Thidanadu,P,1.0,True
+101,Poonjar,Kottayam,Erumely,Grama panchayat,all,G05063,Erumely,P,1.0,True
+101,Poonjar,Kottayam,Koottickal,Grama panchayat,all,G05065,Koottickal,P,1.0,True
+101,Poonjar,Kottayam,Koruthodu,Grama panchayat,all,G05067,Koruthode,P,1.0,True
+101,Poonjar,Kottayam,Mundakayam,Grama panchayat,all,G05066,Mundakayam,P,1.0,True
+101,Poonjar,Kottayam,Parathodu,Grama panchayat,all,G05068,Parathodu,P,1.0,True
+102,Aroor,Alappuzha,Arookutty,Grama panchayat,all,G04001,Arookutty,P,1.0,True
+102,Aroor,Alappuzha,Aroor,Grama panchayat,all,G04006,Aroor,P,1.0,True
+102,Aroor,Alappuzha,Chennam-Pallippuram,Grama panchayat,all,G04002,Chennam Pallippuram,P,1.0,True
+102,Aroor,Alappuzha,Ezhupunna,Grama panchayat,all,G04007,Ezhupunna,P,1.0,True
+102,Aroor,Alappuzha,Kodamthuruth,Grama panchayat,all,G04009,Kodamthuruth,P,1.0,True
+102,Aroor,Alappuzha,Kuthiathode,Grama panchayat,all,G04008,Kuthiathode,P,1.0,True
+102,Aroor,Alappuzha,Panavally,Grama panchayat,all,G04003,Panavally,P,1.0,True
+102,Aroor,Alappuzha,Perumbalam,Grama panchayat,all,G04004,Perumbalam,P,1.0,True
+102,Aroor,Alappuzha,Thycattussery,Grama panchayat,all,G04005,Thycattussery,P,1.0,True
+102,Aroor,Alappuzha,Thuravoor,Grama panchayat,all,G04010,Thuravoor,P,1.0,True
+103,Cherthala,Alappuzha,Cherthala,Municipality,all,M04015,Cherthala   ,C,1.0,True
+103,Cherthala,Alappuzha,Cherthala South,Grama panchayat,all,G04014,Cherthala South,P,1.0,True
+103,Cherthala,Alappuzha,Kadakkarappally,Grama panchayat,all,G04016,Kadakkarapally,P,1.0,True
+103,Cherthala,Alappuzha,Kanjikuzhy,Grama panchayat,all,G04013,Kanjikkuzhy,P,1.0,True
+103,Cherthala,Alappuzha,Muhamma,Grama panchayat,all,G04021,Muhamma,P,1.0,True
+103,Cherthala,Alappuzha,Pattanakkad,Grama panchayat,all,G04011,Pattanakkad,P,1.0,True
+103,Cherthala,Alappuzha,Thanneermukkom,Grama panchayat,all,G04017,Thanneermukkam,P,1.0,True
+103,Cherthala,Alappuzha,Vayalar,Grama panchayat,all,G04012,Vayalar,P,1.0,True
+104,Alappuzha,Alappuzha,Alappuzha,Municipality,partial,M04014,Alappuzha   ,C,1.0,True
+104,Alappuzha,Alappuzha,Aryad,Grama panchayat,all,G04018,Aryad,P,1.0,True
+104,Alappuzha,Alappuzha,Mannancherry,Grama panchayat,all,G04019,Mannanchery,P,1.0,True
+104,Alappuzha,Alappuzha,Mararikulam North,Grama panchayat,all,G04015,Mararikkulam North,P,1.0,True
+104,Alappuzha,Alappuzha,Mararikulam South,Grama panchayat,all,G04020,Mararikkulam South,P,1.0,True
+105,Ambalappuzha,Alappuzha,Alappuzha,Municipality,20-44,M04014,Alappuzha   ,C,1.0,True
+105,Ambalappuzha,Alappuzha,Ambalappuzha North,Grama panchayat,all,G04023,Ambalappuzha North,P,1.0,True
+105,Ambalappuzha,Alappuzha,Ambalappuzha South,Grama panchayat,all,G04022,Ambalappuzha South,P,1.0,True
+105,Ambalappuzha,Alappuzha,Punnapra North,Grama panchayat,all,G04025,Punnapra North,P,1.0,True
+105,Ambalappuzha,Alappuzha,Punnapra South,Grama panchayat,all,G04024,Punnapra South,P,1.0,True
+105,Ambalappuzha,Alappuzha,Purakkad,Grama panchayat,all,G04026,Purakkad,P,1.0,True
+106,Kuttanad,Alappuzha,Champakulam,Grama panchayat,all,G04029,Champakkulam,P,1.0,True
+106,Kuttanad,Alappuzha,Edathua,Grama panchayat,all,G04027,Edathua,P,1.0,True
+106,Kuttanad,Alappuzha,Kainakary,Grama panchayat,all,G04028,Kainakary,P,1.0,True
+106,Kuttanad,Alappuzha,Kavalam,Grama panchayat,all,G04033,Kavalam,P,1.0,True
+106,Kuttanad,Alappuzha,Muttar,Grama panchayat,all,G04036,Muttar,P,1.0,True
+106,Kuttanad,Alappuzha,Nedumudi,Grama panchayat,all,G04032,Nedumudi,P,1.0,True
+106,Kuttanad,Alappuzha,Neelamperoor,Grama panchayat,all,G04035,Neelamperoor,P,1.0,True
+106,Kuttanad,Alappuzha,Pulinkunnoo,Grama panchayat,all,G04034,Pulincunnu,P,0.962,True
+106,Kuttanad,Alappuzha,Ramankary,Grama panchayat,all,G04037,Ramankary,P,1.0,True
+106,Kuttanad,Alappuzha,Thakazhy,Grama panchayat,all,G04030,Thakazhy,P,1.0,True
+106,Kuttanad,Alappuzha,Thalavady,Grama panchayat,all,G04031,Thalavady,P,1.0,True
+106,Kuttanad,Alappuzha,Veliyanad,Grama panchayat,all,G04038,Veliyanad,P,1.0,True
+106,Kuttanad,Alappuzha,Veeyapuram,Grama panchayat,all,G04054,Veeyapuram,P,1.0,True
+107,Haripad,Alappuzha,Haripad,Municipality,all,M04062,Harippad,C,1.0,True
+107,Haripad,Alappuzha,Arattupuzha,Grama panchayat,all,G04070,Aarattupuzha,P,1.0,True
+107,Haripad,Alappuzha,Cheppad,Grama panchayat,all,G04068,Cheppad,P,1.0,True
+107,Haripad,Alappuzha,Cheruthana,Grama panchayat,all,G04053,Cheruthana,P,1.0,True
+107,Haripad,Alappuzha,Chingoli,Grama panchayat,all,G04073,Chingoli,P,1.0,True
+107,Haripad,Alappuzha,Karthikappally,Grama panchayat,all,G04047,Karthikapally,P,1.0,True
+107,Haripad,Alappuzha,Karuvatta,Grama panchayat,all,G04050,Karuvatta,P,1.0,True
+107,Haripad,Alappuzha,Kumarapuram,Grama panchayat,all,G04049,Kumarapuram,P,1.0,True
+107,Haripad,Alappuzha,Muthukulam,Grama panchayat,all,G04069,Muthukulam,P,1.0,True
+107,Haripad,Alappuzha,Pallippad,Grama panchayat,all,G04052,Pallippad,P,1.0,True
+107,Haripad,Alappuzha,Thrikkunnapuzha,Grama panchayat,all,G04048,Thrikkunnappuzha,P,1.0,True
+108,Kayamkulam,Alappuzha,Kayamkulam,Municipality,all,M04011,Kayamkulam   ,C,1.0,True
+108,Kayamkulam,Alappuzha,Devikulangara,Grama panchayat,all,G04072,Devikulangara,P,1.0,True
+108,Kayamkulam,Alappuzha,Kandalloor,Grama panchayat,all,G04067,Kandalloor,P,1.0,True
+108,Kayamkulam,Alappuzha,Krishnapuram,Grama panchayat,all,G04071,Krishnapuram,P,1.0,True
+108,Kayamkulam,Alappuzha,Pathiyoor,Grama panchayat,all,G04066,Pathiyoor,P,1.0,True
+108,Kayamkulam,Alappuzha,Bharanikkavu,Grama panchayat,all,G04063,Bharanikkavu,P,1.0,True
+108,Kayamkulam,Alappuzha,Chettikulangara,Grama panchayat,all,G04056,Chettikulangara,P,1.0,True
+109,Mavelikara,Alappuzha,Mavelikkara,Municipality,all,M04012,Mavelikkara  ,C,1.0,True
+109,Mavelikara,Alappuzha,Chunakkara,Grama panchayat,all,G04060,Chunakkara,P,1.0,True
+109,Mavelikara,Alappuzha,Mavelikkara-Thekkekara,Grama panchayat,all,G04055,Mavelikkara Thekkekkara,P,1.0,True
+109,Mavelikara,Alappuzha,Mavelikara-Thamarakkulam,Grama panchayat,all,G04064,Mavelikkara -Thamarakkulam,P,1.0,True
+109,Mavelikara,Alappuzha,Nooranad,Grama panchayat,all,G04061,Nooranad,P,1.0,True
+109,Mavelikara,Alappuzha,Palamel,Grama panchayat,all,G04062,Palamel,P,1.0,True
+109,Mavelikara,Alappuzha,Thazhakkara,Grama panchayat,all,G04058,Thazhakkara,P,1.0,True
+109,Mavelikara,Alappuzha,Vallikunnam,Grama panchayat,all,G04065,Vallikunnam,P,1.0,True
+110,Chengannur,Alappuzha,Chengannur,Municipality,all,M04013,Chengannur  ,C,1.0,True
+110,Chengannur,Alappuzha,Ala,Grama panchayat,all,G04040,Ala,P,1.0,True
+110,Chengannur,Alappuzha,Budhanoor,Grama panchayat,all,G04042,Budhannur,P,0.978,True
+110,Chengannur,Alappuzha,Cheriyanad,Grama panchayat,all,G04039,Cheriyanad,P,1.0,True
+110,Chengannur,Alappuzha,Mannar,Grama panchayat,all,G04059,Mannar,P,1.0,True
+110,Chengannur,Alappuzha,Mulakuzha,Grama panchayat,all,G04045,Mulakkuzha,P,1.0,True
+110,Chengannur,Alappuzha,Pandanad,Grama panchayat,all,G04043,Pandanad,P,1.0,True
+110,Chengannur,Alappuzha,Puliyoor,Grama panchayat,all,G04041,Puliyur,P,1.0,True
+110,Chengannur,Alappuzha,Thiruvanvandoor,Grama panchayat,all,G04044,Thiruvanvandoor,P,1.0,True
+110,Chengannur,Alappuzha,Venmony,Grama panchayat,all,G04046,Venmony ,P,1.0,True
+110,Chengannur,Alappuzha,Chennithala-Thriperumthura,Grama panchayat,all,G04057,Chennithala Thripperuthura,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Thiruvalla,Municipality,all,M03010,Thiruvalla   ,C,1.0,True
+111,Thiruvalla,Pathanamthitta,Kadapra,Grama panchayat,all,G03008,Kadapra,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Kaviyoor,Grama panchayat,all,G03002,Kaviyoor,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Kuttoor,Grama panchayat,all,G03009,Kuttoor,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Nedumpuram,Grama panchayat,all,G03011,Nedumpram,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Niranam,Grama panchayat,all,G03010,Niranam,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Peringara,Grama panchayat,all,G03012,Peringara,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Anicadu,Grama panchayat,all,G03001,Anikkadu,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Kallooppara,Grama panchayat,all,G03004,Kallooppara,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Mallapally,Grama panchayat,all,G03007,Mallappally,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Puramattam,Grama panchayat,all,G03018,Puramattam,P,1.0,True
+111,Thiruvalla,Pathanamthitta,Kunnamthanam,Grama panchayat,all,G03006,Kunnanthanam,P,1.0,True
+112,Ranni,Pathanamthitta,Kottangal,Grama panchayat,all,G03005,Kottangal,P,1.0,True
+112,Ranni,Pathanamthitta,Vechoochira,Grama panchayat,all,G03034,Vechoochira,P,1.0,True
+112,Ranni,Pathanamthitta,Ranni-Perunad,Grama panchayat,all,G03029,Ranny Perunadu,P,1.0,True
+112,Ranni,Pathanamthitta,Naranammoozhy,Grama panchayat,all,G03033,Naranammoozhy,P,1.0,True
+112,Ranni,Pathanamthitta,Ranni-Pazhavangadi,Grama panchayat,all,G03026,Ranni Pazhavangady,P,1.0,True
+112,Ranni,Pathanamthitta,Ranni-Angadi,Grama panchayat,all,G03028,Ranny Angady,P,0.95,True
+112,Ranni,Pathanamthitta,Kottanad,Grama panchayat,all,G03003,Kottanad,P,1.0,True
+112,Ranni,Pathanamthitta,Ezhumattoor,Grama panchayat,all,G03017,Ezhumattoor,P,1.0,True
+112,Ranni,Pathanamthitta,Ayiroor,Grama panchayat,all,G03013,Ayiroor,P,1.0,True
+112,Ranni,Pathanamthitta,Ranni,Grama panchayat,all,G03027,Ranni ,P,1.0,True
+112,Ranni,Pathanamthitta,Vadasserikkara,Grama panchayat,all,G03030,Vadasserikkara,P,1.0,True
+112,Ranni,Pathanamthitta,Cherukole,Grama panchayat,all,G03022,Cherukol,P,1.0,True
+113,Aranmula,Pathanamthitta,Pathanamthitta,Municipality,all,M03009,Pathanamthitta  ,C,1.0,True
+113,Aranmula,Pathanamthitta,Aranmula,Grama panchayat,all,G03046,Aranmula,P,1.0,True
+113,Aranmula,Pathanamthitta,Chenneerkara,Grama panchayat,all,G03020,Chenneerkara,P,1.0,True
+113,Aranmula,Pathanamthitta,Elanthoor,Grama panchayat,all,G03021,Elanthoor,P,1.0,True
+113,Aranmula,Pathanamthitta,Kozhencherry,Grama panchayat,all,G03023,Kozhanchery,P,1.0,True
+113,Aranmula,Pathanamthitta,Kulanada,Grama panchayat,all,G03045,Kulanada,P,1.0,True
+113,Aranmula,Pathanamthitta,Mallappuzhassery,Grama panchayat,all,G03024,Mallappuzhassery,P,1.0,True
+113,Aranmula,Pathanamthitta,Mezhuveli,Grama panchayat,all,G03047,Mezhuvely,P,1.0,True
+113,Aranmula,Pathanamthitta,Naranganam,Grama panchayat,all,G03025,Naranganam,P,1.0,True
+113,Aranmula,Pathanamthitta,Omalloor,Grama panchayat,all,G03019,Omalloor,P,1.0,True
+113,Aranmula,Pathanamthitta,Eraviperoor,Grama panchayat,all,G03014,Eraviperoor,P,1.0,True
+113,Aranmula,Pathanamthitta,Koipuram,Grama panchayat,all,G03015,Koipram,P,1.0,True
+113,Aranmula,Pathanamthitta,Thottapuzhassery,Grama panchayat,all,G03016,Thottappuzhassery,P,1.0,True
+114,Konni,Pathanamthitta,Aruvappulam,Grama panchayat,all,G03036,Aruvappulam,P,1.0,True
+114,Konni,Pathanamthitta,Konni,Grama panchayat,all,G03035,Konni,P,1.0,True
+114,Konni,Pathanamthitta,Malayalapuzha,Grama panchayat,all,G03041,Malayalapuzha,P,1.0,True
+114,Konni,Pathanamthitta,Pramadom,Grama panchayat,all,G03037,Pramadam,P,1.0,True
+114,Konni,Pathanamthitta,Mylapra,Grama panchayat,all,G03038,Mylapra,P,1.0,True
+114,Konni,Pathanamthitta,Vallicode,Grama panchayat,all,G03039,Vallikkodu,P,0.937,True
+114,Konni,Pathanamthitta,Thannithode,Grama panchayat,all,G03040,Thannithodu,P,1.0,True
+114,Konni,Pathanamthitta,Seethathodu,Grama panchayat,all,G03032,Seethathodu,P,1.0,True
+114,Konni,Pathanamthitta,Kalanjoor,Grama panchayat,all,G03052,Kalanjoor,P,1.0,True
+114,Konni,Pathanamthitta,Chittar,Grama panchayat,all,G03031,Chittar,P,1.0,True
+114,Konni,Pathanamthitta,Enadimangalam,Grama panchayat,all,G03048,Enadimangalam,P,1.0,True
+115,Adoor,Pathanamthitta,Adoor,Municipality,all,M03008,Adoor  ,C,1.0,True
+115,Adoor,Pathanamthitta,Pandalam,Municipality,all,M03061,Pandalam,C,1.0,True
+115,Adoor,Pathanamthitta,Pandalam Thekkekara,Grama panchayat,all,G03042,Panthalam-Thekkekkara,P,1.0,True
+115,Adoor,Pathanamthitta,Kodumon,Grama panchayat,all,G03053,Kodumon,P,1.0,True
+115,Adoor,Pathanamthitta,Ezhamkulam,Grama panchayat,all,G03050,Ezhamkulam,P,1.0,True
+115,Adoor,Pathanamthitta,Erathu,Grama panchayat,all,G03049,Earathu,P,1.0,True
+115,Adoor,Pathanamthitta,Pallickal,Grama panchayat,all,G03054,Pallickal,P,1.0,True
+115,Adoor,Pathanamthitta,Kadampanad,Grama panchayat,all,G03051,Kadambanad,P,1.0,True
+115,Adoor,Pathanamthitta,Thumpamon,Grama panchayat,all,G03044,Thumpamon,P,1.0,True
+116,Karunagapally,Kollam,Karunagappally,Grama panchayat,all,M02007,Karunagappally,C,1.0,True
+116,Karunagapally,Kollam,Alappad,Grama panchayat,all,G02005,Alappad,P,1.0,True
+116,Karunagapally,Kollam,Clappana,Grama panchayat,all,G02004,Clappana,P,1.0,True
+116,Karunagapally,Kollam,Kulasekharapuram,Grama panchayat,all,G02002,Kulasekharapuram,P,1.0,True
+116,Karunagapally,Kollam,Oachira,Grama panchayat,all,G02001,Oachira,P,1.0,True
+116,Karunagapally,Kollam,Thazhava,Grama panchayat,all,G02003,Thazhava,P,1.0,True
+116,Karunagapally,Kollam,Thodiyoor,Grama panchayat,all,G02006,Thodiyoor,P,1.0,True
+117,Chavara,Kollam,Kollam Municipal Corporation,Municipal Corporation,"1-5,49-56",C02002,Kollam,C,1.0,True
+117,Chavara,Kollam,Chavara,Grama panchayat,all,G02049,Chavara,P,1.0,True
+117,Chavara,Kollam,Neendakara,Grama panchayat,all,G02052,Neendakara,P,1.0,True
+117,Chavara,Kollam,Panmana,Grama panchayat,all,G02051,Panmana,P,1.0,True
+117,Chavara,Kollam,Thekkumbhagom,Grama panchayat,all,G02048,Thekkumbhagam,P,1.0,True
+117,Chavara,Kollam,Thevalakkara,Grama panchayat,all,G02050,Thevalakkara,P,1.0,True
+118,Kunnathur,Kollam,East Kallada,Grama panchayat,all,G02046,East Kallada,P,1.0,True
+118,Kunnathur,Kollam,Mundrothuruth,Grama panchayat,all,G02047,Mandrothuruthu ,P,1.0,True
+118,Kunnathur,Kollam,Kunnathur,Grama panchayat,all,G02011,Kunnathur,P,1.0,True
+118,Kunnathur,Kollam,Mynagappally,Grama panchayat,all,G02013,Mynagappally,P,1.0,True
+118,Kunnathur,Kollam,Poruvazhy,Grama panchayat,all,G02010,Poruvazhi,P,1.0,True
+118,Kunnathur,Kollam,Sasthamcotta,Grama panchayat,all,G02007,Sasthamcotta,P,1.0,True
+118,Kunnathur,Kollam,Sooranad North,Grama panchayat,all,G02012,Sooranad North,P,1.0,True
+118,Kunnathur,Kollam,Sooranad South,Grama panchayat,all,G02009,Sooranad South,P,1.0,True
+118,Kunnathur,Kollam,West Kallada,Grama panchayat,all,G02008,West Kallada,P,1.0,True
+118,Kunnathur,Kollam,Pavithreswaram,Grama panchayat,all,G02019,Pavithreswaram,P,1.0,True
+119,Kottarakkara,Kollam,Kottarakkara,Municipality,all,M02087,Kottarakkara,C,1.0,True
+119,Kottarakkara,Kollam,Ezhukone,Grama panchayat,all,G02037,Ezhukone,P,1.0,True
+119,Kottarakkara,Kollam,Kareepra,Grama panchayat,all,G02036,Kareepra,P,1.0,True
+119,Kottarakkara,Kollam,Kulakkada,Grama panchayat,all,G02018,Kulakkada,P,1.0,True
+119,Kottarakkara,Kollam,Mylom,Grama panchayat,all,G02017,Mylom,P,1.0,True
+119,Kottarakkara,Kollam,Neduvathoor,Grama panchayat,all,G02038,Neduvathur,P,1.0,True
+119,Kottarakkara,Kollam,Ummannoor,Grama panchayat,all,G02014,Ummannoor,P,1.0,True
+119,Kottarakkara,Kollam,Veliyam,Grama panchayat,all,G02034,Veliyam,P,1.0,True
+120,Pathanapuram,Kollam,Melila,Grama panchayat,all,G02016,Melila,P,1.0,True
+120,Pathanapuram,Kollam,Vettikkavala,Grama panchayat,all,G02015,Vettikavala,P,1.0,True
+120,Pathanapuram,Kollam,Pathanapuram,Grama panchayat,all,G02025,Pathanapuram,P,1.0,True
+120,Pathanapuram,Kollam,Pattazhy,Grama panchayat,all,G02024,Pattazhi,P,1.0,True
+120,Pathanapuram,Kollam,Pattazhy Vadakkekara,Grama panchayat,all,G02023,Pattazhi Vadakkekara,P,1.0,True
+120,Pathanapuram,Kollam,Piravanthoor,Grama panchayat,all,G02022,Piravanthur,P,1.0,True
+120,Pathanapuram,Kollam,Vilakkudy,Grama panchayat,all,G02020,Vilakkudy,P,1.0,True
+120,Pathanapuram,Kollam,Thalavoor,Grama panchayat,all,G02021,Thalavoor,P,1.0,True
+121,Punalur,Kollam,Punalur,Municipality,all,M02006,Punalur   ,C,1.0,True
+121,Punalur,Kollam,Anchal,Grama panchayat,all,G02029,Anchal,P,1.0,True
+121,Punalur,Kollam,Ariyankavu,Grama panchayat,all,G02033,Aryankavu,P,1.0,True
+121,Punalur,Kollam,Edamulakkal,Grama panchayat,all,G02030,Edamulakkal,P,1.0,True
+121,Punalur,Kollam,Eroor,Grama panchayat,all,G02027,Yeroor,P,1.0,True
+121,Punalur,Kollam,Karavaloor,Grama panchayat,all,G02031,Karavaloor,P,1.0,True
+121,Punalur,Kollam,Kulathupuzha,Grama panchayat,all,G02026,Kulathupuzha,P,1.0,True
+121,Punalur,Kollam,Thenmala,Grama panchayat,all,G02032,Thenmala,P,1.0,True
+122,Chadayamangalam,Kollam,Alayamon,Grama panchayat,all,G02028,Alayaman,P,1.0,True
+122,Chadayamangalam,Kollam,Chadayamangalam,Grama panchayat,all,G02060,Chadayamangalam,P,1.0,True
+122,Chadayamangalam,Kollam,Chithara,Grama panchayat,all,G02058,Chithara,P,1.0,True
+122,Chadayamangalam,Kollam,Elamad,Grama panchayat,all,G02063,Elamadu,P,1.0,True
+122,Chadayamangalam,Kollam,Ittiva,Grama panchayat,all,G02061,Ittiva,P,1.0,True
+122,Chadayamangalam,Kollam,Kadakkal,Grama panchayat,all,G02059,Kadakkal,P,1.0,True
+122,Chadayamangalam,Kollam,Nilamel,Grama panchayat,all,G02064,Nilamel,P,1.0,True
+122,Chadayamangalam,Kollam,Velinalloor,Grama panchayat,all,G02062,Velinalloor,P,1.0,True
+122,Chadayamangalam,Kollam,Kummil,Grama panchayat,all,G02065,Kummil,P,1.0,True
+123,Kundara,Kollam,Elampalloor,Grama panchayat,all,G02054,Elampalloor,P,1.0,True
+123,Kundara,Kollam,Kottamkara,Grama panchayat,all,G02056,Kottamkara,P,1.0,True
+123,Kundara,Kollam,Kundara,Grama panchayat,all,G02044,Kundara,P,1.0,True
+123,Kundara,Kollam,Nedumpana,Grama panchayat,all,G02057,Nedumpana,P,1.0,True
+123,Kundara,Kollam,Perayam,Grama panchayat,all,G02045,Perayam,P,1.0,True
+123,Kundara,Kollam,Perinad,Grama panchayat,all,G02043,Perinad,P,1.0,True
+123,Kundara,Kollam,Thrikkovilvattom,Grama panchayat,all,G02055,Thrikkovilvattom,P,1.0,True
+124,Kollam,Kollam,Kollam Municipal Corporation,Municipal Corporation,"6-14,17-20,43-48",C02002,Kollam,C,1.0,True
+124,Kollam,Kollam,Panayam,Grama panchayat,all,G02042,Panayam,P,1.0,True
+124,Kollam,Kollam,Thrikkaruva,Grama panchayat,all,G02041,Thrikkaruva,P,1.0,True
+125,Eravipuram,Kollam,Kollam Municipal Corporation,Municipal Corporation,"15-16,21-42",C02002,Kollam,C,1.0,True
+125,Eravipuram,Kollam,Mayyanad,Grama panchayat,all,G02053,Mayyanad,P,1.0,True
+126,Chathannoor,Kollam,Paravur,Municipality,all,M02005,Paravoor   ,C,0.95,True
+126,Chathannoor,Kollam,Chathannoor,Grama panchayat,all,G02068,Chathannur,P,1.0,True
+126,Chathannoor,Kollam,Adichanalloor,Grama panchayat,all,G02069,Adichanalloor,P,1.0,True
+126,Chathannoor,Kollam,Chirakkara,Grama panchayat,all,G02070,Chirakkara,P,1.0,True
+126,Chathannoor,Kollam,Poothakkulam,Grama panchayat,all,G02066,Poothakkulam,P,1.0,True
+126,Chathannoor,Kollam,Kalluvathukkal,Grama panchayat,all,G02067,Kalluvathukkal,P,1.0,True
+126,Chathannoor,Kollam,Pooyappally,Grama panchayat,all,G02035,Pooyappally,P,1.0,True
+127,Varkala,Thiruvananthapuram,Varkala,Municipality,all,M01004,Varkala  ,C,1.0,True
+127,Varkala,Thiruvananthapuram,Pallikkal,Grama panchayat,all,G01060,Pallikkal,P,1.0,True
+127,Varkala,Thiruvananthapuram,Chemmaruthy,Grama panchayat,all,G01071,Chemmaruthy,P,1.0,True
+127,Varkala,Thiruvananthapuram,Edava,Grama panchayat,all,G01069,Edava,P,1.0,True
+127,Varkala,Thiruvananthapuram,Elakamon,Grama panchayat,all,G01070,Elakamon,P,1.0,True
+127,Varkala,Thiruvananthapuram,Madavoor,Grama panchayat,all,G01059,Madavoor,P,1.0,True
+127,Varkala,Thiruvananthapuram,Navaikulam,Grama panchayat,all,G01058,Navayikulam,P,1.0,True
+127,Varkala,Thiruvananthapuram,Pallickal,Grama panchayat,all,G03054,Pallickal,P,1.0,True
+127,Varkala,Thiruvananthapuram,Vettoor,Grama panchayat,all,G01067,Vettoor,P,1.0,True
+128,Attingal,Thiruvananthapuram,Attingal,Municipality,all,M01003,Attingal   ,C,1.0,True
+128,Attingal,Thiruvananthapuram,Karavaram,Grama panchayat,all,G01054,Karavaram,P,1.0,True
+128,Attingal,Thiruvananthapuram,Kilimanoor,Grama panchayat,all,G01057,Kilimanoor,P,1.0,True
+128,Attingal,Thiruvananthapuram,Nagaroor,Grama panchayat,all,G01055,Nagaroor,P,1.0,True
+128,Attingal,Thiruvananthapuram,Pazhayakunnummel,Grama panchayat,all,G01056,Pazhayakunnummel,P,1.0,True
+128,Attingal,Thiruvananthapuram,Pulimath,Grama panchayat,all,G01053,Pulimath,P,1.0,True
+128,Attingal,Thiruvananthapuram,Vakkom,Grama panchayat,all,G01062,Vakkom,P,1.0,True
+128,Attingal,Thiruvananthapuram,Cherunniyoor,Grama panchayat,all,G01068,Cherunniyoor,P,1.0,True
+128,Attingal,Thiruvananthapuram,Manamboor,Grama panchayat,all,G01072,MANAMBOOR,P,1.0,True
+128,Attingal,Thiruvananthapuram,Ottoor,Grama panchayat,all,G01073,Ottoor,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Anjuthengu,Grama panchayat,all,G01061,Anchuthengu,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Azhoor,Grama panchayat,all,G01031,AZHOOR,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Chirayinkeezhu,Grama panchayat,all,G01063,Chirayinkeezhu,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Kadakkavoor,Grama panchayat,all,G01066,Kadakkavoor,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Mudakkal,Grama panchayat,all,G01065,Mudakkal,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Kadinamkulam,Grama panchayat,all,G01028,KADINAMKULAM,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Mangalapuram,Grama panchayat,all,G01029,MANGALAPURAM,P,1.0,True
+129,Chirayinkeezhu,Thiruvananthapuram,Kizhuvilam,Grama panchayat,all,G01064,Kizhuvilam,P,1.0,True
+130,Nedumangad,Thiruvananthapuram,Nedumangad,Municipality,all,M01002,Nedumangad   ,C,1.0,True
+130,Nedumangad,Thiruvananthapuram,Manikkal,Grama panchayat,all,G01046,Manickal,P,1.0,True
+130,Nedumangad,Thiruvananthapuram,Karakulam,Grama panchayat,all,G01040,Karakulam,P,1.0,True
+130,Nedumangad,Thiruvananthapuram,Andoorkonam,Grama panchayat,all,G01027,ANDOORKONAM,P,1.0,True
+130,Nedumangad,Thiruvananthapuram,Pothencode,Grama panchayat,all,G01030,POTHENCODE,P,1.0,True
+130,Nedumangad,Thiruvananthapuram,Vembayam,Grama panchayat,all,G01042,Vembayam,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Nellanad,Grama panchayat,all,G01047,Nellanad,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Pullampara,Grama panchayat,all,G01048,Pullampara,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Vamanapuram,Grama panchayat,all,G01045,Vamanapuram,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Anad,Grama panchayat,all,G01043,Anadu,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Kallara,Grama panchayat,all,G01051,Kallara,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Nanniyode,Grama panchayat,all,G01049,Nanniyode,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Panavoor,Grama panchayat,all,G01044,Panavoor,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Pangode,Grama panchayat,all,G01052,Pangode,P,1.0,True
+131,Vamanapuram,Thiruvananthapuram,Peringamala,Grama panchayat,all,G01050,Peringammala,P,1.0,True
+132,Kazhakootam,Thiruvananthapuram,Thiruvananthapuram Municipal Corporation,Municipal Corporation,"1-13,30-33,91-101",C01001,Thiruvananthapuram,C,1.0,True
+133,Vattiyoorkavu,Thiruvananthapuram,Thiruvananthapuram Municipal Corporation,Municipal Corporation,"14-29,34-38,41-42,44,87",C01001,Thiruvananthapuram,C,1.0,True
+134,Thiruvananthapuram,Thiruvananthapuram,Thiruvananthapuram Municipal Corporation,Municipal Corporation,"39-40,48-51,70-71,76-86,88-90",C01001,Thiruvananthapuram,C,1.0,True
+135,Nemom,Thiruvananthapuram,Thiruvananthapuram Municipal Corporation,Municipal Corporation,"43,45-47,52-63,68-69,72-75",C01001,Thiruvananthapuram,C,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Aruvikkara,Grama panchayat,all,G01041,Aruvikkara,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Aryanad,Grama panchayat,all,G01035,Aryanad,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Tholicode,Grama panchayat,all,G01039,Tholicode,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Vithura,Grama panchayat,all,G01036,Vithura,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Kuttichal,Grama panchayat,all,G01037,Kuttichal,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Poovachal,Grama panchayat,all,G01034,Poovachal,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Vellanad,Grama panchayat,all,G01033,Vellanad,P,1.0,True
+136,Aruvikkara,Thiruvananthapuram,Uzhamalackal,Grama panchayat,all,G01038,Uzhamalakkal,P,1.0,True
+137,Parassala,Thiruvananthapuram,Amboori,Grama panchayat,all,G01014,Amboori,P,1.0,True
+137,Parassala,Thiruvananthapuram,Aryancode,Grama panchayat,all,G01011,Aryankode,P,1.0,True
+137,Parassala,Thiruvananthapuram,Kallikkad,Grama panchayat,all,G01013,Kallikkadu,P,1.0,True
+137,Parassala,Thiruvananthapuram,Kollayil,Grama panchayat,all,G01009,Kollayil,P,1.0,True
+137,Parassala,Thiruvananthapuram,Kunnathukal,Grama panchayat,all,G01008,Kunnathukal,P,1.0,True
+137,Parassala,Thiruvananthapuram,Ottasekharamangalam,Grama panchayat,all,G01012,Ottasekaramangalam,P,1.0,True
+137,Parassala,Thiruvananthapuram,Parassala,Grama panchayat,all,G01001,Parassala,P,1.0,True
+137,Parassala,Thiruvananthapuram,Perumkadavila,Grama panchayat,all,G01010,Perumkadavila,P,1.0,True
+137,Parassala,Thiruvananthapuram,Vellarada,Grama panchayat,all,G01007,Vellarada,P,1.0,True
+138,Kattakkada,Thiruvananthapuram,Kattakkada,Grama panchayat,all,G01032,Kattakada,P,1.0,True
+138,Kattakkada,Thiruvananthapuram,Malayinkeezhu,Grama panchayat,all,G01023,MALAYINKEEZHU,P,1.0,True
+138,Kattakkada,Thiruvananthapuram,Maranalloor,Grama panchayat,all,G01020,MARANALLUR,P,1.0,True
+138,Kattakkada,Thiruvananthapuram,Pallichal,Grama panchayat,all,G01022,PALLICHAL,P,1.0,True
+138,Kattakkada,Thiruvananthapuram,Vilappil,Grama panchayat,all,G01024,VILAPPIL,P,1.0,True
+138,Kattakkada,Thiruvananthapuram,Vilavoorkal,Grama panchayat,all,G01025,VILAVOORKAL,P,1.0,True
+139,Kovalam,Thiruvananthapuram,Thiruvananthapuram Municipal Corporation,Municipal Corporation,64-67,C01001,Thiruvananthapuram,C,1.0,True
+139,Kovalam,Thiruvananthapuram,Balaramapuram,Grama panchayat,all,G01021,BALARAMAPURAM,P,1.0,True
+139,Kovalam,Thiruvananthapuram,Kalliyoor,Grama panchayat,all,G01026,KALLIYOOR,P,1.0,True
+139,Kovalam,Thiruvananthapuram,Kanjiramkulam,Grama panchayat,all,G01016,Kanjiramkulam,P,1.0,True
+139,Kovalam,Thiruvananthapuram,Karumkulam,Grama panchayat,all,G01017,Karumkulam,P,1.0,True
+139,Kovalam,Thiruvananthapuram,Kottukal,Grama panchayat,all,G01018,Kottukal,P,1.0,True
+139,Kovalam,Thiruvananthapuram,Poovar,Grama panchayat,all,G01006,Poovar,P,1.0,True
+140,Neyyattinkara,Thiruvananthapuram,Neyyattinkara,Municipality,all,M01001,Neyyattinkara   ,C,1.0,True
+140,Neyyattinkara,Thiruvananthapuram,Athiyannur,Grama panchayat,all,G01015,Athiyannoor,P,1.0,True
+140,Neyyattinkara,Thiruvananthapuram,Chenkal,Grama panchayat,all,G01004,Chenkal,P,1.0,True
+140,Neyyattinkara,Thiruvananthapuram,Karode,Grama panchayat,all,G01002,Karode,P,1.0,True
+140,Neyyattinkara,Thiruvananthapuram,Kulathoor,Grama panchayat,all,G01003,Kulathoor,P,1.0,True
+140,Neyyattinkara,Thiruvananthapuram,Thirupuram,Grama panchayat,all,G01005,THIRUPURAM,P,1.0,True

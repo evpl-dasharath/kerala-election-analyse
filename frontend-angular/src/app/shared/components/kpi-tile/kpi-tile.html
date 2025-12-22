@@ -1,0 +1,13 @@
+<div class="flex flex-col">
+    <span class="text-xs text-gray-500 font-medium mb-1">{{ label }}</span>
+    <div class="text-2xl font-bold text-gray-900 tracking-tight">{{ value }}</div>
+    <div class="text-xs flex items-center mt-1 font-medium" *ngIf="subValue" [ngClass]="{
+           'text-green-600': trend === 'up',
+           'text-red-600': trend === 'down',
+           'text-gray-500': trend === 'neutral'
+         }">
+        <span class="material-icons text-[14px] mr-1" *ngIf="trend === 'up'">trending_up</span>
+        <span class="material-icons text-[14px] mr-1" *ngIf="trend === 'down'">trending_down</span>
+        {{ subValue }}
+    </div>
+</div>

@@ -1,0 +1,169 @@
+[
+  {
+    "ac_number": 10,
+    "ac_name": "Azhikode",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Kannur Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-13,54-55",
+        "taluk": "Kannur"
+      },
+      {
+        "name": "Azhikode",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kannur"
+      },
+      {
+        "name": "Chirakkal",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kannur"
+      },
+      {
+        "name": "Narath",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kannur"
+      },
+      {
+        "name": "Pappinisseri",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kannur"
+      },
+      {
+        "name": "Valappattanam",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kannur"
+      }
+    ]
+  },
+  {
+    "ac_number": 11,
+    "ac_name": "Kannur",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Kannur Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "14-53",
+        "taluk": "Kannur"
+      },
+      {
+        "name": "Munderi",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kannur"
+      }
+    ]
+  },
+  {
+    "ac_number": 13,
+    "ac_name": "Thalassery",
+    "district": "Kannur",
+    "local_bodies": [
+      {
+        "name": "Thalassery",
+        "type": "Municipality",
+        "wards": "all",
+        "taluk": "Thalassery"
+      },
+      {
+        "name": "Chokli",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Thalassery"
+      },
+      {
+        "name": "Eranholi",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Thalassery"
+      },
+      {
+        "name": "Kadirur",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Thalassery"
+      },
+      {
+        "name": "New Mahe",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Thalassery"
+      },
+      {
+        "name": "Panniyannur",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Thalassery"
+      }
+    ]
+  },
+  {
+    "ac_number": 26,
+    "ac_name": "Elathur",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Kozhikode Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "1-5,75",
+        "taluk": "Kozhikode"
+      },
+      {
+        "name": "Chelannur",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kozhikode"
+      },
+      {
+        "name": "Kakkodi",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kozhikode"
+      },
+      {
+        "name": "Kakkur",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kozhikode"
+      },
+      {
+        "name": "Kuruvattur",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kozhikode"
+      },
+      {
+        "name": "Nanmanda",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kozhikode"
+      },
+      {
+        "name": "Thalakkulathur",
+        "type": "Grama panchayat",
+        "wards": "all",
+        "taluk": "Kozhikode"
+      }
+    ]
+  },
+  {
+    "ac_number": 27,
+    "ac_name": "Kozhikode North",
+    "district": "Kozhikode",
+    "local_bodies": [
+      {
+        "name": "Kozhikode Municipal Corporation",
+        "type": "Municipal Corporation",
+        "wards": "6-21",
+        "taluk": "Kozhikode"
+      }
+    ]
+  }
+]

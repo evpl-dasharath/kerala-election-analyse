@@ -1,0 +1,31 @@
+<section class="mt-8 mb-16">
+    <ng-container *ngIf="analysis$ | async as analysis; else loading">
+        <div [@slideInUp]>
+            <app-nda-deep-dive [data]="analysis"></app-nda-deep-dive>
+        </div>
+    </ng-container>
+
+    <ng-template #loading>
+        <div class="space-y-6">
+            <div class="flex items-center gap-2 mb-6 border-b border-gray-100 pb-4">
+                <app-skeleton-loader width="24px" height="24px"></app-skeleton-loader>
+                <app-skeleton-loader width="200px" height="24px"></app-skeleton-loader>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="h-64 bg-white rounded-xl p-6 border border-gray-100 flex flex-col gap-4">
+                    <app-skeleton-loader width="100%" height="40px"></app-skeleton-loader>
+                    <app-skeleton-loader width="100%" height="150px"></app-skeleton-loader>
+                </div>
+                <!-- Repeat for other cards -->
+                <div class="h-64 bg-white rounded-xl p-6 border border-gray-100 flex flex-col gap-4">
+                    <app-skeleton-loader width="100%" height="40px"></app-skeleton-loader>
+                    <app-skeleton-loader width="100%" height="150px"></app-skeleton-loader>
+                </div>
+                <div class="h-64 bg-white rounded-xl p-6 border border-gray-100 flex flex-col gap-4">
+                    <app-skeleton-loader width="100%" height="40px"></app-skeleton-loader>
+                    <app-skeleton-loader width="100%" height="150px"></app-skeleton-loader>
+                </div>
+            </div>
+        </div>
+    </ng-template>
+</section>

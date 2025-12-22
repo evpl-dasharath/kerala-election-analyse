@@ -178,6 +178,291 @@ def get_local_bodies(district_code):
     conn.close()
     return jsonify(result)
 
+@app.route('/api/districts/<district_code>/acs', methods=['GET'])
+def get_district_acs(district_code):
+    """Get Assembly Constituencies in a district with alliance vote shares - winner by vote share"""
+    attribute_ind = request.args.get('attribute_ind', 'true').lower() == 'true'
+    conn = get_db_connection()
+    
+    # Get ACs in this district
+    acs = conn.execute('''
+        SELECT ac.ac_code, ac.ac_number, ac.ac_name, ac.district,
+               COUNT(DISTINCT alb.lb_code) as local_body_count
+        FROM assembly_constituencies ac
+        LEFT JOIN ac_local_body_mapping alb ON ac.ac_code = alb.ac_code
+        WHERE LOWER(ac.district) = LOWER((SELECT district_name FROM districts WHERE district_code = ?))
+        GROUP BY ac.ac_code
+        ORDER BY ac.ac_number
+    ''', [district_code]).fetchall()
+    
+    result = []
+    for ac in acs:
+        ac_dict = dict(ac)
+        ac_code = ac_dict['ac_code']
+        
+        # Get ward-level results for this AC
+        ward_results = conn.execute('''
+            SELECT r.ward_code, r.party_code, r.votes, r.is_winner
+            FROM ward_ac_mapping wam
+            JOIN results r ON wam.ward_code = r.ward_code
+            WHERE wam.ac_code = ?
+        ''', [ac_code]).fetchall()
+        
+        # Group by ward for IND attribution
+        wards = {}
+        for row in ward_results:
+            ward_code = row['ward_code']
+            if ward_code not in wards:
+                wards[ward_code] = []
+            wards[ward_code].append(dict(row))
+        
+        # Track votes - IND separate from OTH parties
+        alliance_votes = {'LDF': 0, 'UDF': 0, 'NDA': 0}
+        alliance_seats = {'LDF': 0, 'UDF': 0, 'NDA': 0, 'OTH': 0}
+        oth_party_votes = {}  # Per-party votes for OTH
+        ind_votes = 0
+        total_votes = 0
+        total_wards = 0
+        
+        for ward_code, candidates in wards.items():
+            total_wards += 1
+            ward_total = sum(c['votes'] or 0 for c in candidates)
+            total_votes += ward_total
+            
+            # Check for IND attribution
+            alliances_present = set()
+            winner = None
+            for c in candidates:
+                alliance = get_party_alliance(c['party_code'])
+                if alliance in {'UDF', 'LDF', 'NDA'}:
+                    alliances_present.add(alliance)
+                if c['is_winner']:
+                    winner = c
+            
+            missing = {'UDF', 'LDF', 'NDA'} - alliances_present
+            ward_ind_attr = None
+            if attribute_ind and len(missing) == 1:
+                if winner and winner['party_code'] == 'IND':
+                    if ward_total > 0 and (winner['votes'] or 0) / ward_total > 0.10:
+                        ward_ind_attr = list(missing)[0]
+            
+            for c in candidates:
+                party = c['party_code']
+                votes = c['votes'] or 0
+                alliance = get_party_alliance(party)
+                
+                if alliance in {'LDF', 'UDF', 'NDA'}:
+                    alliance_votes[alliance] += votes
+                    if c['is_winner']:
+                        alliance_seats[alliance] += 1
+                elif party == 'IND':
+                    ind_votes += votes
+                    if ward_ind_attr and c['is_winner']:
+                        alliance_votes[ward_ind_attr] += votes
+                        alliance_seats[ward_ind_attr] += 1
+                    elif c['is_winner']:
+                        alliance_seats['OTH'] += 1
+                else:
+                    # OTH party
+                    if party not in oth_party_votes:
+                        oth_party_votes[party] = 0
+                    oth_party_votes[party] += votes
+                    if c['is_winner']:
+                        alliance_seats['OTH'] += 1
+        
+        # Calculate vote shares for display
+        oth_total_votes = sum(oth_party_votes.values())
+        alliance_summary = {}
+        for a_name in ['LDF', 'UDF', 'NDA']:
+            alliance_summary[a_name] = {
+                'seats': alliance_seats[a_name],
+                'votes': alliance_votes[a_name],
+                'vote_share': round(alliance_votes[a_name] / total_votes * 100, 1) if total_votes > 0 else 0
+            }
+        # OTH includes small parties (not IND)
+        alliance_summary['OTH'] = {
+            'seats': alliance_seats['OTH'],
+            'votes': oth_total_votes,
+            'vote_share': round(oth_total_votes / total_votes * 100, 1) if total_votes > 0 else 0
+        }
+        
+        # Determine winner by VOTE SHARE (not seats)
+        # LDF/UDF/NDA compete with their totals, OTH parties compete individually
+        candidates_for_win = [
+            ('LDF', alliance_votes['LDF']),
+            ('UDF', alliance_votes['UDF']),
+            ('NDA', alliance_votes['NDA']),
+        ]
+        for party, votes in oth_party_votes.items():
+            candidates_for_win.append(('OTH', votes))
+        
+        candidates_for_win.sort(key=lambda x: -x[1])
+        winning_alliance = candidates_for_win[0][0] if candidates_for_win and candidates_for_win[0][1] > 0 else None
+        
+        ac_dict['total_wards'] = total_wards
+        ac_dict['total_votes'] = total_votes
+        ac_dict['alliances'] = alliance_summary
+        ac_dict['winning_alliance'] = winning_alliance
+        
+        result.append(ac_dict)
+    
+    conn.close()
+    return jsonify(result)
+
+
+@app.route('/api/ac-stats', methods=['GET'])
+def get_ac_stats():
+    """Get statewide AC-level statistics - alliance wins by vote share, IND separate from OTH"""
+    attribute_ind = request.args.get('attribute_ind', 'true').lower() == 'true'
+    
+    conn = get_db_connection()
+    
+    # Get all ACs
+    acs = conn.execute('''
+        SELECT ac.ac_code, ac.ac_number, ac.ac_name, ac.district
+        FROM assembly_constituencies ac
+        ORDER BY ac.ac_number
+    ''').fetchall()
+    
+    # Track wins by vote share (LDF/UDF/NDA can win, OTH party can win, IND cannot win as a bloc)
+    alliance_wins = {'LDF': 0, 'UDF': 0, 'NDA': 0, 'OTH': 0}
+    nda_performance = {
+        'won': 0,
+        'second_place': 0,
+        'close_third': 0,
+        'vote_share_30_plus': 0,
+        'vote_share_25_plus': 0
+    }
+    
+    for ac in acs:
+        ac_code = ac['ac_code']
+        
+        # Get ALL ward-level results for this AC
+        ward_results = conn.execute('''
+            SELECT r.ward_code, r.party_code, r.votes, r.is_winner
+            FROM ward_ac_mapping wam
+            JOIN results r ON wam.ward_code = r.ward_code
+            WHERE wam.ac_code = ?
+        ''', [ac_code]).fetchall()
+        
+        # Group by ward for IND attribution
+        wards = {}
+        for row in ward_results:
+            ward_code = row['ward_code']
+            if ward_code not in wards:
+                wards[ward_code] = []
+            wards[ward_code].append(dict(row))
+        
+        # Track votes by category:
+        # - LDF/UDF/NDA: alliance total votes
+        # - OTH_parties: per-party votes (small parties, not IND)
+        # - IND: total IND votes (shown but can't win)
+        alliance_votes = {'LDF': 0, 'UDF': 0, 'NDA': 0}
+        oth_party_votes = {}  # {party_code: votes}
+        ind_votes = 0
+        total_votes = 0
+        
+        for ward_code, candidates in wards.items():
+            ward_total_votes = sum(c['votes'] or 0 for c in candidates)
+            total_votes += ward_total_votes
+            
+            # Check for IND attribution
+            alliances_present = set()
+            winner = None
+            for c in candidates:
+                party = c['party_code']
+                alliance = get_party_alliance(party)
+                if alliance in {'UDF', 'LDF', 'NDA'}:
+                    alliances_present.add(alliance)
+                if c['is_winner']:
+                    winner = c
+            
+            major_alliances = {'UDF', 'LDF', 'NDA'}
+            missing_alliances = major_alliances - alliances_present
+            
+            ward_ind_attribution = None
+            if attribute_ind and len(missing_alliances) == 1:
+                missing_alliance = list(missing_alliances)[0]
+                if winner and winner['party_code'] == 'IND':
+                    if ward_total_votes > 0 and (winner['votes'] or 0) / ward_total_votes > 0.10:
+                        ward_ind_attribution = missing_alliance
+            
+            # Aggregate votes
+            for c in candidates:
+                party = c['party_code']
+                votes = c['votes'] or 0
+                alliance = get_party_alliance(party)
+                
+                if alliance in {'LDF', 'UDF', 'NDA'}:
+                    alliance_votes[alliance] += votes
+                elif party == 'IND':
+                    # IND votes tracked separately - can't be totaled for winning
+                    ind_votes += votes
+                    # But if attributed, also add to that alliance
+                    if ward_ind_attribution and c['is_winner']:
+                        alliance_votes[ward_ind_attribution] += votes
+                else:
+                    # Small OTH party - track per-party
+                    if party not in oth_party_votes:
+                        oth_party_votes[party] = 0
+                    oth_party_votes[party] += votes
+        
+        if total_votes == 0:
+            continue
+        
+        # Determine winner by VOTE SHARE (First Past the Post)
+        # Candidates for winning: LDF, UDF, NDA, or any single OTH party
+        candidates_for_win = []
+        
+        # Add major alliances
+        for alliance in ['LDF', 'UDF', 'NDA']:
+            candidates_for_win.append((alliance, alliance_votes[alliance]))
+        
+        # Add OTH parties (each can win individually)
+        for party, votes in oth_party_votes.items():
+            candidates_for_win.append(('OTH', votes))  # Track as OTH category
+        
+        # NOTE: IND votes are NOT added as a candidate for winning
+        
+        # Sort by votes to find winner
+        candidates_for_win.sort(key=lambda x: -x[1])
+        
+        if candidates_for_win and candidates_for_win[0][1] > 0:
+            winning_alliance = candidates_for_win[0][0]
+            alliance_wins[winning_alliance] += 1
+        
+        # NDA Performance (using vote share)
+        nda_vote_share = (alliance_votes['NDA'] / total_votes * 100) if total_votes > 0 else 0
+        
+        # Find NDA's rank among major alliances + OTH parties
+        nda_rank = next((i+1 for i, (name, votes) in enumerate(candidates_for_win) if name == 'NDA'), 4)
+        
+        if nda_rank == 1:
+            nda_performance['won'] += 1
+        elif nda_rank == 2:
+            nda_performance['second_place'] += 1
+        elif nda_rank == 3:
+            # Close 3rd: within 5% of winner
+            winner_share = (candidates_for_win[0][1] / total_votes * 100) if total_votes > 0 else 0
+            if winner_share - nda_vote_share <= 5:
+                nda_performance['close_third'] += 1
+        
+        # Vote share tiers
+        if nda_vote_share >= 30:
+            nda_performance['vote_share_30_plus'] += 1
+        if nda_vote_share >= 25:
+            nda_performance['vote_share_25_plus'] += 1
+    
+    conn.close()
+    return jsonify({
+        'alliance_wins': alliance_wins,
+        'nda_performance': nda_performance,
+        'total_acs': len(acs)
+    })
+
+
+
+
 @app.route('/api/local-bodies/<lb_code>/results', methods=['GET'])
 def get_local_body_results(lb_code):
     """Get aggregated results for a local body with independent attribution"""
@@ -1089,6 +1374,241 @@ def compare_elections():
     return jsonify({
         'message': 'Historical comparison not yet implemented',
         'ward_code': ward_code
+    })
+
+# ===================== AC MAPPING VIEWER ENDPOINTS =====================
+
+@app.route('/api/acs', methods=['GET'])
+def get_all_acs():
+    """Get all Assembly Constituencies with their mapping status"""
+    conn = get_db_connection()
+    
+    # Get all ACs with local body count and ward count
+    acs = conn.execute('''
+        SELECT 
+            ac.ac_code,
+            ac.ac_number,
+            ac.ac_name,
+            ac.district,
+            COUNT(DISTINCT alb.lb_code) as local_body_count,
+            COALESCE(SUM(
+                CASE WHEN alb.is_complete = 1 THEN 
+                    (SELECT total_wards FROM local_bodies WHERE lb_code = alb.lb_code)
+                ELSE
+                    (SELECT COUNT(*) FROM ward_ac_mapping WHERE ac_code = ac.ac_code AND lb_code = alb.lb_code)
+                END
+            ), 0) as mapped_wards
+        FROM assembly_constituencies ac
+        LEFT JOIN ac_local_body_mapping alb ON ac.ac_code = alb.ac_code
+        GROUP BY ac.ac_code
+        ORDER BY ac.ac_number
+    ''').fetchall()
+    
+    conn.close()
+    return jsonify([dict(row) for row in acs])
+
+
+@app.route('/api/acs/<ac_code>/local-bodies', methods=['GET'])
+def get_ac_local_bodies(ac_code):
+    """Get local bodies mapped to an AC with their ward status"""
+    conn = get_db_connection()
+    
+    # Get AC details
+    ac = conn.execute('''
+        SELECT * FROM assembly_constituencies WHERE ac_code = ?
+    ''', [ac_code]).fetchone()
+    
+    if not ac:
+        conn.close()
+        return jsonify({'error': 'AC not found'}), 404
+    
+    # Get local bodies with ward mapping details
+    local_bodies = conn.execute('''
+        SELECT 
+            alb.lb_code,
+            alb.lb_name,
+            alb.lb_type,
+            alb.wards_included,
+            alb.is_complete,
+            lb.total_wards,
+            (SELECT COUNT(*) FROM ward_ac_mapping wam 
+             WHERE wam.ac_code = alb.ac_code AND wam.lb_code = alb.lb_code) as mapped_ward_count
+        FROM ac_local_body_mapping alb
+        LEFT JOIN local_bodies lb ON alb.lb_code = lb.lb_code
+        WHERE alb.ac_code = ?
+        ORDER BY alb.lb_type, alb.lb_name
+    ''', [ac_code]).fetchall()
+    
+    conn.close()
+    
+    result = {
+        'ac': dict(ac),
+        'local_bodies': []
+    }
+    
+    for lb in local_bodies:
+        lb_dict = dict(lb)
+        # Determine if partial (needs ward drill-down)
+        lb_dict['is_partial'] = not lb_dict['is_complete'] and lb_dict['wards_included'] != 'all'
+        result['local_bodies'].append(lb_dict)
+    
+    return jsonify(result)
+
+
+@app.route('/api/acs/<ac_code>/local-bodies/<lb_code>/wards', methods=['GET'])
+def get_ac_lb_wards(ac_code, lb_code):
+    """Get specific wards mapped to an AC from a local body"""
+    conn = get_db_connection()
+    
+    # Get ward mappings
+    wards = conn.execute('''
+        SELECT 
+            wam.ward_code,
+            wam.ward_number,
+            w.ward_name
+        FROM ward_ac_mapping wam
+        LEFT JOIN wards w ON wam.ward_code = w.ward_code
+        WHERE wam.ac_code = ? AND wam.lb_code = ?
+        ORDER BY wam.ward_number
+    ''', [ac_code, lb_code]).fetchall()
+    
+    # Get local body info
+    lb_info = conn.execute('''
+        SELECT lb_name, lb_type, wards_included 
+        FROM ac_local_body_mapping 
+        WHERE ac_code = ? AND lb_code = ?
+    ''', [ac_code, lb_code]).fetchone()
+    
+    conn.close()
+    
+    return jsonify({
+        'lb_info': dict(lb_info) if lb_info else None,
+        'wards': [dict(w) for w in wards]
+    })
+
+
+@app.route('/api/acs/<ac_code>/results', methods=['GET'])
+def get_ac_results(ac_code):
+    """Get aggregated election results for all local bodies mapped to an AC"""
+    conn = get_db_connection()
+    
+    # Get AC info
+    ac = conn.execute('''
+        SELECT ac_code, ac_number, ac_name, district 
+        FROM assembly_constituencies 
+        WHERE ac_code = ?
+    ''', [ac_code]).fetchone()
+    
+    if not ac:
+        conn.close()
+        return jsonify({'error': 'AC not found'}), 404
+    
+    # Get all wards mapped to this AC with their results
+    results_query = '''
+        SELECT 
+            wam.lb_code,
+            lb.lb_name,
+            lb.lb_type,
+            wam.ward_code,
+            r.party_code,
+            r.votes,
+            r.is_winner
+        FROM ward_ac_mapping wam
+        JOIN local_bodies lb ON wam.lb_code = lb.lb_code
+        LEFT JOIN results r ON wam.ward_code = r.ward_code
+        WHERE wam.ac_code = ?
+    '''
+    rows = conn.execute(results_query, [ac_code]).fetchall()
+    conn.close()
+    
+    # Aggregate results
+    lb_data = {}
+    total_votes = 0
+    alliance_totals = {'LDF': {'votes': 0, 'seats': 0}, 'UDF': {'votes': 0, 'seats': 0}, 
+                       'NDA': {'votes': 0, 'seats': 0}, 'OTH': {'votes': 0, 'seats': 0}}
+    
+    for row in rows:
+        lb_code = row['lb_code']
+        party = row['party_code'] or 'OTH'
+        votes = row['votes'] or 0
+        is_winner = row['is_winner'] or 0
+        
+        # Determine alliance
+        alliance = get_party_alliance(party)
+        
+        # Initialize LB if not exists
+        if lb_code not in lb_data:
+            lb_data[lb_code] = {
+                'lb_code': lb_code,
+                'lb_name': row['lb_name'],
+                'lb_type': row['lb_type'],
+                'wards': set(),
+                'alliances': {'LDF': {'votes': 0, 'seats': 0}, 'UDF': {'votes': 0, 'seats': 0},
+                              'NDA': {'votes': 0, 'seats': 0}, 'OTH': {'votes': 0, 'seats': 0}}
+            }
+        
+        # Track ward
+        if row['ward_code']:
+            lb_data[lb_code]['wards'].add(row['ward_code'])
+        
+        # Aggregate votes and seats
+        if votes:
+            lb_data[lb_code]['alliances'][alliance]['votes'] += votes
+            alliance_totals[alliance]['votes'] += votes
+            total_votes += votes
+        
+        if is_winner:
+            lb_data[lb_code]['alliances'][alliance]['seats'] += 1
+            alliance_totals[alliance]['seats'] += 1
+    
+    # Calculate vote shares and format response
+    total_wards = sum(len(lb['wards']) for lb in lb_data.values())
+    total_seats = sum(a['seats'] for a in alliance_totals.values())
+    
+    summary_alliances = []
+    for name in ['LDF', 'UDF', 'NDA', 'OTH']:
+        data = alliance_totals[name]
+        summary_alliances.append({
+            'name': name,
+            'seats': data['seats'],
+            'votes': data['votes'],
+            'vote_share': round(data['votes'] / total_votes * 100, 1) if total_votes > 0 else 0
+        })
+    
+    # Format local bodies
+    local_bodies = []
+    for lb in lb_data.values():
+        lb_total_votes = sum(a['votes'] for a in lb['alliances'].values())
+        lb_total_seats = sum(a['seats'] for a in lb['alliances'].values())
+        
+        # Determine winner alliance
+        winner_alliance = max(lb['alliances'].items(), key=lambda x: x[1]['seats'])[0] if lb_total_seats > 0 else None
+        
+        local_bodies.append({
+            'lb_code': lb['lb_code'],
+            'lb_name': lb['lb_name'],
+            'lb_type': lb['lb_type'],
+            'total_wards': len(lb['wards']),
+            'winner_alliance': winner_alliance,
+            'alliances': [
+                {'name': name, 'seats': lb['alliances'][name]['seats'], 
+                 'votes': lb['alliances'][name]['votes'],
+                 'vote_share': round(lb['alliances'][name]['votes'] / lb_total_votes * 100, 1) if lb_total_votes > 0 else 0}
+                for name in ['LDF', 'UDF', 'NDA', 'OTH']
+            ]
+        })
+    
+    # Sort by total wards desc
+    local_bodies.sort(key=lambda x: x['total_wards'], reverse=True)
+    
+    return jsonify({
+        'ac': dict(ac),
+        'summary': {
+            'total_wards': total_wards,
+            'total_votes': total_votes,
+            'alliances': summary_alliances
+        },
+        'local_bodies': local_bodies
     })
 
 if __name__ == '__main__':

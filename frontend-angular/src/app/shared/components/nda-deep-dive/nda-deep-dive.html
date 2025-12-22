@@ -1,0 +1,39 @@
+<div class="space-y-6 p-6 rounded-2xl border transition-colors duration-300"
+    [ngClass]="[colors.bgTranslucent, colors.borderLight]">
+
+    <!-- Section Header -->
+    <div class="flex items-center gap-2 mb-2 border-b pb-4" [ngClass]="colors.borderMedium">
+        <span class="material-icons" [ngClass]="colors.textMain">analytics</span>
+        <h2 class="text-lg font-black text-gray-800 uppercase tracking-wider">{{ data.title }}</h2>
+    </div>
+
+    <!-- TOP ROW: Ward Performance (Left) | Local Body Presence (Right) -->
+    <!-- Responsive: Stack on small screens, 2 cols on large screens -->
+    <!-- TOP ROW: Ward Performance (Left) | Local Body Presence (Right) -->
+    <!-- Responsive: Stack on small screens, 60/40 split on large screens -->
+    <div class="grid grid-cols-1 xl:grid-cols-5 gap-6">
+
+        <!-- LEFT: Ward Performance Section (Wider - 60%) -->
+        <div class="h-full xl:col-span-3">
+            <app-nda-ward-performance-card [stats]="data.metrics.wardPerformance"
+                [voteShareDistribution]="data.metrics.voteShareDistribution" [alliance]="data.alliance"
+                class="h-full block">
+            </app-nda-ward-performance-card>
+        </div>
+
+        <!-- RIGHT: Local Body Presence Section (Narrower - 40%) -->
+        <div class="h-full xl:col-span-2">
+            <app-nda-local-body-presence-card [stats]="data.metrics.localBodyPresence" [alliance]="data.alliance"
+                class="h-full block">
+            </app-nda-local-body-presence-card>
+        </div>
+    </div>
+
+    <!-- BOTTOM ROW: Replacement Analysis -->
+    <div>
+        <app-nda-replacement-analysis-card [replacementAnalysis]="data.metrics.replacementAnalysis"
+            [alliance]="data.alliance">
+        </app-nda-replacement-analysis-card>
+    </div>
+
+</div>

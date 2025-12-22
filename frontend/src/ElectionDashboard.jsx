@@ -127,6 +127,11 @@ function ElectionDashboard() {
     const [attributeInd, setAttributeInd] = useState(true);
     // LB-specific NDA stats
     const [lbNdaStats, setLbNdaStats] = useState(null);
+    // AC Data for district
+    const [districtACs, setDistrictACs] = useState([]);
+    const [selectedAC, setSelectedAC] = useState(null);
+    // Statewide AC stats
+    const [acStats, setAcStats] = useState(null);
 
     // Initial Load
     useEffect(() => {
@@ -163,8 +168,22 @@ function ElectionDashboard() {
                     setLocalBodies(filtered);
                 })
                 .catch(err => console.error(err));
+
+            // Fetch ACs for this district
+            if (tier === 'AC') {
+                fetch(`${API_BASE}/districts/${selectedDistrict.district_code}/acs?attribute_ind=${attributeInd}`)
+                    .then(res => res.json())
+                    .then(data => setDistrictACs(data))
+                    .catch(err => console.error(err));
+
+                // Fetch statewide AC stats
+                fetch(`${API_BASE}/ac-stats?attribute_ind=${attributeInd}`)
+                    .then(res => res.json())
+                    .then(data => setAcStats(data))
+                    .catch(err => console.error(err));
+            }
         }
-    }, [selectedDistrict, tier]);
+    }, [selectedDistrict, tier, attributeInd]);
 
     useEffect(() => {
         if (selectedLB) {
@@ -258,7 +277,7 @@ function ElectionDashboard() {
 
                 <div className="px-6 mb-4">
                     <div className="flex bg-white border border-rust/10 rounded-xl p-1 shadow-sm">
-                        {['All', 'Rural', 'Urban'].map(t => (
+                        {['All', 'Rural', 'Urban', 'AC'].map(t => (
                             <button
                                 key={t}
                                 onClick={() => setTier(t)}
@@ -463,7 +482,7 @@ function ElectionDashboard() {
                                 <div className="flex items-center justify-between p-5 border-b border-slate-100">
                                     <h2 className="text-lg font-black text-rust uppercase tracking-tight">{selectedDistrict.district_name}</h2>
                                     <div className="flex bg-rust/5 p-1 rounded-xl">
-                                        {['All', 'Rural', 'Urban'].map(t => (
+                                        {['All', 'Rural', 'Urban', 'AC'].map(t => (
                                             <button
                                                 key={t}
                                                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all ${tier === t ? 'bg-rust text-white shadow-md shadow-rust/20' : 'text-slate-500 hover:text-rust'}`}
@@ -668,9 +687,118 @@ function ElectionDashboard() {
                                         </div>
                                     </div>
 
+                                ) : tier === 'AC' ? (
+                                    /* AC Tab - Two Column Layout */
+                                    <div className="flex-1 flex gap-4 p-4 overflow-hidden">
+                                        {/* Left Column - AC List */}
+                                        <div className="flex-1 overflow-y-auto space-y-2 custom-scrollbar">
+                                            {districtACs.length === 0 ? (
+                                                <div className="text-center text-slate-400 py-8 text-sm">No Assembly Constituencies found</div>
+                                            ) : districtACs.map(ac => {
+                                                const winColor = ALLIANCES[ac.winning_alliance]?.color || '#6b7280';
+                                                const hasData = ac.total_wards > 0;
+                                                return (
+                                                    <button
+                                                        key={ac.ac_code}
+                                                        className={`w-full flex flex-col p-4 border rounded-xl transition-all text-left group ${selectedAC?.ac_code === ac.ac_code
+                                                            ? 'bg-rust/5 border-rust ring-1 ring-rust/20'
+                                                            : 'bg-white border-rust/10 hover:border-rust/30 hover:shadow-md'
+                                                            }`}
+                                                        onClick={() => setSelectedAC(ac)}
+                                                        style={hasData ? { borderLeft: `4px solid ${winColor}` } : {}}
+                                                    >
+                                                        <div className="flex justify-between items-center mb-2 w-full">
+                                                            <div className="flex items-center gap-2">
+                                                                <span className="text-xs font-black text-rust bg-rust/10 px-2 py-0.5 rounded">{ac.ac_number}</span>
+                                                                <span className="font-semibold text-slate-800 text-sm">{ac.ac_name}</span>
+                                                            </div>
+                                                            <span className="px-2 py-0.5 bg-slate-100 text-slate-500 rounded-full text-[10px] font-bold">{ac.total_wards} wards</span>
+                                                        </div>
+                                                        {/* Vote Share Bars */}
+                                                        {hasData && (
+                                                            <div className="space-y-1.5 w-full">
+                                                                {['LDF', 'UDF', 'NDA', 'OTH'].map(a => {
+                                                                    const data = ac.alliances?.[a];
+                                                                    if (!data || data.vote_share === 0) return null;
+                                                                    return (
+                                                                        <div key={a} className="flex items-center gap-2">
+                                                                            <span className="text-[10px] font-bold w-8" style={{ color: ALLIANCES[a].color }}>{a}</span>
+                                                                            <div className="flex-1 h-2 bg-slate-100 rounded-full overflow-hidden">
+                                                                                <div className="h-full rounded-full" style={{ width: `${data.vote_share}%`, backgroundColor: ALLIANCES[a].color }} />
+                                                                            </div>
+                                                                            <span className="text-[10px] font-bold text-slate-600 w-10 text-right">{data.vote_share}%</span>
+                                                                            <span className="text-[9px] text-slate-400 w-8">{data.seats}</span>
+                                                                        </div>
+                                                                    );
+                                                                })}
+                                                            </div>
+                                                        )}
+                                                        <div className="mt-2 text-[10px] text-slate-400">{ac.local_body_count} Local Bodies</div>
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+
+                                        {/* Right Column - AC Overview Card */}
+                                        <div className="w-80 flex-shrink-0 overflow-y-auto custom-scrollbar space-y-4">
+                                            {/* ACs Won by Alliance */}
+                                            <div className="bg-white rounded-xl border border-slate-100 p-4 shadow-sm">
+                                                <h3 className="text-[10px] uppercase tracking-widest text-rust font-bold mb-3">ACs Won by Alliance</h3>
+                                                <div className="grid grid-cols-2 gap-2">
+                                                    {['LDF', 'UDF', 'NDA', 'OTH'].map(a => (
+                                                        <div key={a} className="bg-slate-50 rounded-lg p-3 text-center border-l-4" style={{ borderColor: ALLIANCES[a].color }}>
+                                                            <div className="text-2xl font-black" style={{ color: ALLIANCES[a].color }}>{acStats?.alliance_wins?.[a] || 0}</div>
+                                                            <div className="text-[10px] font-bold text-slate-500 uppercase">{a}</div>
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                                <div className="mt-2 text-center text-[10px] text-slate-400">
+                                                    Total: {acStats?.total_acs || 0} Assembly Constituencies
+                                                </div>
+                                            </div>
+
+                                            {/* NDA Performance */}
+                                            <div className="bg-gradient-to-br from-orange-50 to-amber-50 rounded-xl border border-orange-200 p-4 shadow-sm">
+                                                <div className="flex items-center gap-2 mb-3">
+                                                    <div className="w-6 h-6 rounded-lg bg-orange-500 flex items-center justify-center">
+                                                        <span className="text-white text-[9px] font-black">NDA</span>
+                                                    </div>
+                                                    <h3 className="text-xs font-black text-orange-700">AC Performance</h3>
+                                                </div>
+                                                <div className="space-y-2">
+                                                    {/* Won */}
+                                                    <div className="bg-white/80 rounded-lg p-3 border border-orange-100 flex justify-between items-center">
+                                                        <span className="text-[10px] font-bold text-slate-600 uppercase">NDA Won</span>
+                                                        <span className="text-xl font-black text-orange-600">{acStats?.nda_performance?.won || 0}</span>
+                                                    </div>
+                                                    {/* 2nd Place */}
+                                                    <div className="bg-white/80 rounded-lg p-3 border border-slate-200 flex justify-between items-center">
+                                                        <span className="text-[10px] font-bold text-slate-600 uppercase">2nd Place</span>
+                                                        <span className="text-xl font-black text-slate-500">{acStats?.nda_performance?.second_place || 0}</span>
+                                                    </div>
+                                                    {/* Close 3rd */}
+                                                    <div className="bg-white/80 rounded-lg p-3 border border-amber-200 flex justify-between items-center">
+                                                        <span className="text-[10px] font-bold text-slate-600 uppercase">Close 3rd</span>
+                                                        <span className="text-xl font-black text-amber-500">{acStats?.nda_performance?.close_third || 0}</span>
+                                                    </div>
+                                                    {/* 30%+ */}
+                                                    <div className="bg-white/80 rounded-lg p-3 border border-orange-100 flex justify-between items-center">
+                                                        <span className="text-[10px] font-bold text-slate-600 uppercase">30%+ Vote Share</span>
+                                                        <span className="text-xl font-black text-orange-500">{acStats?.nda_performance?.vote_share_30_plus || 0}</span>
+                                                    </div>
+                                                    {/* 25%+ */}
+                                                    <div className="bg-white/80 rounded-lg p-3 border border-yellow-200 flex justify-between items-center">
+                                                        <span className="text-[10px] font-bold text-slate-600 uppercase">25%+ Vote Share</span>
+                                                        <span className="text-xl font-black text-yellow-600">{acStats?.nda_performance?.vote_share_25_plus || 0}</span>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
                                 ) : (
                                     /* Local Bodies List (when tier is Rural or Urban) */
                                     <div className="flex-1 overflow-y-auto p-4 space-y-2 custom-scrollbar">
+
                                         {localBodies.length === 0 ? (
                                             <div className="text-center text-slate-400 py-8 text-sm">No {tier.toLowerCase()} local bodies found</div>
                                         ) : localBodies.map(lb => {
