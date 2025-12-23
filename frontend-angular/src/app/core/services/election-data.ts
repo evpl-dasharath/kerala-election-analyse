@@ -14,6 +14,8 @@ export class ElectionDataService {
 
   // Cache expensive calls
   private detailedStatsCache$: Observable<DeepDiveDTO> | null = null;
+  // Cache for alliance-specific deep dive (LDF, UDF, NDA)
+  private allianceDeepDiveCache = new Map<string, Observable<DeepDiveAnalysis>>();
 
   constructor() { }
 
@@ -58,8 +60,8 @@ export class ElectionDataService {
   }
 
   getDistricts(): Observable<{ name: string, code: string }[]> {
-    // ... existing implementation ...
-    return this.http.get<DistrictStatsDTO[]>(`${this.apiUrl}/districts/`).pipe(
+    // Use lightweight endpoint for sidebar (no stats computation)
+    return this.http.get<{ code: string, name: string, number: number }[]>(`${this.apiUrl}/districts-list/`).pipe(
       map(districts => districts.map(d => ({
         name: d.name,
         code: d.code
@@ -135,8 +137,10 @@ export class ElectionDataService {
         const ndaMetrics = {
           wardPerformance: {
             won: dd.seats_won || 0,
+            closeSecond: dd.seats_close_second || 0,
             secondPlace: dd.seats_second || 0,
-            closeThird: dd.seats_third || 0
+            closeThird: dd.seats_close_third || 0,
+            third: dd.seats_third || 0
           },
           voteShareDistribution: [
             { range: '50%+', count: dd.vote_share_50_plus || 0 },
@@ -173,27 +177,136 @@ export class ElectionDataService {
     );
   }
 
+  // Keep old method for backwards compatibility - uses cached call for NDA
   getDeepDiveAnalysis(): Observable<DeepDiveAnalysis> {
+    // For NDA, use the already-cached getDetailedStats() call (shared with getStateOverview)
     return this.getDetailedStats().pipe(
       map(data => {
-        // Map backend snake_case to frontend model
-        // The backend returns 'nda_deep_dive' which likely matches the structure but check keys
-        // Assuming backend returns matching keys for now, adjusting if needed.
-        const deepDive = data.nda_deep_dive;
+        const dd = data.nda_deep_dive;
+        return this.mapDeepDiveResponse(dd, 'NDA');
+      })
+    );
+  }
+
+  // Helper to map backend response to frontend model
+  private mapDeepDiveResponse(dd: any, alliance: string): DeepDiveAnalysis {
+    // Build replacement analysis dynamically based on selected alliance
+    // Show which OTHER alliances are being displaced by this alliance
+    const pushedLdf = dd?.pushed_ldf_out || 0;
+    const pushedUdf = dd?.pushed_udf_out || 0;
+    const pushedNda = dd?.pushed_nda_out || 0;
+    const threeWay = dd?.three_way_fight || 0;
+
+    // Total displacement events (sum of all when target alliance is in top 2)
+    const totalDisplacement = pushedLdf + pushedUdf + pushedNda + threeWay;
+
+    const replacementAnalysis = [];
+    if (alliance !== 'LDF') {
+      const pct = totalDisplacement > 0 ? Math.round((pushedLdf / totalDisplacement) * 100) : 0;
+      replacementAnalysis.push({ category: 'LDF', count: pushedLdf, percentage: pct });
+    }
+    if (alliance !== 'UDF') {
+      const pct = totalDisplacement > 0 ? Math.round((pushedUdf / totalDisplacement) * 100) : 0;
+      replacementAnalysis.push({ category: 'UDF', count: pushedUdf, percentage: pct });
+    }
+    if (alliance !== 'NDA') {
+      const pct = totalDisplacement > 0 ? Math.round((pushedNda / totalDisplacement) * 100) : 0;
+      replacementAnalysis.push({ category: 'NDA', count: pushedNda, percentage: pct });
+    }
+    const threeWayPct = totalDisplacement > 0 ? Math.round((threeWay / totalDisplacement) * 100) : 0;
+    replacementAnalysis.push({ category: '3-way Fight', count: threeWay, percentage: threeWayPct });
+
+    return {
+      title: `${alliance} Deep Dive Analysis`,
+      alliance: alliance,
+      metrics: {
+        wardPerformance: {
+          won: dd?.seats_won || 0,
+          closeSecond: dd?.seats_close_second || 0,
+          secondPlace: dd?.seats_second || 0,
+          closeThird: dd?.seats_close_third || 0,
+          third: dd?.seats_third || 0
+        },
+        voteShareDistribution: [
+          { range: '50%+', count: dd?.vote_share_50_plus || 0 },
+          { range: '40 - 49%', count: dd?.vote_share_40_49 || 0 },
+          { range: '30 - 39%', count: dd?.vote_share_30_39 || 0 },
+          { range: '20 - 29%', count: dd?.vote_share_20_29 || 0 },
+          { range: '10 - 19%', count: dd?.vote_share_10_19 || 0 },
+          { range: '< 10%', count: dd?.vote_share_below_10 || 0 }
+        ],
+        replacementAnalysis: replacementAnalysis,
+        localBodyPresence: {
+          leading: dd?.bodies_number_one || 0,
+          runnerUp: dd?.bodies_second || 0,
+          major: dd?.bodies_major || 0,
+          minor: dd?.bodies_minor || 0,
+          hadRepresentation: dd?.bodies_rep || 0,
+          noRepresentation: dd?.bodies_no_rep || 0
+        }
+      }
+    };
+  }
+
+  // New generic method for any alliance (CACHED per alliance)
+  getDeepDiveForAlliance(alliance: string): Observable<DeepDiveAnalysis> {
+    // For NDA, use the already-cached getDetailedStats() call (shared with getStateOverview)
+    if (alliance === 'NDA') {
+      return this.getDetailedStats().pipe(
+        map(data => this.mapDeepDiveResponse(data.nda_deep_dive, 'NDA'))
+      );
+    }
+
+    // For LDF/UDF, check cache first
+    if (this.allianceDeepDiveCache.has(alliance)) {
+      return this.allianceDeepDiveCache.get(alliance)!;
+    }
+
+    // Make API call for LDF/UDF and cache the result
+    const result$ = this.http.get<any>(`${this.apiUrl}/analysis/detailed-stats/?alliance=${alliance}`).pipe(
+      map(data => {
+        const dd = data.alliance_deep_dive || {};
+        return this.mapDeepDiveResponse(dd, alliance);
+      }),
+      shareReplay(1)
+    );
+
+    this.allianceDeepDiveCache.set(alliance, result$);
+    return result$;
+  }
+
+  // Get deep dive for a specific local body
+  getLocalBodyDeepDive(lbCode: string, alliance: string): Observable<DeepDiveAnalysis> {
+    return this.http.get<any>(`${this.apiUrl}/local-bodies/${lbCode}/nda-stats/?alliance=${alliance}`).pipe(
+      map(data => {
+        const selectedAlliance = data.selected_alliance || alliance;
 
         return {
-          title: 'NDA Deep Dive Analysis',
-          alliance: 'NDA',
+          title: `${selectedAlliance} Deep Dive`,
+          alliance: selectedAlliance,
           metrics: {
             wardPerformance: {
-              won: deepDive.ward_performance?.won || 0,
-              secondPlace: deepDive.ward_performance?.second_place || 0,
-              closeThird: deepDive.ward_performance?.close_third || 0
+              won: data.seats_won || 0,
+              closeSecond: data.seats_close_second || 0,
+              secondPlace: data.seats_second || 0,
+              closeThird: data.seats_close_third || 0,
+              third: data.seats_third || 0
             },
-            voteShareDistribution: deepDive.vote_share_distribution || [],
-            replacementAnalysis: deepDive.replacement_analysis || [],
-            localBodyPresence: deepDive.local_body_presence || {
-              leading: 0, runnerUp: 0, major: 0, minor: 0, hadRepresentation: 0, noRepresentation: 0
+            voteShareDistribution: [
+              { range: '50%+', count: data.vote_share_50_plus || 0 },
+              { range: '30 - 49%', count: data.vote_share_30_49 || 0 },
+              { range: '20 - 29%', count: data.vote_share_20_29 || 0 },
+              { range: '10 - 19%', count: data.vote_share_10_19 || 0 },
+              { range: '< 10%', count: 0 }
+            ],
+            replacementAnalysis: [],
+            localBodyPresence: {
+              leading: data.bodies_number_one || 0,
+              runnerUp: data.bodies_second || 0,
+              major: data.bodies_major || 0,
+              minor: data.bodies_minor || 0,
+              hadRepresentation: data.bodies_rep || 0,
+              noRepresentation: data.bodies_no_rep || 0
             }
           }
         };

@@ -5,7 +5,7 @@ from django.urls import path, include
 from rest_framework.routers import DefaultRouter
 
 from elections.views.election_viewsets import (
-    DistrictViewSet, LocalBodyViewSet,
+    DistrictViewSet, DistrictListView, LocalBodyViewSet,
     LocalBodyResultsView, LocalBodyWardsView, LocalBodyNDAStatsView,
     WardResultsView, AllianceStatsView, DetailedStatsView,
     StatisticsView, SearchView
@@ -18,6 +18,11 @@ router.register(r'districts', DistrictViewSet, basename='district')
 urlpatterns = [
     # ViewSet routes
     path('', include(router.urls)),
+    
+    # Lightweight districts list (for sidebar - no stats computation)
+    path('districts-list/',
+         DistrictListView.as_view(),
+         name='districts-list'),
     
     # District -> Local Bodies
     path('districts/<str:district_code>/local-bodies/', 

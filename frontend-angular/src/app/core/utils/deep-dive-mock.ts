@@ -4,15 +4,17 @@ export function generateMockDeepDive(alliance: string, totalWards: number): Deep
     // Mock logic: LDF/UDF are dominant, so better stats than NDA usually
     const isLDF = alliance === 'LDF';
     const won = isLDF ? Math.round(totalWards * 0.4) : Math.round(totalWards * 0.35);
-    const second = Math.round(totalWards * 0.3);
-    const closeThird = Math.round(totalWards * 0.1);
-    const others = totalWards - (won + second + closeThird);
+    const closeSecond = Math.round(totalWards * 0.08);
+    const second = Math.round(totalWards * 0.20);
+    const closeThird = Math.round(totalWards * 0.08);
+    const third = Math.round(totalWards * 0.10);
+    const others = totalWards - (won + closeSecond + second + closeThird + third);
 
     return {
         title: `${alliance} Deep Dive Analysis`, // Standardized title
         alliance: alliance,
         metrics: {
-            wardPerformance: { won, secondPlace: second, closeThird },
+            wardPerformance: { won, closeSecond, secondPlace: second, closeThird, third },
             voteShareDistribution: [
                 { range: '50%+', count: Math.round(won * 0.3) },
                 { range: '30 - 49%', count: Math.round(won * 0.7 + second * 0.4) },

@@ -35,7 +35,7 @@ interface DistrictData {
     color: string;
   }[];
   ndaMetrics: {
-    wardPerformance: { won: number; secondPlace: number; closeThird: number };
+    wardPerformance: { won: number; closeSecond: number; secondPlace: number; closeThird: number; third: number };
     voteShareDistribution: { range: string; count: number }[];
     localBodyPresence: {
       leading: number;
@@ -111,11 +111,22 @@ export class District implements OnInit {
   }
 
   getDistrictCode(name: string): string {
+    // Map lowercase district names to actual database codes (D01001 format)
     const map: Record<string, string> = {
-      'kasaragod': 'KSD', 'kannur': 'KNR', 'wayanad': 'WYD', 'kozhikode': 'KKD',
-      'malappuram': 'MLP', 'palakkad': 'PKD', 'thrissur': 'TCR', 'ernakulam': 'EKM',
-      'idukki': 'IDK', 'kottayam': 'KTM', 'alappuzha': 'ALP', 'pathanamthitta': 'PTA',
-      'kollam': 'KLM', 'thiruvananthapuram': 'TVM'
+      'thiruvananthapuram': 'D01001',
+      'kollam': 'D02001',
+      'pathanamthitta': 'D03001',
+      'alappuzha': 'D04001',
+      'kottayam': 'D05001',
+      'idukki': 'D06001',
+      'ernakulam': 'D07001',
+      'thrissur': 'D08001',
+      'palakkad': 'D09001',
+      'malappuram': 'D10001',
+      'kozhikode': 'D11001',
+      'wayanad': 'D12001',
+      'kannur': 'D13001',
+      'kasaragod': 'D14001'
     };
     return map[name.toLowerCase()] || name.toUpperCase();
   }
@@ -153,14 +164,17 @@ export class District implements OnInit {
     const allianceData = this.getSelectedAllianceData(lb);
     const won = allianceData.won;
     const totalWards = lb.totalWards;
-    const second = Math.round((totalWards - won) * 0.3); // Mock logic
-    const closeThird = Math.round((totalWards - won - second) * 0.2);
+    const remaining = totalWards - won;
+    const closeSecond = Math.round(remaining * 0.1); // Mock logic
+    const second = Math.round(remaining * 0.20);
+    const closeThird = Math.round(remaining * 0.1);
+    const third = Math.round(remaining * 0.1);
 
     return {
       title: `${lb.name} - ${this.selectedAlliance} Analysis`,
       alliance: this.selectedAlliance,
       metrics: {
-        wardPerformance: { won: won, secondPlace: second, closeThird: closeThird },
+        wardPerformance: { won: won, closeSecond: closeSecond, secondPlace: second, closeThird: closeThird, third: third },
         voteShareDistribution: [
           { range: '50%+', count: Math.round(won * 0.8) },
           { range: '30 - 49%', count: Math.round(won * 0.2 + second * 0.5) },

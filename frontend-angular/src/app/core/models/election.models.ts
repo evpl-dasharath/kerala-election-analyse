@@ -27,8 +27,10 @@ export interface DeepDiveAnalysis {
     metrics: {
         wardPerformance: {
             won: number;
+            closeSecond: number;
             secondPlace: number;
             closeThird: number;
+            third: number;
         };
         voteShareDistribution: {
             range: string; // '50%+', '30-49%', etc.

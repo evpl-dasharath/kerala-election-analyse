@@ -5,23 +5,23 @@
         <div class="text-xs px-2 py-1 rounded-full bg-gray-50 text-gray-500 font-medium">Aliance</div>
     </div>
 
-    <div class="grid grid-cols-2 gap-4">
+    <div class="grid grid-cols-3 gap-3 pt-3 border-t border-gray-50">
+        <!-- Seats Won -->
         <div>
-            <div class="text-4xl font-extrabold text-gray-900 leading-none mb-1">{{ data.seatsWon }}</div>
-            <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Seats</div>
-            <div class="text-xs font-medium mt-1" [class.text-green-600]="(data.seatsChange || 0) > 0"
-                [class.text-red-500]="(data.seatsChange || 0) < 0">
-                {{ (data.seatsChange || 0) > 0 ? '+' : ''}}{{ data.seatsChange }}
-            </div>
+            <div class="text-3xl font-extrabold text-gray-900 leading-none mb-1">{{ data.seatsWon | number }}</div>
+            <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Seats</div>
         </div>
 
-        <div>
-            <div class="text-2xl font-bold text-gray-900 leading-snug mb-1">{{ data.voteShare }}%</div>
-            <div class="text-xs font-semibold text-gray-400 uppercase tracking-wider">Vote Share</div>
-            <div class="text-xs font-medium mt-1" [class.text-green-600]="(data.voteShareChange || 0) > 0"
-                [class.text-red-500]="(data.voteShareChange || 0) < 0">
-                {{ (data.voteShareChange || 0) > 0 ? '+' : ''}}{{ data.voteShareChange }}%
-            </div>
+        <!-- Total Votes -->
+        <div class="border-l border-gray-100 pl-3">
+            <div class="text-xl font-bold text-gray-900 leading-snug mb-1">{{ formatVotes(data.votes) }}</div>
+            <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Votes</div>
+        </div>
+
+        <!-- Vote Share -->
+        <div class="border-l border-gray-100 pl-3">
+            <div class="text-xl font-bold text-gray-900 leading-snug mb-1">{{ data.voteShare }}%</div>
+            <div class="text-[10px] font-bold text-gray-400 uppercase tracking-wider">Share</div>
         </div>
     </div>
 

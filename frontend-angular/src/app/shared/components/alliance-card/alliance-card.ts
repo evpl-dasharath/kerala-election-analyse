@@ -20,4 +20,16 @@ export class AllianceCard {
       default: return 'border-l-gray-200 border-l-4';
     }
   }
+
+  formatVotes(votes: number): string {
+    if (!votes) return '0';
+    if (votes >= 10000000) {
+      return (votes / 10000000).toFixed(1) + 'Cr';
+    } else if (votes >= 100000) {
+      return (votes / 100000).toFixed(1) + 'L';
+    } else if (votes >= 1000) {
+      return (votes / 1000).toFixed(0) + 'K';
+    }
+    return votes.toString();
+  }
 }

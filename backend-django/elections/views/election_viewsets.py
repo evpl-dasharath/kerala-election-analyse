@@ -84,6 +84,22 @@ class DistrictViewSet(viewsets.ReadOnlyModelViewSet):
 
 
 # ============================================================================
+# LIGHTWEIGHT: Districts list for sidebar (no stats computation)
+# ============================================================================
+
+class DistrictListView(APIView):
+    """
+    GET /api/districts-list/ - Get lightweight list of districts (name + code only)
+    
+    FAST: No stats computation, just returns district names and codes.
+    Use this for sidebar/navigation instead of the full /api/districts/ endpoint.
+    """
+    def get(self, request):
+        districts = District.objects.order_by('number').values('code', 'name', 'number')
+        return Response(list(districts))
+
+
+# ============================================================================
 # OPTIMIZED: Local body stats computed in single query
 # ============================================================================
 
@@ -384,14 +400,25 @@ class AllianceStatsView(APIView):
 @method_decorator(cache_page(120), name='dispatch')
 class DetailedStatsView(APIView):
     """
-    GET /api/analysis/detailed-stats/ - Get detailed stats (Alliance Grid + NDA Deep Dive)
+    GET /api/analysis/detailed-stats/ - Get detailed stats (Alliance Grid + Alliance Deep Dive)
+    
+    Query params:
+    - district_code: Filter by district
+    - tier: 'All', 'Rural', 'Urban'
+    - alliance: 'LDF', 'UDF', 'NDA' (default: NDA for backwards compatibility)
+    - attribute_ind: 'true'/'false'
     
     OPTIMIZED: Cached for 2 minutes.
     """
     def get(self, request):
         district_code = request.query_params.get('district_code')
         tier = request.query_params.get('tier', 'All')
+        alliance = request.query_params.get('alliance', 'NDA').upper()
         attribute_ind = request.query_params.get('attribute_ind', 'true').lower() == 'true'
+        
+        # Validate alliance
+        if alliance not in ('LDF', 'UDF', 'NDA'):
+            alliance = 'NDA'
         
         results = Result.objects.select_related(
             'party', 'ward', 'ward__local_body', 'ward__local_body__district'
@@ -408,28 +435,44 @@ class DetailedStatsView(APIView):
         alliance_stats = alliance_service.compute_alliance_stats_for_queryset(
             results, attribute_ind=attribute_ind
         )
-        nda_deep_dive = alliance_service.compute_nda_deep_dive(
-            results, attribute_ind=attribute_ind
+        # Use generic function for any alliance
+        alliance_deep_dive = alliance_service.compute_alliance_deep_dive(
+            results, alliance=alliance, attribute_ind=attribute_ind
         )
         
         return Response({
             'alliance_stats': alliance_stats,
-            'nda_deep_dive': nda_deep_dive
+            'alliance_deep_dive': alliance_deep_dive,
+            'selected_alliance': alliance,
+            # Keep nda_deep_dive for backwards compatibility
+            'nda_deep_dive': alliance_deep_dive if alliance == 'NDA' else None
         })
 
 
 class LocalBodyNDAStatsView(APIView):
     """
-    GET /api/local-bodies/{lb_code}/nda-stats/ - Get NDA deep dive for a specific local body
+    GET /api/local-bodies/{lb_code}/nda-stats/ - Get alliance deep dive for a specific local body
+    
+    Query params:
+    - alliance: 'LDF', 'UDF', 'NDA' (default: NDA for backwards compatibility)
     """
     def get(self, request, lb_code):
+        alliance = request.query_params.get('alliance', 'NDA').upper()
+        if alliance not in ('LDF', 'UDF', 'NDA'):
+            alliance = 'NDA'
+        
         lb = get_object_or_404(LocalBody, code=lb_code)
         results = Result.objects.filter(
             ward__local_body=lb
         ).select_related('party', 'ward')
         
-        nda_stats = alliance_service.compute_nda_deep_dive(results)
-        return Response(nda_stats)
+        alliance_stats = alliance_service.compute_alliance_deep_dive(
+            results, alliance=alliance
+        )
+        return Response({
+            'selected_alliance': alliance,
+            **alliance_stats
+        })
 
 
 # Cache statistics for 5 minutes (rarely changes)

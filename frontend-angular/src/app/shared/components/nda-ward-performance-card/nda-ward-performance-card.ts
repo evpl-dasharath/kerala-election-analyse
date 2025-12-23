@@ -9,9 +9,17 @@ import { CountUpDirective } from '../../directives/count-up.directive';
     templateUrl: './nda-ward-performance-card.html',
 })
 export class NdaWardPerformanceCard {
-    @Input() stats!: { won: number; secondPlace: number; closeThird: number };
+    @Input() stats!: { won: number; closeSecond: number; secondPlace: number; closeThird: number; third: number };
     @Input() voteShareDistribution!: { range: string; count: number }[];
     @Input() alliance: string = 'NDA';
+    @Input() totalWards: number = 21900; // Default for state level
+
+    // Calculate total from voteShareDistribution for percentage
+    get voteShareTotal(): number {
+        if (!this.voteShareDistribution) return this.totalWards;
+        const sum = this.voteShareDistribution.reduce((acc, item) => acc + item.count, 0);
+        return sum > 0 ? sum : this.totalWards;
+    }
 
     get colors() {
         switch (this.alliance) {

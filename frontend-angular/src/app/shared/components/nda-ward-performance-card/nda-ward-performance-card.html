@@ -6,19 +6,23 @@
     </div>
 
     <div class="p-5 flex-1 flex gap-5">
-        <!-- Left: Key Stats (Won, 2nd, 3rd) - Wider & Full Height -->
-        <div class="flex flex-col gap-3 w-36 shrink-0 border-r border-gray-100 pr-5">
-            <div class="flex-1 flex items-center justify-between p-4 rounded-lg bg-green-50">
-                <span class="text-sm font-bold text-gray-600">Won</span>
-                <span class="text-2xl font-black text-green-600" [appCountUp]="stats.won">0</span>
+        <!-- Left: Key Stats (Won, Close 2nd, 2nd, Close 3rd) -->
+        <div class="flex flex-col gap-2 w-36 shrink-0 border-r border-gray-100 pr-4">
+            <div class="flex-1 flex items-center justify-between p-2.5 rounded-lg bg-green-50">
+                <span class="text-xs font-bold text-gray-600">Won</span>
+                <span class="text-xl font-black text-green-600" [appCountUp]="stats.won">0</span>
             </div>
-            <div class="flex-1 flex items-center justify-between p-4 rounded-lg bg-blue-50">
-                <span class="text-sm font-bold text-gray-600">2nd</span>
-                <span class="text-2xl font-black text-blue-600" [appCountUp]="stats.secondPlace">0</span>
+            <div class="flex-1 flex items-center justify-between p-2.5 rounded-lg bg-amber-50">
+                <span class="text-xs font-bold text-gray-600">Close 2nd</span>
+                <span class="text-xl font-black text-amber-600" [appCountUp]="stats.closeSecond">0</span>
             </div>
-            <div class="flex-1 flex items-center justify-between p-4 rounded-lg bg-red-50">
-                <span class="text-sm font-bold text-gray-600">3rd</span>
-                <span class="text-2xl font-black text-red-500" [appCountUp]="stats.closeThird">0</span>
+            <div class="flex-1 flex items-center justify-between p-2.5 rounded-lg bg-blue-50">
+                <span class="text-xs font-bold text-gray-600">2nd</span>
+                <span class="text-xl font-black text-blue-600" [appCountUp]="stats.secondPlace">0</span>
+            </div>
+            <div class="flex-1 flex items-center justify-between p-2.5 rounded-lg bg-purple-50">
+                <span class="text-xs font-bold text-gray-600">Close 3rd</span>
+                <span class="text-xl font-black text-purple-600" [appCountUp]="stats.closeThird">0</span>
             </div>
         </div>
 
@@ -30,10 +34,10 @@
                     <div class="w-20 text-right text-sm font-bold text-gray-600">{{ item.range }}</div>
                     <div class="flex-1 bg-gray-100 h-6 rounded-full overflow-hidden relative group">
                         <div class="h-full rounded-full transition-all duration-500" [ngClass]="colors.bar"
-                            [style.width.%]="(item.count / 3500) * 100"></div>
+                            [style.width.%]="(item.count / voteShareTotal) * 100"></div>
                         <span
                             class="absolute inset-0 flex items-center justify-center text-xs font-bold text-gray-700 opacity-0 group-hover:opacity-100 transition-opacity">{{
-                            ((item.count / 3500) * 100).toFixed(0) }}%</span>
+                            ((item.count / voteShareTotal) * 100).toFixed(1) }}%</span>
                     </div>
                     <div class="w-16 text-right text-lg font-black text-gray-800" [appCountUp]="item.count">0</div>
                 </div>

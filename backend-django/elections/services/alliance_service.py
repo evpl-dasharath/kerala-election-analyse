@@ -216,7 +216,9 @@ class AllianceAttributionService:
         """
         nda_stats = {
             'seats_won': 0,
+            'seats_close_second': 0,  # Close 2nd (within 5% margin of 1st)
             'seats_second': 0,
+            'seats_close_third': 0,   # Close 3rd (within 5% margin of 2nd)
             'seats_third': 0,
             'vote_share_50_plus': 0,
             'vote_share_30_49': 0,
@@ -314,9 +316,29 @@ class AllianceAttributionService:
                     nda_stats['seats_won'] += 1
                     lb_nda_seats[lb_code] += 1
                 elif nda_position == 2:
-                    nda_stats['seats_second'] += 1
+                    # Check if close 2nd (within 5% margin of winner)
+                    winner_votes = sorted_alliances[0][1] if sorted_alliances else 0
+                    nda_votes_pos = alliance_ward_votes.get('NDA', 0)
+                    margin = (winner_votes - nda_votes_pos) / ward_total * 100 if ward_total > 0 else 100
+                    if margin <= 5:
+                        nda_stats['seats_close_second'] += 1
+                    else:
+                        nda_stats['seats_second'] += 1
                 elif nda_position == 3:
-                    nda_stats['seats_third'] += 1
+                    # Check if close 3rd (gap to 1st <= 10% - meaning 3-way competitive race)
+                    # This matches the original Flask logic
+                    if len(sorted_alliances) >= 1:
+                        first_votes = sorted_alliances[0][1]
+                        nda_votes_pos = alliance_ward_votes.get('NDA', 0)
+                        first_place_share = (first_votes / ward_total * 100) if ward_total > 0 else 0
+                        nda_share = (nda_votes_pos / ward_total * 100) if ward_total > 0 else 0
+                        gap_from_first = first_place_share - nda_share
+                        if gap_from_first <= 10:
+                            nda_stats['seats_close_third'] += 1
+                        else:
+                            nda_stats['seats_third'] += 1
+                    else:
+                        nda_stats['seats_third'] += 1
             
             # Check for competitor displacement
             if nda_position and nda_position <= 2 and len(sorted_alliances) >= 3:
@@ -379,6 +401,232 @@ class AllianceAttributionService:
         nda_stats['bodies_no_rep'] += len(lbs_without_nda)
         
         return nda_stats
+
+    def compute_alliance_deep_dive(
+        self, 
+        results_qs,
+        alliance: str = 'NDA',
+        attribute_ind: bool = True
+    ) -> Dict:
+        """
+        Compute deep dive metrics for ANY alliance (LDF, UDF, NDA).
+        Uses generic logic that applies the same Close 2nd/Close 3rd rules.
+        
+        Args:
+            results_qs: QuerySet of Result objects
+            alliance: The alliance to analyze ('LDF', 'UDF', 'NDA')
+            attribute_ind: Whether to apply independent attribution
+        """
+        # Use same generic logic for ALL alliances (LDF, UDF, NDA)
+        # This ensures consistent data structure across all alliances
+        
+        # Generic alliance stats - dynamic based on target alliance
+        # For displacement: track which specific alliances got pushed to 3rd
+        other_alliances = [a for a in ['LDF', 'UDF', 'NDA'] if a != alliance]
+        
+        stats = {
+            'seats_won': 0,
+            'seats_close_second': 0,  # Close 2nd (within 5% margin of 1st)
+            'seats_second': 0,
+            'seats_close_third': 0,   # Close 3rd (gap from 1st <= 10%)
+            'seats_third': 0,
+            'vote_share_50_plus': 0,
+            'vote_share_40_49': 0,
+            'vote_share_30_39': 0,
+            'vote_share_20_29': 0,
+            'vote_share_10_19': 0,
+            'vote_share_below_10': 0,
+            'bodies_number_one': 0,
+            'bodies_second': 0,
+            'bodies_major': 0,
+            'bodies_minor': 0,
+            'bodies_rep': 0,
+            'bodies_no_rep': 0,
+            # Displacement metrics - which rival alliances got pushed to distant 3rd
+            'pushed_ldf_out': 0,
+            'pushed_udf_out': 0,
+            'pushed_nda_out': 0,
+            'three_way_fight': 0,
+            'total_wards': 0
+        }
+        
+        # Group by ward
+        wards_data = defaultdict(list)
+        for result in results_qs.select_related('party', 'ward', 'ward__local_body'):
+            wards_data[result.ward.code].append(result)
+        
+        lb_alliance_seats = defaultdict(int)
+        lb_total_wards = defaultdict(int)
+        lb_all_alliance_seats = defaultdict(lambda: defaultdict(int))
+        
+        for ward_code, ward_results in wards_data.items():
+            stats['total_wards'] += 1
+            ward_total = sum(r.votes for r in ward_results)
+            lb_code = ward_code[:6]
+            lb_total_wards[lb_code] += 1
+            
+            # Compute alliance totals for this ward
+            alliance_ward_votes = defaultdict(int)
+            target_votes = 0
+            winner = None
+            
+            # Build candidate list for attribution
+            candidates = [{
+                'party_code': r.party.code,
+                'votes': r.votes,
+                'is_winner': r.is_winner
+            } for r in ward_results]
+            
+            attributed = None
+            if attribute_ind:
+                attributed = self.attribute_independent(candidates, ward_total)
+            
+            for result in ward_results:
+                result_alliance = self.get_party_alliance(result.party.code)
+                alliance_ward_votes[result_alliance] += result.votes
+                
+                if result_alliance == alliance:
+                    target_votes += result.votes
+                
+                if result.is_winner:
+                    winner = result
+            
+            # Target alliance vote share in this ward
+            if ward_total > 0:
+                target_share = target_votes / ward_total * 100
+                if target_share >= 50:
+                    stats['vote_share_50_plus'] += 1
+                elif target_share >= 40:
+                    stats['vote_share_40_49'] += 1
+                elif target_share >= 30:
+                    stats['vote_share_30_39'] += 1
+                elif target_share >= 20:
+                    stats['vote_share_20_29'] += 1
+                elif target_share >= 10:
+                    stats['vote_share_10_19'] += 1
+                else:
+                    stats['vote_share_below_10'] += 1
+            
+            # Determine target alliance position
+            sorted_alliances = sorted(
+                alliance_ward_votes.items(), 
+                key=lambda x: x[1], 
+                reverse=True
+            )
+            
+            target_position = None
+            for i, (a, votes) in enumerate(sorted_alliances):
+                if a == alliance:
+                    target_position = i + 1
+                    break
+            
+            # Check winner and attribution
+            if winner:
+                winner_alliance = self.get_party_alliance(winner.party.code)
+                effective_winner = winner_alliance
+                
+                if winner.party.code == 'IND' and attributed:
+                    effective_winner = attributed
+                
+                lb_all_alliance_seats[lb_code][effective_winner] += 1
+                
+                if effective_winner == alliance:
+                    stats['seats_won'] += 1
+                    lb_alliance_seats[lb_code] += 1
+                elif target_position == 2:
+                    # Check if close 2nd (within 5% margin of winner)
+                    winner_votes = sorted_alliances[0][1] if sorted_alliances else 0
+                    target_votes_pos = alliance_ward_votes.get(alliance, 0)
+                    margin = (winner_votes - target_votes_pos) / ward_total * 100 if ward_total > 0 else 100
+                    if margin <= 5:
+                        stats['seats_close_second'] += 1
+                    else:
+                        stats['seats_second'] += 1
+                elif target_position == 3:
+                    # Check if close 3rd (gap from 1st <= 10% - 3-way competitive)
+                    if len(sorted_alliances) >= 1:
+                        first_votes = sorted_alliances[0][1]
+                        target_votes_pos = alliance_ward_votes.get(alliance, 0)
+                        first_place_share = (first_votes / ward_total * 100) if ward_total > 0 else 0
+                        target_share = (target_votes_pos / ward_total * 100) if ward_total > 0 else 0
+                        gap_from_first = first_place_share - target_share
+                        if gap_from_first <= 10:
+                            stats['seats_close_third'] += 1
+                        else:
+                            stats['seats_third'] += 1
+                    else:
+                        stats['seats_third'] += 1
+                
+                # Check for competitor displacement (when target alliance is in top 2)
+                if target_position and target_position <= 2 and len(sorted_alliances) >= 3:
+                    third_alliance = sorted_alliances[2][0]
+                    third_votes = sorted_alliances[2][1]
+                    second_votes = sorted_alliances[1][1]
+                    
+                    # Gap analysis - is 3rd place distant?
+                    if ward_total > 0:
+                        gap_to_second = (second_votes - third_votes) / ward_total * 100
+                        
+                        if gap_to_second > 10:  # Distant 3rd
+                            if third_alliance == 'LDF':
+                                stats['pushed_ldf_out'] += 1
+                            elif third_alliance == 'UDF':
+                                stats['pushed_udf_out'] += 1
+                            elif third_alliance == 'NDA':
+                                stats['pushed_nda_out'] += 1
+                
+                # 3-way fight: count independently when all 3 major alliances are close
+                # This is when the gap between 1st and 3rd is <= 10%
+                if len(sorted_alliances) >= 3:
+                    first_votes = sorted_alliances[0][1]
+                    third_votes = sorted_alliances[2][1]
+                    if ward_total > 0:
+                        gap_first_to_third = (first_votes - third_votes) / ward_total * 100
+                        if gap_first_to_third <= 10:
+                            stats['three_way_fight'] += 1
+        
+        # Compute local body metrics
+        for lb_code, alliance_seats in lb_alliance_seats.items():
+            total_wards = lb_total_wards[lb_code]
+            all_alliance_seats = lb_all_alliance_seats[lb_code]
+            
+            # Rank alliances by seats
+            sorted_lb_alliances = sorted(
+                all_alliance_seats.items(),
+                key=lambda x: x[1],
+                reverse=True
+            )
+            
+            alliance_rank = None
+            for i, (a, seats) in enumerate(sorted_lb_alliances):
+                if a == alliance:
+                    alliance_rank = i + 1
+                    break
+            
+            if alliance_seats == 0:
+                stats['bodies_no_rep'] += 1
+            elif alliance_rank == 1:
+                stats['bodies_number_one'] += 1
+            elif alliance_rank == 2:
+                stats['bodies_second'] += 1
+            else:
+                # Check for major/minor/rep
+                seat_share = alliance_seats / total_wards * 100 if total_wards > 0 else 0
+                
+                if seat_share >= 20 or alliance_seats >= 10:
+                    stats['bodies_major'] += 1
+                elif seat_share >= 5 and alliance_seats >= 2:
+                    stats['bodies_minor'] += 1
+                else:
+                    stats['bodies_rep'] += 1
+        
+        # Count bodies with no representation
+        all_lbs = set(ward_code[:6] for ward_code in wards_data.keys())
+        lbs_with_alliance = set(lb_alliance_seats.keys())
+        lbs_without_alliance = all_lbs - lbs_with_alliance
+        stats['bodies_no_rep'] += len(lbs_without_alliance)
+        
+        return stats
 
 
 # Singleton instance
